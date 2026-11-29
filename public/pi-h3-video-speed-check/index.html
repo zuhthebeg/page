@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pi-H3 영상 생성 속도 검증: 3090과 B200의 측정 조건 · page.cocy.io</title><meta name="description" content="MiniMax H3 기반 pi-H3의 2·4스텝 생성, 3090·B200 벤치마크, DWD 화질과 VRAM, 한국 사용 조건을 1차 자료로 검증했다."><link rel="canonical" href="https://page.cocy.io/pi-h3-video-speed-check/">
+<meta property="og:type" content="article"><meta property="og:title" content="pi-H3 영상 생성 속도 검증: 3090과 B200의 측정 조건"><meta property="og:description" content="MiniMax H3 기반 pi-H3의 2·4스텝 생성, 3090·B200 벤치마크, DWD 화질과 VRAM, 한국 사용 조건을 1차 자료로 검증했다."><meta property="og:url" content="https://page.cocy.io/pi-h3-video-speed-check/"><meta property="og:image" content="https://page.cocy.io/og.png">
+<meta name="twitter:card" content="summary"><meta name="author" content="cocy"><meta property="article:published_time" content="2026-11-29"><meta property="article:modified_time" content="2026-11-29">
+<!-- Google Tag Manager --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MV8KQGJF');</script><!-- End Google Tag Manager -->
+<!-- AdSense: managed via GTM auto-ads (ca-pub-6634731722045607) -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "pi-H3 영상 생성 속도 검증: 3090과 B200의 측정 조건", "url": "https://page.cocy.io/pi-h3-video-speed-check/", "inLanguage": "ko", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Person", "name": "cocy"}}</script>
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--ink:#24221e;--soft:#655f55;--line:#e5ded2;--accent:#7b513d;--good:#33704b;--warn:#946516}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 system-ui,-apple-system,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}.page{max-width:880px;margin:36px auto;padding:clamp(22px,6vw,68px);background:var(--paper);box-shadow:0 30px 70px #3b2b1d18}.kicker{font:12px ui-monospace,monospace;letter-spacing:.12em;color:var(--accent)}h1,h2{line-height:1.3;letter-spacing:-.04em}h1{font-size:clamp(2rem,6vw,3rem);margin:.5em 0}.lead{font-size:1.08rem;color:var(--soft)}h2{margin-top:2.5em;font-size:1.5rem;border-bottom:1px solid var(--line);padding-bottom:.5em}h3{font-size:1.05rem;margin-top:1.8em}a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.meta,.note,.foot{font-size:.86rem;color:var(--soft)}.verdict{border:1px solid var(--line);border-left:5px solid var(--accent);padding:1.2rem;margin:2rem 0;background:#fff8ed}.verdict strong{font-size:1.18rem}.pill{display:inline-block;border-radius:99px;padding:.15rem .65rem;margin:.25rem .25rem .25rem 0;font-size:.8rem;background:#efe9dc}.yes{background:#e5f1e8;color:var(--good)}.warn{background:#fff0cf;color:var(--warn)}.table-wrap{overflow-x:auto;max-width:100%;margin:1rem 0}table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:540px}th,td{text-align:left;padding:.7rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f5f0e7}caption{text-align:left;font-weight:600;padding:.5rem 0}blockquote{border-left:3px solid var(--line);margin:1rem 0;padding:.5rem 1rem;color:var(--soft)}li{margin-bottom:.55rem}code{background:#f0ebe1;padding:.1rem .3rem;border-radius:3px}.box{background:#f6f1e6;padding:1rem 1.2rem;border-left:4px solid var(--accent)}.foot{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}@media(max-width:600px){.page{margin:0;box-shadow:none}h1{font-size:2rem}}@media print{body{background:white}.page{margin:0;box-shadow:none;max-width:none;padding:0}}
+</style>
+</head><body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MV8KQGJF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+<main class="page">
+<header>
+<div class="kicker">RESEARCH NOTE · CLAIM CHECK</div>
+<h1>pi-H3 영상 생성 속도 검증: 3090과 B200의 측정 조건</h1>
+<p class="lead">두 GPU의 수치는 모두 개발팀 자료에 있다. 다만 한쪽은 프롬프트 인코딩을 빼고 쟀고, 다른 쪽은 짧은 영상에서만 재생 시간보다 빨랐다.</p>
+<p class="meta"><time datetime="2026-11-29">2026-11-29</time> · 논문·프로젝트·공개 워크플로·모델 카드 대조 · 독립 실행 없음</p>
+</header>
+<div class="verdict"><strong>판정: 2·4스텝 생성과 영상 디코더 생략은 확인. 속도는 특정 조건의 개발팀 실측이다.</strong><p>3090의 ‘약 40초’는 모델과 프롬프트가 준비된 768p·약 5초 클립 기준이다. B200의 ‘실시간보다 빠름’은 2스텝의 약 5초·10초 클립에 해당한다. VRAM이 절반으로 줄거나 pi-H3의 화질이 전반적으로 좋아진다는 근거는 확인하지 못했다.</p></div>
+
+<section><h2>1. 무엇을 공개했나</h2>
+<p>11월 26일(UTC) <a href="https://x.com/NFT_Chen/status/2125970402631688544">@NFT_Chen의 중국어 X 게시물</a>은 “가장 빠른 H3”, 3090에서 약 34~40초, B200에서 3.81초, 2~4스텝·디코더 제거·화질 개선, 음성 동시 생성과 공개 배포를 소개했다. 원문은 <a href="https://api.fxtwitter.com/NFT_Chen/status/2125970402631688544">읽기 전용 미러</a>로 대조했다. 첨부 이미지 3장의 메타데이터는 확인했지만 이미지 내용은 근거로 쓰지 않았다.</p>
+<p><a href="https://hanshengchen.com/blog/pi-h3/">공식 프로젝트</a>와 <a href="https://huggingface.co/Lakonik/pi-H3/blob/4a864589b0fac3d14768f932c930c4dcf1a17b56/README.md">모델 카드</a>에 따르면 스탠퍼드 연구진과 Luma AI에서 작업한 공동 저자들의 프로젝트다. 기반은 <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3">MiniMax H3 영상 모델</a>이다. <a href="https://www.minimax.io/blog/minimax-h3">MiniMax 공식 발표</a>는 Hailuo 01·02의 후속 세대로 H3를 소개하지만, 02 아키텍처는 그대로 쓰지 않았다고 밝힌다. pi-H3는 독립 베이스 모델이 아니라 H3용 어댑터다. 공개 ComfyUI 워크플로는 가지치기한 FL2VA 모델에 붙이며, 텍스트와 선택적인 첫·끝 프레임으로 영상과 동기화된 음성을 함께 생성한다.</p>
+<p>공식 일정은 11월 10일 <a href="https://huggingface.co/spaces/Lakonik/pi-H3">0.9 데모</a>, 11월 21일 1.0 가중치·추론 코드·ComfyUI 공개다. 가중치와 워크플로의 공개는 확인했지만, 공식 페이지는 학습 코드를 후속 공개로 표시한다.</p></section>
+
+<section><h2>2. 3090: ‘약 40초’에 포함된 것</h2>
+<p><a href="https://github.com/Lakonik/ComfyUI-piFlow/blob/4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1/docs/piH3.md#speed">개발팀 ComfyUI 속도 표</a>는 단일 <b>잠금 해제된 RTX 3090(24GB), CUDA 13, 2스텝 DWD, INT8 ConvRot</b> 조건이다. 베이스는 pruned FL2VA이며 공식 워크플로는 NVFP4 AWQ 텍스트 인코더를 지정한다. <a href="https://github.com/Lakonik/ComfyUI-piFlow/blob/4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1/README.md#installation">공식 노드</a>의 요구 버전은 ComfyUI 0.45.0 이상이다. 표의 시간은 <b>모델을 로드하고 프롬프트 인코딩을 끝낸 뒤</b> 잰 값이다. MP4 저장 포함 여부, 반복 횟수, 정확한 CPU 오프로딩·시스템 RAM·피크 VRAM은 표에 명시되지 않았다. 첫 실행이나 기본 설정의 3090에서 같은 시간을 보장하지 않는다.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="RTX 3090 생성 시간 표"><table>
+<caption>1344×768·2스텝 DWD · 개발팀 측정</caption>
+<thead><tr><th scope="col">어텐션 방식</th><th scope="col">5초 클립</th><th scope="col">10초 클립</th><th scope="col">15초 클립</th></tr></thead>
+<tbody><tr><th scope="row">Spark-Attn</th><td>34.6초</td><td>80.6초</td><td>147.7초</td></tr><tr><th scope="row">ComfyUI 내장 Sol-Attn</th><td>35.9초</td><td>87.2초</td><td>164.6초</td></tr><tr><th scope="row">Kijai Sol-Attn</th><td>41.0초</td><td>114.2초</td><td>234.1초</td></tr></tbody></table></div>
+<p class="note">프레임 수는 벤치마크 표에 없다. 같은 저장소의 <a href="https://github.com/Lakonik/ComfyUI-piFlow/blob/4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1/workflows/pi-H3-DWD-Spark-SM86.json">공개 Spark 워크플로</a>는 24fps에서 5·10·15초 입력을 17n+5 규칙으로 올림해 각각 124·243·362프레임으로 설정한다. 벤치마크 원시 로그의 프레임 수를 확인한 것은 아니다. 개발팀은 내장 INT8 Sol-Attn에서 눈에 띄는 화질 저하가 있다고도 적었다.</p></section>
+
+<section><h2>3. B200: 2스텝으로 짧은 영상만 재생 시간보다 빨랐다</h2>
+<p><a href="https://hanshengchen.com/blog/pi-h3/#end-to-end-generation-speed">공식 프로젝트의 B200 실측</a>은 <b>pi-H3 0.9</b>에서 1344×768·24fps·스테레오 영상 한 편을 생성한 결과다. 단일 B200에서 DiT와 텍스트 인코더에 FP8 W8A8, 일부 층에 BF16, Sol-Attn을 사용했다. 7회 요청의 중앙값에 텍스트 인코딩, 디노이징, 픽셀·RGB 변환, 오디오 디코딩이 들어간다. 모델 로드·컴파일·워밍업·MP4 인코딩은 제외했다.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="B200과 GB200 생성 시간 표"><table>
+<caption>개발팀 보고 생성 시간 · 재생 길이는 프로젝트 그래프 표기</caption>
+<thead><tr><th scope="col">재생 길이</th><th scope="col">pi-H3 2스텝<br>B200</th><th scope="col">pi-H3 4스텝<br>B200</th><th scope="col">Sol-H3 4스텝<br>GB200 GPU 1개</th></tr></thead>
+<tbody><tr><th scope="row">약 5.2초</th><td>3.81초</td><td>7.30초</td><td>9.48초</td></tr><tr><th scope="row">약 10.1초</th><td>9.16초</td><td>17.56초</td><td>24.31초</td></tr><tr><th scope="row">약 15.1초</th><td>18.58초</td><td>36.41초</td><td>44.96초</td></tr></tbody></table></div>
+<p>Sol-H3 열은 <a href="https://arxiv.org/html/2609.35110#S6.T1">비교팀 논문 표 1</a>의 단일 GPU 실측이다. 약 <b>2.4~2.7배(2스텝), 1.2~1.4배(4스텝)</b>는 각 팀 실측의 비율이지 외삽은 아니다. 다만 동일 장비·정밀도에서의 맞대결은 아니며, 비교 대상도 순정 49스텝 H3가 아니라 이미 최적화한 4스텝 Sol-H3다. 두 프로젝트의 2·4스텝 수치나 FP8·MXFP8 설정이 다른 만큼 이 비율을 DWD 단독 효과로 읽을 수 없다. 지속 스트리밍, 공개판 1.0의 동일 수치, ‘전체에서 가장 빠름’은 미확인이다.</p></section>
+
+<section><h2>4. 디코더 제거와 ‘절반 절감’은 다른 주장이다</h2>
+<p>프로젝트는 <a href="https://hanshengchen.com/blog/pi-h3/#how-it-works">pi-Flow v2</a>를 데이터 없는 소수 스텝 흐름 매칭 증류로 설명한다. 공개 어댑터는 <b>2 또는 4스텝</b>이며 3스텝 성능은 이 표가 입증하지 않는다. <a href="https://arxiv.org/abs/2510.14974">기존 pi-Flow 논문</a>은 v1의 근거다. v2 학습법 전체와 독립 재현은 확인하지 못했다.</p>
+<p>DWD는 마지막 디노이징 스텝에 픽셀 출력 경로를 붙여 별도의 <b>3D 영상 VAE 디코더</b>를 건너뛴다. 1.0은 창 단위 어텐션을 쓰는 경량 보정기(refiner)를 추가했다. <b>영상 VAE의 첫·끝 입력 프레임 인코딩과 오디오 VAE 디코딩은 남는다.</b> DWD 없는 어댑터도 따로 배포하며, 이쪽은 영상 VAE 디코더를 쓴다.</p>
+<p><a href="https://hanshengchen.com/blog/pi-h3/#model-latency-breakdown">H100 80GB 단계별 표</a>의 768p·약 5초 예시에서, PDMD 2스텝+기본 H3 VAE의 9.87초 중 영상 디코더는 3.97초(약 40%)였다. pi-H3 2스텝 DWD는 6.19초로 총 지연이 약 <b>37% 감소</b>했다. 같은 4스텝의 Sol-H3-VAE 대비는 12.61→12.02초(약 5% 감소)다. 두 경우 모두 요청 전체를 한 번에 재기보다 단계별 중앙값을 합산한 값이다.</p>
+<p><a href="https://arxiv.org/html/2611.22287v2#A2.T6">DWD 논문 v2 표 6</a>의 피크 VRAM 감소는 4스텝 Wan2.1 1.3B에서 19.22→16.15GB(약 16%), FLUX.2 klein 9B에서 37.31→35.54GB(약 5%)였다. 둘 다 <b>pi-H3 수치가 아니다</b>. pi-H3의 피크 VRAM이나 ‘절반 절감’을 입증하는 수치는 확인하지 못했다.</p></section>
+
+<section><h2>5. 화질: 정량 수치는 Wan, pi-H3는 예시 비교</h2>
+<p><a href="https://arxiv.org/html/2611.22287v2#S4.T3">DWD 논문 v2 표 3</a>은 <b>Wan2.1 T2V 14B</b>로 832×480·81프레임 영상을 비교했다. 기본 디코더 대비 프레임 간 움직임을 보정한 뒤 남는 오차(warping error)는 BF16에서 1.52→1.18(약 23% 감소), FP8에서 1.69→1.20(약 29% 감소)이었다. 같은 데이터로 기존 디코더만 추가 학습한 비교군은 1.39였다. HPSv3/HPSv2.1과 VBench 다수 항목은 비슷했고, 움직임 정도(dynamic degree)는 BF16에서 0.736→0.711로 낮아졌다. HPS는 선호도를 추정하는 자동 점수이지 이 연구에서 사람이 직접 투표한 결과가 아니다. 이미지 FID 개선도 pi-H3 영상 점수가 아니다.</p>
+<p>논문의 <a href="https://arxiv.org/html/2611.22287v2#A2.SS5">MiniMax-H3 부록 B.5</a>는 예비 결과다. 프로젝트의 <a href="https://hanshengchen.com/blog/pi-h3/#uncompromised-fidelity-at-24-steps">같은 프롬프트·노이즈 예시</a>에서는 4스텝 pi-H3를 LightX2V Turbo, FastH3 Dense/DataFree, H3-Turbo v4와, 2스텝을 TaoMate-H3 3스텝 및 PDMD 2스텝과 비교했다. 이 비교에는 모두 기본 H3 VAE를 써 증류 결과를 비교했다. <a href="https://hanshengchen.com/blog/pi-h3/#direct-pixel-output-without-video-decoding">별도 DWD 영상 비교</a>는 기본 H3 VAE, Sol-H3-VAE, LightVAE-Lite와 나란히 제시했다. 프로젝트가 샘플에서 질감·동작·오디오 개선을 보고했지만, pi-H3 자체의 정량 화질·음성 및 블라인드 사람 평가 결과는 확인하지 못했다.</p></section>
+
+<section><h2>6. 공개 파일과 3080 Ti 12GB 판단</h2>
+<p><a href="https://huggingface.co/Lakonik/pi-H3/tree/4a864589b0fac3d14768f932c930c4dcf1a17b56">어댑터</a>와 <a href="https://huggingface.co/Comfy-Org/MiniMax-H3/tree/4b53a35191437de05370da548e59aeabe2a5a09a">ComfyUI용 구성품</a>의 파일 메타데이터만 확인했다. 가중치는 내려받거나 실행하지 않았다.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="공개 가중치 파일 크기 표"><table>
+<caption>공식 Spark DWD 워크플로가 지정한 파일 · 디스크 크기(십진 GB)</caption>
+<thead><tr><th scope="col">구성품</th><th scope="col">파일 크기</th></tr></thead>
+<tbody><tr><th scope="row">H3 FL2VA pruned INT8 ConvRot 베이스</th><td>20.97GB</td></tr><tr><th scope="row">Qwen3-VL-32B NVFP4 AWQ 텍스트 인코더</th><td>15.69GB</td></tr><tr><th scope="row">pi-H3 DWD INT8 ConvRot 어댑터 (2 또는 4스텝, 각)</th><td>2.19GB</td></tr><tr><th scope="row">영상 VAE INT8 ConvRot (워크플로에 포함)</th><td>2.81GB</td></tr><tr><th scope="row">오디오 VAE FP32</th><td>0.61GB</td></tr></tbody></table></div>
+<p>어댑터 하나를 고르면 약 <b>42.27GB(39.36GiB)</b>다. 둘 다 받으면 44.46GB다. 비양자화 DWD 어댑터는 각 3.81GB, 별도의 VAE 디코딩용 어댑터는 각 0.50GB다. 2.19GB는 독립 모델 크기가 아니며 위 합계도 피크 VRAM이 아니다.</p>
+<p><b>RTX 3080 Ti 12GB: 공개 문서로는 구동을 확인할 수 없어 추천하지 않는다.</b> RTX 30 계열용 SM86 워크플로는 있지만, 베이스와 텍스트 인코더의 파일이 각각 12GB보다 크다. 전부 GPU에 상주시키는 구성과, 시스템 RAM·CPU 오프로딩을 활용하는 구성은 다르다. <a href="https://github.com/Lakonik/LakonLab/blob/2ee2b334374ec91b7cee371a85a524bf4ba644d3/docs/piH3.md#inference-gradio-app">LakonLab</a>에는 텍스트 인코더 오프로딩 옵션이 있으나, 이것만으로 12GB에서 768p가 된다는 근거는 아니다. 공개 문서에서 해당 카드의 검증 결과, 최소 VRAM·RAM과 오프로딩 성능은 찾지 못했다. 3090 시간을 3080 Ti에 옮겨 추정하지 않았다.</p></section>
+
+<section><h2>7. 코드는 Apache-2.0, 가중치는 한국에서 별도 허가 필요</h2>
+<p><a href="https://github.com/Lakonik/ComfyUI-piFlow/blob/4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1/LICENSE">ComfyUI-piFlow</a>와 <a href="https://github.com/Lakonik/LakonLab/blob/2ee2b334374ec91b7cee371a85a524bf4ba644d3/LICENSE">LakonLab</a>의 코드 라이선스는 Apache-2.0이다. <a href="https://huggingface.co/Lakonik/pi-H3/blob/4a864589b0fac3d14768f932c930c4dcf1a17b56/LICENSE.md">pi-H3 가중치</a>는 <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/LICENSE">원본 MiniMax H3 Community License</a>를 따르는 파생물이다. 약관은 <b>한국·미국·EU·영국을 기본 허용 지역에서 제외</b>한다. 한국에서 개인 로컬 실험이나 상업 배포가 기본 허가된 것으로 볼 수 없다. <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/docs/QA-about-License.md">공식 FAQ</a>는 별도 허가 절차를 안내한다.</p>
+<p>허용 지역에서도 상업 이용은 조건부다. 상업 제품·서비스의 연 매출이 미화 2,000만 달러를 넘으면 사전 서면 허가가 필요하고, 상업 UI에 ‘MiniMax H3’를 표시해야 한다. 재배포 시 약관 제공·변경 표시·해당 시 NOTICE가 필요하며, 생성 서비스를 제공하면 사용자 약관과 안전장치 의무도 붙는다. 파일 접근, 공개 데모, 코드의 Apache-2.0은 가중치 사용 권한과 별개다.</p></section>
+
+<aside class="box"><b>결론:</b> pi-H3의 핵심은 짧은 샘플링과 마지막 스텝의 직접 픽셀 출력이다. ‘모든 길이에서 실시간’, ‘VRAM 절반’, ‘화질 우위’, ‘12GB에서 바로 실행’은 이 근거로 결론 내릴 수 없다.</aside>
+<footer class="foot"><a href="https://arxiv.org/abs/2611.22287v2">DWD 논문: arXiv:2611.22287v2 (11월 18일 개정)</a> · <a href="/">page.cocy.io</a></footer>
+</main></body></html>
