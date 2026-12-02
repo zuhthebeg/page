@@ -26,7 +26,7 @@ pre{padding:.9rem 1rem;border:1px solid var(--line);background:#f6f1e6;white-spa
 <p>위 리비전의 파일 메타데이터를 합산하면 BF16 체크포인트 폴더는 각각 <b>69.703GB / 1.884GB</b>(십진 단위)다. <code>safetensors</code> 가중치만은 <b>69.673GB / 1.854GB</b>(약 64.9 / 1.73GiB)이며 나머지는 토크나이저·설정·코드·문서 등이다. 오디오 특징, 중간 활성값, 런타임 메모리는 별도다. <a href="https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/docs/environment.md">공식 실행 문서</a>는 BF16 지원 CUDA GPU 한 장에서 Linux의 Hugging Face 또는 FunASR vLLM 경로를 설명한다. 12GB 카드에서 전체판 BF16을 그대로 올리는 것은 가중치 크기만으로도 불가능하다. Tiny는 그 카드에서 검토할 후보지만, 최대 VRAM·오디오 길이별 속도·브라우저/모바일 지원은 확인하지 않았다.</p>
 <p>두 가중치는 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>이다. 저장소 자체의 MIT 표기가 가중치의 상업적 이용까지 허용하지는 않는다. 유료 서비스에 붙이기 전에 별도 허가를 확인해야 한다.</p></section>
 <section><h2>Tiny가 따라잡은 과제와 크게 뒤처진 과제</h2>
-<div class="table-wrap" tabindex="0" role="region" aria-label="전체판과 Tiny의 비스트리밍 정확도"><table><caption>개발팀 <a href="https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/docs/benchmarks.md">자체 보고</a> 정확도(%) · 독립 재현 아님</caption><thead><tr><th scope="col">과제·벤치마크</th><th scope="col">Jev</th><th scope="col">Tiny</th></tr></thead><tbody>
+<div class="table-wrap" tabindex="0" role="region" aria-label="전체판과 Tiny의 비스트리밍 정확도"><table><caption>개발팀 <a href="https://raw.githubusercontent.com/QwenAudio/Qwen-Audio-Jev/main/docs/benchmarks.md">자체 보고</a> 정확도(%) · 독립 재현 아님</caption><thead><tr><th scope="col">과제·벤치마크</th><th scope="col">Jev</th><th scope="col">Tiny</th></tr></thead><tbody>
 <tr><th scope="row">발화 종료 · Smart Turn v3.2</th><td>96.39</td><td>95.49</td></tr>
 <tr><th scope="row">비음성 소리 · NonSpeech7k</th><td>92.69</td><td>92.41</td></tr>
 <tr><th scope="row">음향 장면 · CochlScene</th><td>79.16</td><td>78.24</td></tr>
