@@ -1,0 +1,24 @@
+{
+  "name": "Fish Leong — FanTrack",
+  "short_name": "Fish Leong",
+  "description": "6 trabajos de Fish Leong — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/fish_leong/es/",
+  "start_url": "/fantrack/c/fish_leong/es/",
+  "scope": "/fantrack/c/fish_leong/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/fish_leong/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

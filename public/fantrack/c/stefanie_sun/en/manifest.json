@@ -1,0 +1,24 @@
+{
+  "name": "Stefanie Sun — FanTrack",
+  "short_name": "Stefanie Sun",
+  "description": "6 works by Stefanie Sun — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/stefanie_sun/en/",
+  "start_url": "/fantrack/c/stefanie_sun/en/",
+  "scope": "/fantrack/c/stefanie_sun/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/stefanie_sun/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

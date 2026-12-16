@@ -1,0 +1,24 @@
+{
+  "name": "Fish Leong — FanTrack",
+  "short_name": "Fish Leong",
+  "description": "6 works by Fish Leong — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/fish_leong/en/",
+  "start_url": "/fantrack/c/fish_leong/en/",
+  "scope": "/fantrack/c/fish_leong/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/fish_leong/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

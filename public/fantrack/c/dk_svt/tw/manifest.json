@@ -1,0 +1,24 @@
+{
+  "name": "碩珉 — FanTrack",
+  "short_name": "碩珉",
+  "description": "碩珉 的出演與作品 3 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/dk_svt/tw/",
+  "start_url": "/fantrack/c/dk_svt/tw/",
+  "scope": "/fantrack/c/dk_svt/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dk_svt/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "DK — FanTrack",
+  "short_name": "DK",
+  "description": "3 trabajos de DK — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/dk_svt/es/",
+  "start_url": "/fantrack/c/dk_svt/es/",
+  "scope": "/fantrack/c/dk_svt/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dk_svt/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
