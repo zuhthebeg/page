@@ -1,0 +1,24 @@
+{
+  "name": "黄子弘凡 — FanTrack",
+  "short_name": "黄子弘凡",
+  "description": "3 trabajos de 黄子弘凡 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/huang_zihongfan/es/",
+  "start_url": "/fantrack/c/huang_zihongfan/es/",
+  "scope": "/fantrack/c/huang_zihongfan/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/huang_zihongfan/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

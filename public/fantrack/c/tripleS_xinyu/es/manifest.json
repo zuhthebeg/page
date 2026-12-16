@@ -1,0 +1,24 @@
+{
+  "name": "Xinyu — FanTrack",
+  "short_name": "Xinyu",
+  "description": "1 trabajos de Xinyu — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/tripleS_xinyu/es/",
+  "start_url": "/fantrack/c/tripleS_xinyu/es/",
+  "scope": "/fantrack/c/tripleS_xinyu/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tripleS_xinyu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

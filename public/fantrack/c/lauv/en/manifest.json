@@ -1,0 +1,24 @@
+{
+  "name": "Lauv — FanTrack",
+  "short_name": "Lauv",
+  "description": "5 works by Lauv — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/lauv/en/",
+  "start_url": "/fantrack/c/lauv/en/",
+  "scope": "/fantrack/c/lauv/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lauv/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

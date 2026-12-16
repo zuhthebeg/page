@@ -1,0 +1,24 @@
+{
+  "name": "孔劉 — FanTrack",
+  "short_name": "孔劉",
+  "description": "孔劉 的出演與作品 8 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/gong_yoo/tw/",
+  "start_url": "/fantrack/c/gong_yoo/tw/",
+  "scope": "/fantrack/c/gong_yoo/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gong_yoo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

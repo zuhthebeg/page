@@ -1,0 +1,24 @@
+{
+  "name": "Wonhee — FanTrack",
+  "short_name": "Wonhee",
+  "description": "3 trabajos de Wonhee — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/illit_wonhee/es/",
+  "start_url": "/fantrack/c/illit_wonhee/es/",
+  "scope": "/fantrack/c/illit_wonhee/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/illit_wonhee/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

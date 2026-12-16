@@ -1,0 +1,24 @@
+{
+  "name": "Taylor Swift — FanTrack",
+  "short_name": "Taylor Swift",
+  "description": "5 works by Taylor Swift — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/taylorswift/en/",
+  "start_url": "/fantrack/c/taylorswift/en/",
+  "scope": "/fantrack/c/taylorswift/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/taylorswift/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

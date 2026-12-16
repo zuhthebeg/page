@@ -1,0 +1,24 @@
+{
+  "name": "RYUJIN — FanTrack",
+  "short_name": "RYUJIN",
+  "description": "1 trabajos de RYUJIN — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/ryujin/es/",
+  "start_url": "/fantrack/c/ryujin/es/",
+  "scope": "/fantrack/c/ryujin/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ryujin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

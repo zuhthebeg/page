@@ -1,0 +1,24 @@
+{
+  "name": "Charlie Puth — FanTrack",
+  "short_name": "Charlie Puth",
+  "description": "9 trabajos de Charlie Puth — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/charlieputh/es/",
+  "start_url": "/fantrack/c/charlieputh/es/",
+  "scope": "/fantrack/c/charlieputh/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/charlieputh/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

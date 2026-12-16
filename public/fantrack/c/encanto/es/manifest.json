@@ -1,0 +1,24 @@
+{
+  "name": "Encanto — FanTrack",
+  "short_name": "Encanto",
+  "description": "3 trabajos de Encanto — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/encanto/es/",
+  "start_url": "/fantrack/c/encanto/es/",
+  "scope": "/fantrack/c/encanto/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/encanto/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

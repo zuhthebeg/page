@@ -1,0 +1,24 @@
+{
+  "name": "Jiwoo — FanTrack",
+  "short_name": "Jiwoo",
+  "description": "1 works by Jiwoo — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/tripleS_jiwoo/en/",
+  "start_url": "/fantrack/c/tripleS_jiwoo/en/",
+  "scope": "/fantrack/c/tripleS_jiwoo/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tripleS_jiwoo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

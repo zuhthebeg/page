@@ -1,0 +1,24 @@
+{
+  "name": "Celine Dion — FanTrack",
+  "short_name": "Celine Dion",
+  "description": "5 works by Celine Dion — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/celinedion/en/",
+  "start_url": "/fantrack/c/celinedion/en/",
+  "scope": "/fantrack/c/celinedion/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/celinedion/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

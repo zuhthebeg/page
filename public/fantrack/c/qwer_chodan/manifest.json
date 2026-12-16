@@ -1,0 +1,24 @@
+{
+  "name": "쵸단 — FanTrack",
+  "short_name": "쵸단",
+  "description": "쵸단 출연·활동 정보 3건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/qwer_chodan/",
+  "start_url": "/fantrack/c/qwer_chodan/",
+  "scope": "/fantrack/c/qwer_chodan/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/qwer_chodan/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

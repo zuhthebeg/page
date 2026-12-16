@@ -1,0 +1,24 @@
+{
+  "name": "엘튼존 — FanTrack",
+  "short_name": "엘튼존",
+  "description": "엘튼존 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/eltonjohn/",
+  "start_url": "/fantrack/c/eltonjohn/",
+  "scope": "/fantrack/c/eltonjohn/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eltonjohn/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

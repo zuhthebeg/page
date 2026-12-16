@@ -1,0 +1,24 @@
+{
+  "name": "Queen — FanTrack",
+  "short_name": "Queen",
+  "description": "5 works by Queen — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/queen/en/",
+  "start_url": "/fantrack/c/queen/en/",
+  "scope": "/fantrack/c/queen/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/queen/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

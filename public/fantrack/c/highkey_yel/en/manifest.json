@@ -1,0 +1,24 @@
+{
+  "name": "Yel — FanTrack",
+  "short_name": "Yel",
+  "description": "3 works by Yel — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/highkey_yel/en/",
+  "start_url": "/fantrack/c/highkey_yel/en/",
+  "scope": "/fantrack/c/highkey_yel/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/highkey_yel/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

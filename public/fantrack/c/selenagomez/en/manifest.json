@@ -1,0 +1,24 @@
+{
+  "name": "Selena Gomez — FanTrack",
+  "short_name": "Selena Gomez",
+  "description": "5 works by Selena Gomez — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/selenagomez/en/",
+  "start_url": "/fantrack/c/selenagomez/en/",
+  "scope": "/fantrack/c/selenagomez/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/selenagomez/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

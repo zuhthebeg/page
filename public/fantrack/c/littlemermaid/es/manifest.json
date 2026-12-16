@@ -1,0 +1,24 @@
+{
+  "name": "The Little Mermaid — FanTrack",
+  "short_name": "The Little Mermaid",
+  "description": "4 trabajos de The Little Mermaid — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/littlemermaid/es/",
+  "start_url": "/fantrack/c/littlemermaid/es/",
+  "scope": "/fantrack/c/littlemermaid/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/littlemermaid/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

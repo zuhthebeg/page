@@ -1,0 +1,24 @@
+{
+  "name": "Bruno Mars — FanTrack",
+  "short_name": "Bruno Mars",
+  "description": "9 trabajos de Bruno Mars — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/brunomars/es/",
+  "start_url": "/fantrack/c/brunomars/es/",
+  "scope": "/fantrack/c/brunomars/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/brunomars/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

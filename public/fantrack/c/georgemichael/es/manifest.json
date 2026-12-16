@@ -1,0 +1,24 @@
+{
+  "name": "George Michael — FanTrack",
+  "short_name": "George Michael",
+  "description": "6 trabajos de George Michael — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/georgemichael/es/",
+  "start_url": "/fantrack/c/georgemichael/es/",
+  "scope": "/fantrack/c/georgemichael/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/georgemichael/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

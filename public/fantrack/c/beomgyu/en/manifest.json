@@ -1,0 +1,24 @@
+{
+  "name": "BEOMGYU — FanTrack",
+  "short_name": "BEOMGYU",
+  "description": "2 works by BEOMGYU — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/beomgyu/en/",
+  "start_url": "/fantrack/c/beomgyu/en/",
+  "scope": "/fantrack/c/beomgyu/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/beomgyu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

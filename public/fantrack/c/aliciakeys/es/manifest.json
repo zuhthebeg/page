@@ -1,0 +1,24 @@
+{
+  "name": "Alicia Keys — FanTrack",
+  "short_name": "Alicia Keys",
+  "description": "9 trabajos de Alicia Keys — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/aliciakeys/es/",
+  "start_url": "/fantrack/c/aliciakeys/es/",
+  "scope": "/fantrack/c/aliciakeys/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/aliciakeys/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

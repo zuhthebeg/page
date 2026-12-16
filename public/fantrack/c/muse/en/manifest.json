@@ -1,0 +1,24 @@
+{
+  "name": "Muse (disambiguation) — FanTrack",
+  "short_name": "Muse (disambiguation)",
+  "description": "5 works by Muse (disambiguation) — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/muse/en/",
+  "start_url": "/fantrack/c/muse/en/",
+  "scope": "/fantrack/c/muse/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/muse/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

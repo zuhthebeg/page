@@ -1,0 +1,24 @@
+{
+  "name": "Elsa (Frozen) — FanTrack",
+  "short_name": "Elsa (Frozen)",
+  "description": "5 works by Elsa (Frozen) — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/frozen_elsa/en/",
+  "start_url": "/fantrack/c/frozen_elsa/en/",
+  "scope": "/fantrack/c/frozen_elsa/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/frozen_elsa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

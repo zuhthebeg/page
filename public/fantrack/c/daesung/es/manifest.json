@@ -1,0 +1,24 @@
+{
+  "name": "DAESUNG — FanTrack",
+  "short_name": "DAESUNG",
+  "description": "1 trabajos de DAESUNG — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/daesung/es/",
+  "start_url": "/fantrack/c/daesung/es/",
+  "scope": "/fantrack/c/daesung/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/daesung/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

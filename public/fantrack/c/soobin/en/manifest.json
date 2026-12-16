@@ -1,0 +1,24 @@
+{
+  "name": "SOOBIN — FanTrack",
+  "short_name": "SOOBIN",
+  "description": "2 works by SOOBIN — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/soobin/en/",
+  "start_url": "/fantrack/c/soobin/en/",
+  "scope": "/fantrack/c/soobin/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/soobin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ronghao Li — FanTrack",
+  "short_name": "Ronghao Li",
+  "description": "7 trabajos de Ronghao Li — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/li_ronghao/es/",
+  "start_url": "/fantrack/c/li_ronghao/es/",
+  "scope": "/fantrack/c/li_ronghao/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/li_ronghao/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "PinkPantheress — FanTrack",
+  "short_name": "PinkPantheress",
+  "description": "5 works by PinkPantheress — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/pinkpantheress/en/",
+  "start_url": "/fantrack/c/pinkpantheress/en/",
+  "scope": "/fantrack/c/pinkpantheress/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/pinkpantheress/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

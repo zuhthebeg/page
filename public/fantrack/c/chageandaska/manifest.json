@@ -1,0 +1,24 @@
+{
+  "name": "CHAGE and ASKA — FanTrack",
+  "short_name": "CHAGE and ASKA",
+  "description": "CHAGE and ASKA 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/chageandaska/",
+  "start_url": "/fantrack/c/chageandaska/",
+  "scope": "/fantrack/c/chageandaska/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/chageandaska/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

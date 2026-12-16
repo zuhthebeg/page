@@ -1,0 +1,24 @@
+{
+  "name": "Tulus — FanTrack",
+  "short_name": "Tulus",
+  "description": "5 works by Tulus — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/tulus/en/",
+  "start_url": "/fantrack/c/tulus/en/",
+  "scope": "/fantrack/c/tulus/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tulus/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

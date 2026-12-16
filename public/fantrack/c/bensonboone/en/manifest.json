@@ -1,0 +1,24 @@
+{
+  "name": "Benson Boone — FanTrack",
+  "short_name": "Benson Boone",
+  "description": "9 works by Benson Boone — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/bensonboone/en/",
+  "start_url": "/fantrack/c/bensonboone/en/",
+  "scope": "/fantrack/c/bensonboone/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/bensonboone/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

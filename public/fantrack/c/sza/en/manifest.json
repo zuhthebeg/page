@@ -1,0 +1,24 @@
+{
+  "name": "SZA — FanTrack",
+  "short_name": "SZA",
+  "description": "5 works by SZA — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/sza/en/",
+  "start_url": "/fantrack/c/sza/en/",
+  "scope": "/fantrack/c/sza/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/sza/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "初音ミク — FanTrack",
+  "short_name": "初音ミク",
+  "description": "2 trabajos de 初音ミク — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/hatsunemiku/es/",
+  "start_url": "/fantrack/c/hatsunemiku/es/",
+  "scope": "/fantrack/c/hatsunemiku/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hatsunemiku/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

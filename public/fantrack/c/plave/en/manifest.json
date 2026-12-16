@@ -1,0 +1,24 @@
+{
+  "name": "PLAVE — FanTrack",
+  "short_name": "PLAVE",
+  "description": "4 works by PLAVE — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/plave/en/",
+  "start_url": "/fantrack/c/plave/en/",
+  "scope": "/fantrack/c/plave/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/plave/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

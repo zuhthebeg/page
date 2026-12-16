@@ -1,0 +1,24 @@
+{
+  "name": "Gracie Abrams — FanTrack",
+  "short_name": "Gracie Abrams",
+  "description": "9 works by Gracie Abrams — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/graciebrams/en/",
+  "start_url": "/fantrack/c/graciebrams/en/",
+  "scope": "/fantrack/c/graciebrams/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/graciebrams/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

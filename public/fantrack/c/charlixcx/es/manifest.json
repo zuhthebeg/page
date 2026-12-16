@@ -1,0 +1,24 @@
+{
+  "name": "Charli XCX — FanTrack",
+  "short_name": "Charli XCX",
+  "description": "6 trabajos de Charli XCX — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/charlixcx/es/",
+  "start_url": "/fantrack/c/charlixcx/es/",
+  "scope": "/fantrack/c/charlixcx/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/charlixcx/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

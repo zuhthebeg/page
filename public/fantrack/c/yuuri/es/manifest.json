@@ -1,0 +1,24 @@
+{
+  "name": "Yuuri — FanTrack",
+  "short_name": "Yuuri",
+  "description": "5 trabajos de Yuuri — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yuuri/es/",
+  "start_url": "/fantrack/c/yuuri/es/",
+  "scope": "/fantrack/c/yuuri/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yuuri/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "李榮浩 — FanTrack",
+  "short_name": "李榮浩",
+  "description": "李榮浩 출연·활동 정보 7건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/li_ronghao/",
+  "start_url": "/fantrack/c/li_ronghao/",
+  "scope": "/fantrack/c/li_ronghao/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/li_ronghao/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

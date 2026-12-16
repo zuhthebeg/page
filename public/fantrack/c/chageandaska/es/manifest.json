@@ -1,0 +1,24 @@
+{
+  "name": "CHAGE and ASKA — FanTrack",
+  "short_name": "CHAGE and ASKA",
+  "description": "9 trabajos de CHAGE and ASKA — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/chageandaska/es/",
+  "start_url": "/fantrack/c/chageandaska/es/",
+  "scope": "/fantrack/c/chageandaska/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/chageandaska/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

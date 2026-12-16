@@ -1,0 +1,24 @@
+{
+  "name": "張惠妹 — FanTrack",
+  "short_name": "張惠妹",
+  "description": "張惠妹 的出演與作品 9 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/a_mei/tw/",
+  "start_url": "/fantrack/c/a_mei/tw/",
+  "scope": "/fantrack/c/a_mei/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/a_mei/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

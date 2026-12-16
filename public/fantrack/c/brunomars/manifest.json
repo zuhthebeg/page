@@ -1,0 +1,24 @@
+{
+  "name": "브루노마스 — FanTrack",
+  "short_name": "브루노마스",
+  "description": "브루노마스 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/brunomars/",
+  "start_url": "/fantrack/c/brunomars/",
+  "scope": "/fantrack/c/brunomars/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/brunomars/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

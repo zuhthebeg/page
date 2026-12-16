@@ -1,0 +1,24 @@
+{
+  "name": "린킨파크 — FanTrack",
+  "short_name": "린킨파크",
+  "description": "린킨파크 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/linkinpark/",
+  "start_url": "/fantrack/c/linkinpark/",
+  "scope": "/fantrack/c/linkinpark/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/linkinpark/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

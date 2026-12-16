@@ -1,0 +1,24 @@
+{
+  "name": "윤정한 — FanTrack",
+  "short_name": "윤정한",
+  "description": "윤정한 출연·활동 정보 1건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/jeonghan_svt/",
+  "start_url": "/fantrack/c/jeonghan_svt/",
+  "scope": "/fantrack/c/jeonghan_svt/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jeonghan_svt/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

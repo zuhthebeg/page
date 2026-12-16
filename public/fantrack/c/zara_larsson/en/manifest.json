@@ -1,0 +1,24 @@
+{
+  "name": "Zara Larsson — FanTrack",
+  "short_name": "Zara Larsson",
+  "description": "5 works by Zara Larsson — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/zara_larsson/en/",
+  "start_url": "/fantrack/c/zara_larsson/en/",
+  "scope": "/fantrack/c/zara_larsson/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/zara_larsson/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

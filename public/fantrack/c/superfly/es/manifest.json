@@ -1,0 +1,24 @@
+{
+  "name": "Superfly — FanTrack",
+  "short_name": "Superfly",
+  "description": "4 trabajos de Superfly — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/superfly/es/",
+  "start_url": "/fantrack/c/superfly/es/",
+  "scope": "/fantrack/c/superfly/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/superfly/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

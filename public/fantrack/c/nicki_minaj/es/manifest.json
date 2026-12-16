@@ -1,0 +1,24 @@
+{
+  "name": "Nicki Minaj — FanTrack",
+  "short_name": "Nicki Minaj",
+  "description": "4 trabajos de Nicki Minaj — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/nicki_minaj/es/",
+  "start_url": "/fantrack/c/nicki_minaj/es/",
+  "scope": "/fantrack/c/nicki_minaj/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nicki_minaj/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

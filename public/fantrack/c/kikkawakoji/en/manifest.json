@@ -1,0 +1,24 @@
+{
+  "name": "吉川晃司 — FanTrack",
+  "short_name": "吉川晃司",
+  "description": "1 works by 吉川晃司 — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/kikkawakoji/en/",
+  "start_url": "/fantrack/c/kikkawakoji/en/",
+  "scope": "/fantrack/c/kikkawakoji/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kikkawakoji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

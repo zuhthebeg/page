@@ -1,0 +1,24 @@
+{
+  "name": "I.N — FanTrack",
+  "short_name": "I.N",
+  "description": "4 trabajos de I.N — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/i_n/es/",
+  "start_url": "/fantrack/c/i_n/es/",
+  "scope": "/fantrack/c/i_n/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/i_n/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

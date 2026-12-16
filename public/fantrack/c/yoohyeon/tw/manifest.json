@@ -1,0 +1,24 @@
+{
+  "name": "Yoohyeon — FanTrack",
+  "short_name": "Yoohyeon",
+  "description": "Yoohyeon 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/yoohyeon/tw/",
+  "start_url": "/fantrack/c/yoohyeon/tw/",
+  "scope": "/fantrack/c/yoohyeon/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yoohyeon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

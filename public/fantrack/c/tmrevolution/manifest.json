@@ -1,0 +1,24 @@
+{
+  "name": "T.M.Revolution — FanTrack",
+  "short_name": "T.M.Revolution",
+  "description": "T.M.Revolution 출연·활동 정보 4건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/tmrevolution/",
+  "start_url": "/fantrack/c/tmrevolution/",
+  "scope": "/fantrack/c/tmrevolution/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tmrevolution/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

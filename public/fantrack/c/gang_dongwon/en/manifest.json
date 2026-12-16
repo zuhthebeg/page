@@ -1,0 +1,24 @@
+{
+  "name": "Gang Dong-won — FanTrack",
+  "short_name": "Gang Dong-won",
+  "description": "1 works by Gang Dong-won — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/gang_dongwon/en/",
+  "start_url": "/fantrack/c/gang_dongwon/en/",
+  "scope": "/fantrack/c/gang_dongwon/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gang_dongwon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

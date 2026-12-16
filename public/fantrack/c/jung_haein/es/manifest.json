@@ -1,0 +1,24 @@
+{
+  "name": "Jung Hae-in — FanTrack",
+  "short_name": "Jung Hae-in",
+  "description": "9 trabajos de Jung Hae-in — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/jung_haein/es/",
+  "start_url": "/fantrack/c/jung_haein/es/",
+  "scope": "/fantrack/c/jung_haein/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jung_haein/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

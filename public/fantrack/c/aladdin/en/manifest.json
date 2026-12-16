@@ -1,0 +1,24 @@
+{
+  "name": "Aladdin — FanTrack",
+  "short_name": "Aladdin",
+  "description": "3 works by Aladdin — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/aladdin/en/",
+  "start_url": "/fantrack/c/aladdin/en/",
+  "scope": "/fantrack/c/aladdin/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/aladdin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

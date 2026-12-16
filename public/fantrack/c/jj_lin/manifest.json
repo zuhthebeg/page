@@ -1,0 +1,24 @@
+{
+  "name": "林俊傑 — FanTrack",
+  "short_name": "林俊傑",
+  "description": "林俊傑 출연·활동 정보 7건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/jj_lin/",
+  "start_url": "/fantrack/c/jj_lin/",
+  "scope": "/fantrack/c/jj_lin/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jj_lin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

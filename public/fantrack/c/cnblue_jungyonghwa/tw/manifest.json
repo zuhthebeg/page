@@ -1,0 +1,24 @@
+{
+  "name": "鄭容和 — FanTrack",
+  "short_name": "鄭容和",
+  "description": "鄭容和 的出演與作品 8 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/cnblue_jungyonghwa/tw/",
+  "start_url": "/fantrack/c/cnblue_jungyonghwa/tw/",
+  "scope": "/fantrack/c/cnblue_jungyonghwa/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/cnblue_jungyonghwa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

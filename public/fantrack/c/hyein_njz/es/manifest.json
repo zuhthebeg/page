@@ -1,0 +1,24 @@
+{
+  "name": "HYEIN — FanTrack",
+  "short_name": "HYEIN",
+  "description": "2 trabajos de HYEIN — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/hyein_njz/es/",
+  "start_url": "/fantrack/c/hyein_njz/es/",
+  "scope": "/fantrack/c/hyein_njz/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hyein_njz/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

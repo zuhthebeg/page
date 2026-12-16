@@ -1,0 +1,24 @@
+{
+  "name": "初音ミク — FanTrack",
+  "short_name": "初音ミク",
+  "description": "初音ミク 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/hatsunemiku/",
+  "start_url": "/fantrack/c/hatsunemiku/",
+  "scope": "/fantrack/c/hatsunemiku/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hatsunemiku/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

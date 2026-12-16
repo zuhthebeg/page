@@ -1,0 +1,24 @@
+{
+  "name": "Accusefive — FanTrack",
+  "short_name": "Accusefive",
+  "description": "9 works by Accusefive — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/accusefive/en/",
+  "start_url": "/fantrack/c/accusefive/en/",
+  "scope": "/fantrack/c/accusefive/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/accusefive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

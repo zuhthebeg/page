@@ -1,0 +1,24 @@
+{
+  "name": "Haewon — FanTrack",
+  "short_name": "Haewon",
+  "description": "2 works by Haewon — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/haewon/en/",
+  "start_url": "/fantrack/c/haewon/en/",
+  "scope": "/fantrack/c/haewon/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/haewon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

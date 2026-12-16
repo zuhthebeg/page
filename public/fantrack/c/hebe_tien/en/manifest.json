@@ -1,0 +1,24 @@
+{
+  "name": "Hebe Tien — FanTrack",
+  "short_name": "Hebe Tien",
+  "description": "9 works by Hebe Tien — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/hebe_tien/en/",
+  "start_url": "/fantrack/c/hebe_tien/en/",
+  "scope": "/fantrack/c/hebe_tien/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hebe_tien/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

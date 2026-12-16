@@ -1,0 +1,24 @@
+{
+  "name": "박보검 — FanTrack",
+  "short_name": "박보검",
+  "description": "박보검 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/park_bogum/",
+  "start_url": "/fantrack/c/park_bogum/",
+  "scope": "/fantrack/c/park_bogum/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/park_bogum/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

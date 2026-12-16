@@ -1,0 +1,24 @@
+{
+  "name": "Teddy Swims — FanTrack",
+  "short_name": "Teddy Swims",
+  "description": "5 works by Teddy Swims — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/teddyswims/en/",
+  "start_url": "/fantrack/c/teddyswims/en/",
+  "scope": "/fantrack/c/teddyswims/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/teddyswims/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

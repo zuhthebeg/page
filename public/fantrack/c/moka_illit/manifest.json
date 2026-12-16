@@ -1,0 +1,24 @@
+{
+  "name": "모카 — FanTrack",
+  "short_name": "모카",
+  "description": "모카 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/moka_illit/",
+  "start_url": "/fantrack/c/moka_illit/",
+  "scope": "/fantrack/c/moka_illit/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/moka_illit/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

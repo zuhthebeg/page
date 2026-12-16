@@ -1,0 +1,24 @@
+{
+  "name": "Guns N' Roses — FanTrack",
+  "short_name": "Guns N' Roses",
+  "description": "6 trabajos de Guns N' Roses — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/gunsnroses/es/",
+  "start_url": "/fantrack/c/gunsnroses/es/",
+  "scope": "/fantrack/c/gunsnroses/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gunsnroses/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

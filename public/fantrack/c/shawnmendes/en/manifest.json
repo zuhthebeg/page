@@ -1,0 +1,24 @@
+{
+  "name": "Shawn Mendes — FanTrack",
+  "short_name": "Shawn Mendes",
+  "description": "5 works by Shawn Mendes — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/shawnmendes/en/",
+  "start_url": "/fantrack/c/shawnmendes/en/",
+  "scope": "/fantrack/c/shawnmendes/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/shawnmendes/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

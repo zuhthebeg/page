@@ -1,0 +1,24 @@
+{
+  "name": "HONG EUNCHAE — FanTrack",
+  "short_name": "HONG EUNCHAE",
+  "description": "2 works by HONG EUNCHAE — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/eunchae_lsf/en/",
+  "start_url": "/fantrack/c/eunchae_lsf/en/",
+  "scope": "/fantrack/c/eunchae_lsf/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eunchae_lsf/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

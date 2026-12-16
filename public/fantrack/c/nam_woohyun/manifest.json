@@ -1,0 +1,24 @@
+{
+  "name": "남우현 — FanTrack",
+  "short_name": "남우현",
+  "description": "남우현 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/nam_woohyun/",
+  "start_url": "/fantrack/c/nam_woohyun/",
+  "scope": "/fantrack/c/nam_woohyun/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nam_woohyun/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Mrs. GREEN APPLE — FanTrack",
+  "short_name": "Mrs. GREEN APPLE",
+  "description": "5 works by Mrs. GREEN APPLE — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/mrsgreenapple/en/",
+  "start_url": "/fantrack/c/mrsgreenapple/en/",
+  "scope": "/fantrack/c/mrsgreenapple/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mrsgreenapple/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

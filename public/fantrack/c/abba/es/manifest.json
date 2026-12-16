@@ -1,0 +1,24 @@
+{
+  "name": "ABBA — FanTrack",
+  "short_name": "ABBA",
+  "description": "9 trabajos de ABBA — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/abba/es/",
+  "start_url": "/fantrack/c/abba/es/",
+  "scope": "/fantrack/c/abba/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/abba/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

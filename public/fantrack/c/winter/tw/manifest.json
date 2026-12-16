@@ -1,0 +1,24 @@
+{
+  "name": "Winter — FanTrack",
+  "short_name": "Winter",
+  "description": "Winter 的出演與作品 2 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/winter/tw/",
+  "start_url": "/fantrack/c/winter/tw/",
+  "scope": "/fantrack/c/winter/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/winter/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

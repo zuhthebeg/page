@@ -1,0 +1,24 @@
+{
+  "name": "D.O. — FanTrack",
+  "short_name": "D.O.",
+  "description": "2 trabajos de D.O. — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/dokyungsoo/es/",
+  "start_url": "/fantrack/c/dokyungsoo/es/",
+  "scope": "/fantrack/c/dokyungsoo/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dokyungsoo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

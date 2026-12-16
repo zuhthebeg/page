@@ -1,0 +1,24 @@
+{
+  "name": "矢沢永吉 — FanTrack",
+  "short_name": "矢沢永吉",
+  "description": "2 trabajos de 矢沢永吉 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yazawaeikichi/es/",
+  "start_url": "/fantrack/c/yazawaeikichi/es/",
+  "scope": "/fantrack/c/yazawaeikichi/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yazawaeikichi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

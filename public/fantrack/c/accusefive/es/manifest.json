@@ -1,0 +1,24 @@
+{
+  "name": "Accusefive — FanTrack",
+  "short_name": "Accusefive",
+  "description": "9 trabajos de Accusefive — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/accusefive/es/",
+  "start_url": "/fantrack/c/accusefive/es/",
+  "scope": "/fantrack/c/accusefive/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/accusefive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "RM — FanTrack",
+  "short_name": "RM",
+  "description": "3 works by RM — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/rm_bts/en/",
+  "start_url": "/fantrack/c/rm_bts/en/",
+  "scope": "/fantrack/c/rm_bts/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rm_bts/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

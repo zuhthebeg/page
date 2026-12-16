@@ -1,0 +1,24 @@
+{
+  "name": "레오루 — FanTrack",
+  "short_name": "레오루",
+  "description": "레오루 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/reol/",
+  "start_url": "/fantrack/c/reol/",
+  "scope": "/fantrack/c/reol/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/reol/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

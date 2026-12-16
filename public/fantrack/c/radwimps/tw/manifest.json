@@ -1,0 +1,24 @@
+{
+  "name": "RADWIMPS — FanTrack",
+  "short_name": "RADWIMPS",
+  "description": "RADWIMPS 的出演與作品 5 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/radwimps/tw/",
+  "start_url": "/fantrack/c/radwimps/tw/",
+  "scope": "/fantrack/c/radwimps/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/radwimps/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

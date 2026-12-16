@@ -1,0 +1,24 @@
+{
+  "name": "프랭크시나트라 — FanTrack",
+  "short_name": "프랭크시나트라",
+  "description": "프랭크시나트라 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/franksinatra/",
+  "start_url": "/fantrack/c/franksinatra/",
+  "scope": "/fantrack/c/franksinatra/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/franksinatra/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "清春 — FanTrack",
+  "short_name": "清春",
+  "description": "4 trabajos de 清春 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/kiyoharu/es/",
+  "start_url": "/fantrack/c/kiyoharu/es/",
+  "scope": "/fantrack/c/kiyoharu/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kiyoharu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

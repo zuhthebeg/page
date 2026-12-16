@@ -1,0 +1,24 @@
+{
+  "name": "Yoasobi — FanTrack",
+  "short_name": "Yoasobi",
+  "description": "5 works by Yoasobi — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/yoasobi/en/",
+  "start_url": "/fantrack/c/yoasobi/en/",
+  "scope": "/fantrack/c/yoasobi/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yoasobi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "森山直太朗 — FanTrack",
+  "short_name": "森山直太朗",
+  "description": "2 works by 森山直太朗 — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/moriyamanaotaro/en/",
+  "start_url": "/fantrack/c/moriyamanaotaro/en/",
+  "scope": "/fantrack/c/moriyamanaotaro/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/moriyamanaotaro/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

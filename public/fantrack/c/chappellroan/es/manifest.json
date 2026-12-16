@@ -1,0 +1,24 @@
+{
+  "name": "Chappell Roan — FanTrack",
+  "short_name": "Chappell Roan",
+  "description": "8 trabajos de Chappell Roan — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/chappellroan/es/",
+  "start_url": "/fantrack/c/chappellroan/es/",
+  "scope": "/fantrack/c/chappellroan/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/chappellroan/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

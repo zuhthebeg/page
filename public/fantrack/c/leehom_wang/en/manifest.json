@@ -1,0 +1,24 @@
+{
+  "name": "Leehom Wang — FanTrack",
+  "short_name": "Leehom Wang",
+  "description": "9 works by Leehom Wang — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/leehom_wang/en/",
+  "start_url": "/fantrack/c/leehom_wang/en/",
+  "scope": "/fantrack/c/leehom_wang/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/leehom_wang/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

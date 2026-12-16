@@ -1,0 +1,24 @@
+{
+  "name": "Haerin — FanTrack",
+  "short_name": "Haerin",
+  "description": "3 trabajos de Haerin — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/newjeans_haerin/es/",
+  "start_url": "/fantrack/c/newjeans_haerin/es/",
+  "scope": "/fantrack/c/newjeans_haerin/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/newjeans_haerin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

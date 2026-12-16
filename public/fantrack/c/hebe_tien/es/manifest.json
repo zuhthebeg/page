@@ -1,0 +1,24 @@
+{
+  "name": "Hebe Tien — FanTrack",
+  "short_name": "Hebe Tien",
+  "description": "9 trabajos de Hebe Tien — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/hebe_tien/es/",
+  "start_url": "/fantrack/c/hebe_tien/es/",
+  "scope": "/fantrack/c/hebe_tien/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hebe_tien/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

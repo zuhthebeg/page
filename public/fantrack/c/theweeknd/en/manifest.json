@@ -1,0 +1,24 @@
+{
+  "name": "The Weeknd — FanTrack",
+  "short_name": "The Weeknd",
+  "description": "5 works by The Weeknd — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/theweeknd/en/",
+  "start_url": "/fantrack/c/theweeknd/en/",
+  "scope": "/fantrack/c/theweeknd/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/theweeknd/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "SOOBIN — FanTrack",
+  "short_name": "SOOBIN",
+  "description": "2 trabajos de SOOBIN — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/soobin/es/",
+  "start_url": "/fantrack/c/soobin/es/",
+  "scope": "/fantrack/c/soobin/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/soobin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

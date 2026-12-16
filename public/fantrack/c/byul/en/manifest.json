@@ -1,0 +1,24 @@
+{
+  "name": "Byul — FanTrack",
+  "short_name": "Byul",
+  "description": "1 works by Byul — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/byul/en/",
+  "start_url": "/fantrack/c/byul/en/",
+  "scope": "/fantrack/c/byul/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/byul/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

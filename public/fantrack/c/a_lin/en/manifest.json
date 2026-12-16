@@ -1,0 +1,24 @@
+{
+  "name": "A-Lin — FanTrack",
+  "short_name": "A-Lin",
+  "description": "6 works by A-Lin — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/a_lin/en/",
+  "start_url": "/fantrack/c/a_lin/en/",
+  "scope": "/fantrack/c/a_lin/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/a_lin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

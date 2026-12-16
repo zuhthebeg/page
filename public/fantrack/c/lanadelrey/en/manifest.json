@@ -1,0 +1,24 @@
+{
+  "name": "Lana Del Rey — FanTrack",
+  "short_name": "Lana Del Rey",
+  "description": "5 works by Lana Del Rey — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/lanadelrey/en/",
+  "start_url": "/fantrack/c/lanadelrey/en/",
+  "scope": "/fantrack/c/lanadelrey/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lanadelrey/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

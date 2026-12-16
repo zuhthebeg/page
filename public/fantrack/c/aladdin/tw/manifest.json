@@ -1,0 +1,24 @@
+{
+  "name": "Aladdin — FanTrack",
+  "short_name": "Aladdin",
+  "description": "Aladdin 的出演與作品 3 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/aladdin/tw/",
+  "start_url": "/fantrack/c/aladdin/tw/",
+  "scope": "/fantrack/c/aladdin/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/aladdin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

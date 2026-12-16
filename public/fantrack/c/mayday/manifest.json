@@ -1,0 +1,24 @@
+{
+  "name": "五月天 — FanTrack",
+  "short_name": "五月天",
+  "description": "五月天 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/mayday/",
+  "start_url": "/fantrack/c/mayday/",
+  "scope": "/fantrack/c/mayday/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mayday/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "CHUU — FanTrack",
+  "short_name": "CHUU",
+  "description": "3 works by CHUU — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/chuu/en/",
+  "start_url": "/fantrack/c/chuu/en/",
+  "scope": "/fantrack/c/chuu/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/chuu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

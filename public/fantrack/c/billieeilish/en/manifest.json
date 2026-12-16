@@ -1,0 +1,24 @@
+{
+  "name": "Billie Eilish — FanTrack",
+  "short_name": "Billie Eilish",
+  "description": "9 works by Billie Eilish — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/billieeilish/en/",
+  "start_url": "/fantrack/c/billieeilish/en/",
+  "scope": "/fantrack/c/billieeilish/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/billieeilish/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

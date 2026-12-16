@@ -1,0 +1,24 @@
+{
+  "name": "milet — FanTrack",
+  "short_name": "milet",
+  "description": "5 works by milet — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/milet/en/",
+  "start_url": "/fantrack/c/milet/en/",
+  "scope": "/fantrack/c/milet/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/milet/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

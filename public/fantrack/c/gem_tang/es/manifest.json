@@ -1,0 +1,24 @@
+{
+  "name": "G.E.M. — FanTrack",
+  "short_name": "G.E.M.",
+  "description": "7 trabajos de G.E.M. — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/gem_tang/es/",
+  "start_url": "/fantrack/c/gem_tang/es/",
+  "scope": "/fantrack/c/gem_tang/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gem_tang/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

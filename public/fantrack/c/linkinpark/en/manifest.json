@@ -1,0 +1,24 @@
+{
+  "name": "Linkin Park — FanTrack",
+  "short_name": "Linkin Park",
+  "description": "5 works by Linkin Park — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/linkinpark/en/",
+  "start_url": "/fantrack/c/linkinpark/en/",
+  "scope": "/fantrack/c/linkinpark/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/linkinpark/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

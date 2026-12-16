@@ -1,0 +1,24 @@
+{
+  "name": "Mr.Children — FanTrack",
+  "short_name": "Mr.Children",
+  "description": "4 trabajos de Mr.Children — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/mrchildren/es/",
+  "start_url": "/fantrack/c/mrchildren/es/",
+  "scope": "/fantrack/c/mrchildren/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mrchildren/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

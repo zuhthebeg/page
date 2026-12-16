@@ -1,0 +1,24 @@
+{
+  "name": "NINGNING — FanTrack",
+  "short_name": "NINGNING",
+  "description": "1 trabajos de NINGNING — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/ningning/es/",
+  "start_url": "/fantrack/c/ningning/es/",
+  "scope": "/fantrack/c/ningning/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ningning/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

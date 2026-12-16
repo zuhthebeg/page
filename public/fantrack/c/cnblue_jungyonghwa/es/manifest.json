@@ -1,0 +1,24 @@
+{
+  "name": "Jung Yong-hwa — FanTrack",
+  "short_name": "Jung Yong-hwa",
+  "description": "8 trabajos de Jung Yong-hwa — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/cnblue_jungyonghwa/es/",
+  "start_url": "/fantrack/c/cnblue_jungyonghwa/es/",
+  "scope": "/fantrack/c/cnblue_jungyonghwa/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/cnblue_jungyonghwa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "결속밴드 — FanTrack",
+  "short_name": "결속밴드",
+  "description": "결속밴드 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/kessokuband/",
+  "start_url": "/fantrack/c/kessokuband/",
+  "scope": "/fantrack/c/kessokuband/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kessokuband/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

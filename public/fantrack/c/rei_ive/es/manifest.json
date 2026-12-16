@@ -1,0 +1,24 @@
+{
+  "name": "REI — FanTrack",
+  "short_name": "REI",
+  "description": "2 trabajos de REI — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/rei_ive/es/",
+  "start_url": "/fantrack/c/rei_ive/es/",
+  "scope": "/fantrack/c/rei_ive/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rei_ive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

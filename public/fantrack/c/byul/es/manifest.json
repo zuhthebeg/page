@@ -1,0 +1,24 @@
+{
+  "name": "Byul — FanTrack",
+  "short_name": "Byul",
+  "description": "1 trabajos de Byul — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/byul/es/",
+  "start_url": "/fantrack/c/byul/es/",
+  "scope": "/fantrack/c/byul/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/byul/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

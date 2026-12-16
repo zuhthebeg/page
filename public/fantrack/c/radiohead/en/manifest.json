@@ -1,0 +1,24 @@
+{
+  "name": "Radiohead — FanTrack",
+  "short_name": "Radiohead",
+  "description": "5 works by Radiohead — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/radiohead/en/",
+  "start_url": "/fantrack/c/radiohead/en/",
+  "scope": "/fantrack/c/radiohead/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/radiohead/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

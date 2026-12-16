@@ -1,0 +1,24 @@
+{
+  "name": "가을 — FanTrack",
+  "short_name": "가을",
+  "description": "가을 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/gaeul_ive/",
+  "start_url": "/fantrack/c/gaeul_ive/",
+  "scope": "/fantrack/c/gaeul_ive/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gaeul_ive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

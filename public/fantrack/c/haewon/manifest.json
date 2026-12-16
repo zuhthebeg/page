@@ -1,0 +1,24 @@
+{
+  "name": "해원 — FanTrack",
+  "short_name": "해원",
+  "description": "해원 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/haewon/",
+  "start_url": "/fantrack/c/haewon/",
+  "scope": "/fantrack/c/haewon/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/haewon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Official HIGE DANdism — FanTrack",
+  "short_name": "Official HIGE DANdism",
+  "description": "5 works by Official HIGE DANdism — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/higedan/en/",
+  "start_url": "/fantrack/c/higedan/en/",
+  "scope": "/fantrack/c/higedan/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/higedan/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

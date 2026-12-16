@@ -1,0 +1,24 @@
+{
+  "name": "Eiichi Ohtaki — FanTrack",
+  "short_name": "Eiichi Ohtaki",
+  "description": "Eiichi Ohtaki 的出演與作品 4 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/ohtakieiichi/tw/",
+  "start_url": "/fantrack/c/ohtakieiichi/tw/",
+  "scope": "/fantrack/c/ohtakieiichi/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ohtakieiichi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

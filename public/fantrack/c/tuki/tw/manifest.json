@@ -1,0 +1,24 @@
+{
+  "name": "tuki. — FanTrack",
+  "short_name": "tuki.",
+  "description": "tuki. 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/tuki/tw/",
+  "start_url": "/fantrack/c/tuki/tw/",
+  "scope": "/fantrack/c/tuki/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tuki/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ミスターチルドレン — FanTrack",
+  "short_name": "ミスターチルドレン",
+  "description": "ミスターチルドレン 출연·활동 정보 4건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/mrchildren/",
+  "start_url": "/fantrack/c/mrchildren/",
+  "scope": "/fantrack/c/mrchildren/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mrchildren/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

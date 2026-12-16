@@ -1,0 +1,24 @@
+{
+  "name": "EggPlantEgg — FanTrack",
+  "short_name": "EggPlantEgg",
+  "description": "7 works by EggPlantEgg — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/eggplant_egg/en/",
+  "start_url": "/fantrack/c/eggplant_egg/en/",
+  "scope": "/fantrack/c/eggplant_egg/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eggplant_egg/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

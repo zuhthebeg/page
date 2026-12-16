@@ -1,0 +1,24 @@
+{
+  "name": "그레이시에이브럼스 — FanTrack",
+  "short_name": "그레이시에이브럼스",
+  "description": "그레이시에이브럼스 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/graciebrams/",
+  "start_url": "/fantrack/c/graciebrams/",
+  "scope": "/fantrack/c/graciebrams/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/graciebrams/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

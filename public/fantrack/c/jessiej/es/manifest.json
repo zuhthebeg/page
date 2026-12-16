@@ -1,0 +1,24 @@
+{
+  "name": "Jessie — FanTrack",
+  "short_name": "Jessie",
+  "description": "4 trabajos de Jessie — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/jessiej/es/",
+  "start_url": "/fantrack/c/jessiej/es/",
+  "scope": "/fantrack/c/jessiej/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jessiej/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

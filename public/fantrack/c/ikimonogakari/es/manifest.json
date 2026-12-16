@@ -1,0 +1,24 @@
+{
+  "name": "Ikimonogakari — FanTrack",
+  "short_name": "Ikimonogakari",
+  "description": "2 trabajos de Ikimonogakari — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/ikimonogakari/es/",
+  "start_url": "/fantrack/c/ikimonogakari/es/",
+  "scope": "/fantrack/c/ikimonogakari/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ikimonogakari/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

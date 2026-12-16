@@ -1,0 +1,24 @@
+{
+  "name": "도자캣 — FanTrack",
+  "short_name": "도자캣",
+  "description": "도자캣 출연·활동 정보 8건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/dojacat/",
+  "start_url": "/fantrack/c/dojacat/",
+  "scope": "/fantrack/c/dojacat/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dojacat/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

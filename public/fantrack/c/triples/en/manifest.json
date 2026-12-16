@@ -1,0 +1,24 @@
+{
+  "name": "tripleS — FanTrack",
+  "short_name": "tripleS",
+  "description": "4 works by tripleS — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/triples/en/",
+  "start_url": "/fantrack/c/triples/en/",
+  "scope": "/fantrack/c/triples/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/triples/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

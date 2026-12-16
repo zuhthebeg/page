@@ -1,0 +1,24 @@
+{
+  "name": "平井堅 — FanTrack",
+  "short_name": "平井堅",
+  "description": "1 works by 平井堅 — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/hiraiken/en/",
+  "start_url": "/fantrack/c/hiraiken/en/",
+  "scope": "/fantrack/c/hiraiken/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hiraiken/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

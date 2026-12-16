@@ -1,0 +1,24 @@
+{
+  "name": "지우 — FanTrack",
+  "short_name": "지우",
+  "description": "지우 출연·활동 정보 3건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/nmixx_jiwoo/",
+  "start_url": "/fantrack/c/nmixx_jiwoo/",
+  "scope": "/fantrack/c/nmixx_jiwoo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nmixx_jiwoo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

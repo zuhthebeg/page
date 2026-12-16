@@ -1,0 +1,24 @@
+{
+  "name": "호시노겐 — FanTrack",
+  "short_name": "호시노겐",
+  "description": "호시노겐 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/hoshinogen/",
+  "start_url": "/fantrack/c/hoshinogen/",
+  "scope": "/fantrack/c/hoshinogen/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hoshinogen/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

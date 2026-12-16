@@ -1,0 +1,24 @@
+{
+  "name": "Noah (disambiguation) — FanTrack",
+  "short_name": "Noah (disambiguation)",
+  "description": "5 works by Noah (disambiguation) — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/noah_id/en/",
+  "start_url": "/fantrack/c/noah_id/en/",
+  "scope": "/fantrack/c/noah_id/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/noah_id/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

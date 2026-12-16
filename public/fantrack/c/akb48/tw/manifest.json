@@ -1,0 +1,24 @@
+{
+  "name": "AKB48 — FanTrack",
+  "short_name": "AKB48",
+  "description": "AKB48 的出演與作品 3 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/akb48/tw/",
+  "start_url": "/fantrack/c/akb48/tw/",
+  "scope": "/fantrack/c/akb48/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/akb48/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

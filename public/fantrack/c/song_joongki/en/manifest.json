@@ -1,0 +1,24 @@
+{
+  "name": "Song Joong-ki — FanTrack",
+  "short_name": "Song Joong-ki",
+  "description": "1 works by Song Joong-ki — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/song_joongki/en/",
+  "start_url": "/fantrack/c/song_joongki/en/",
+  "scope": "/fantrack/c/song_joongki/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/song_joongki/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

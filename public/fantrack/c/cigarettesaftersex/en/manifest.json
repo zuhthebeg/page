@@ -1,0 +1,24 @@
+{
+  "name": "Cigarettes After Sex — FanTrack",
+  "short_name": "Cigarettes After Sex",
+  "description": "8 works by Cigarettes After Sex — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/cigarettesaftersex/en/",
+  "start_url": "/fantrack/c/cigarettesaftersex/en/",
+  "scope": "/fantrack/c/cigarettesaftersex/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/cigarettesaftersex/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

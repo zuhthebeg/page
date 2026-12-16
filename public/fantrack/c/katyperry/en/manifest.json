@@ -1,0 +1,24 @@
+{
+  "name": "Katy Perry — FanTrack",
+  "short_name": "Katy Perry",
+  "description": "5 works by Katy Perry — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/katyperry/en/",
+  "start_url": "/fantrack/c/katyperry/en/",
+  "scope": "/fantrack/c/katyperry/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/katyperry/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

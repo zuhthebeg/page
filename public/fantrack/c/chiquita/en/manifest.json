@@ -1,0 +1,24 @@
+{
+  "name": "CHIQUITA — FanTrack",
+  "short_name": "CHIQUITA",
+  "description": "2 works by CHIQUITA — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/chiquita/en/",
+  "start_url": "/fantrack/c/chiquita/en/",
+  "scope": "/fantrack/c/chiquita/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/chiquita/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

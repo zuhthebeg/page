@@ -1,0 +1,24 @@
+{
+  "name": "MIRROR — FanTrack",
+  "short_name": "MIRROR",
+  "description": "3 works by MIRROR — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/mirror_hk/en/",
+  "start_url": "/fantrack/c/mirror_hk/en/",
+  "scope": "/fantrack/c/mirror_hk/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mirror_hk/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

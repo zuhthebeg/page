@@ -1,0 +1,24 @@
+{
+  "name": "Byul — FanTrack",
+  "short_name": "Byul",
+  "description": "Byul 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/byul/tw/",
+  "start_url": "/fantrack/c/byul/tw/",
+  "scope": "/fantrack/c/byul/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/byul/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

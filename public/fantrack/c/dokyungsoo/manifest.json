@@ -1,0 +1,24 @@
+{
+  "name": "디오 — FanTrack",
+  "short_name": "디오",
+  "description": "디오 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/dokyungsoo/",
+  "start_url": "/fantrack/c/dokyungsoo/",
+  "scope": "/fantrack/c/dokyungsoo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dokyungsoo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

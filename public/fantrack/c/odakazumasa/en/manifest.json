@@ -1,0 +1,24 @@
+{
+  "name": "小田和正 — FanTrack",
+  "short_name": "小田和正",
+  "description": "1 works by 小田和正 — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/odakazumasa/en/",
+  "start_url": "/fantrack/c/odakazumasa/en/",
+  "scope": "/fantrack/c/odakazumasa/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/odakazumasa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Yorushika — FanTrack",
+  "short_name": "Yorushika",
+  "description": "3 works by Yorushika — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/yorushika/en/",
+  "start_url": "/fantrack/c/yorushika/en/",
+  "scope": "/fantrack/c/yorushika/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yorushika/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

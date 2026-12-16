@@ -1,0 +1,24 @@
+{
+  "name": "Yeji — FanTrack",
+  "short_name": "Yeji",
+  "description": "1 trabajos de Yeji — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yeji/es/",
+  "start_url": "/fantrack/c/yeji/es/",
+  "scope": "/fantrack/c/yeji/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yeji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "宮本浩次 — FanTrack",
+  "short_name": "宮本浩次",
+  "description": "2 trabajos de 宮本浩次 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/miyamotohiroji/es/",
+  "start_url": "/fantrack/c/miyamotohiroji/es/",
+  "scope": "/fantrack/c/miyamotohiroji/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/miyamotohiroji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

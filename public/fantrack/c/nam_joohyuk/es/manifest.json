@@ -1,0 +1,24 @@
+{
+  "name": "Nam Joo-hyuk — FanTrack",
+  "short_name": "Nam Joo-hyuk",
+  "description": "9 trabajos de Nam Joo-hyuk — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/nam_joohyuk/es/",
+  "start_url": "/fantrack/c/nam_joohyuk/es/",
+  "scope": "/fantrack/c/nam_joohyuk/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nam_joohyuk/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

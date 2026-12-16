@@ -1,0 +1,24 @@
+{
+  "name": "KEONHO — FanTrack",
+  "short_name": "KEONHO",
+  "description": "4 works by KEONHO — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/keonho/en/",
+  "start_url": "/fantrack/c/keonho/en/",
+  "scope": "/fantrack/c/keonho/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/keonho/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

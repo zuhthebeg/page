@@ -1,0 +1,24 @@
+{
+  "name": "SHUHUA — FanTrack",
+  "short_name": "SHUHUA",
+  "description": "2 works by SHUHUA — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/shuhua_idle/en/",
+  "start_url": "/fantrack/c/shuhua_idle/en/",
+  "scope": "/fantrack/c/shuhua_idle/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/shuhua_idle/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "아이엔 — FanTrack",
+  "short_name": "아이엔",
+  "description": "아이엔 출연·활동 정보 4건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/i_n/",
+  "start_url": "/fantrack/c/i_n/",
+  "scope": "/fantrack/c/i_n/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/i_n/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

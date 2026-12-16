@@ -1,0 +1,24 @@
+{
+  "name": "Yeji — FanTrack",
+  "short_name": "Yeji",
+  "description": "1 works by Yeji — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/yeji/en/",
+  "start_url": "/fantrack/c/yeji/en/",
+  "scope": "/fantrack/c/yeji/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yeji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

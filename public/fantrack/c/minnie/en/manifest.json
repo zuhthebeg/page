@@ -1,0 +1,24 @@
+{
+  "name": "Minnie — FanTrack",
+  "short_name": "Minnie",
+  "description": "2 works by Minnie — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/minnie/en/",
+  "start_url": "/fantrack/c/minnie/en/",
+  "scope": "/fantrack/c/minnie/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/minnie/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

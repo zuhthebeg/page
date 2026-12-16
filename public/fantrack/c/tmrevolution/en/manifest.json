@@ -1,0 +1,24 @@
+{
+  "name": "T.M.Revolution — FanTrack",
+  "short_name": "T.M.Revolution",
+  "description": "4 works by T.M.Revolution — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/tmrevolution/en/",
+  "start_url": "/fantrack/c/tmrevolution/en/",
+  "scope": "/fantrack/c/tmrevolution/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tmrevolution/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

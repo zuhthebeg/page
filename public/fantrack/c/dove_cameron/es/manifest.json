@@ -1,0 +1,24 @@
+{
+  "name": "Dove Cameron — FanTrack",
+  "short_name": "Dove Cameron",
+  "description": "6 trabajos de Dove Cameron — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/dove_cameron/es/",
+  "start_url": "/fantrack/c/dove_cameron/es/",
+  "scope": "/fantrack/c/dove_cameron/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dove_cameron/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

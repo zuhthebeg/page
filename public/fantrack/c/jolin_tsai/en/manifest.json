@@ -1,0 +1,24 @@
+{
+  "name": "Jolin Tsai — FanTrack",
+  "short_name": "Jolin Tsai",
+  "description": "5 works by Jolin Tsai — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/jolin_tsai/en/",
+  "start_url": "/fantrack/c/jolin_tsai/en/",
+  "scope": "/fantrack/c/jolin_tsai/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jolin_tsai/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "NAYEON — FanTrack",
+  "short_name": "NAYEON",
+  "description": "4 trabajos de NAYEON — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/nayeon/es/",
+  "start_url": "/fantrack/c/nayeon/es/",
+  "scope": "/fantrack/c/nayeon/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nayeon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

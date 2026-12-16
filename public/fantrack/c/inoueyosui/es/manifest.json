@@ -1,0 +1,24 @@
+{
+  "name": "井上陽水 — FanTrack",
+  "short_name": "井上陽水",
+  "description": "1 trabajos de 井上陽水 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/inoueyosui/es/",
+  "start_url": "/fantrack/c/inoueyosui/es/",
+  "scope": "/fantrack/c/inoueyosui/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/inoueyosui/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

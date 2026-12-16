@@ -1,0 +1,24 @@
+{
+  "name": "Imagine Dragons — FanTrack",
+  "short_name": "Imagine Dragons",
+  "description": "5 works by Imagine Dragons — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/imaginedragons/en/",
+  "start_url": "/fantrack/c/imaginedragons/en/",
+  "scope": "/fantrack/c/imaginedragons/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/imaginedragons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

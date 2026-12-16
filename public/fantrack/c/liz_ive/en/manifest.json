@@ -1,0 +1,24 @@
+{
+  "name": "LIZ — FanTrack",
+  "short_name": "LIZ",
+  "description": "3 works by LIZ — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/liz_ive/en/",
+  "start_url": "/fantrack/c/liz_ive/en/",
+  "scope": "/fantrack/c/liz_ive/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/liz_ive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

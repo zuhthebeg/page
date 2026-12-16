@@ -1,0 +1,24 @@
+{
+  "name": "Encanto — FanTrack",
+  "short_name": "Encanto",
+  "description": "3 works by Encanto — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/encanto/en/",
+  "start_url": "/fantrack/c/encanto/en/",
+  "scope": "/fantrack/c/encanto/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/encanto/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

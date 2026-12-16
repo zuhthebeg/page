@@ -1,0 +1,24 @@
+{
+  "name": "AN YUJIN — FanTrack",
+  "short_name": "AN YUJIN",
+  "description": "2 trabajos de AN YUJIN — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yujin_ive/es/",
+  "start_url": "/fantrack/c/yujin_ive/es/",
+  "scope": "/fantrack/c/yujin_ive/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yujin_ive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

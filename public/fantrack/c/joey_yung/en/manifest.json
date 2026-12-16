@@ -1,0 +1,24 @@
+{
+  "name": "Joey Yung — FanTrack",
+  "short_name": "Joey Yung",
+  "description": "6 works by Joey Yung — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/joey_yung/en/",
+  "start_url": "/fantrack/c/joey_yung/en/",
+  "scope": "/fantrack/c/joey_yung/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/joey_yung/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

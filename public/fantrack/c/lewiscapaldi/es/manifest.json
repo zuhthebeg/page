@@ -1,0 +1,24 @@
+{
+  "name": "Lewis — FanTrack",
+  "short_name": "Lewis",
+  "description": "4 trabajos de Lewis — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/lewiscapaldi/es/",
+  "start_url": "/fantrack/c/lewiscapaldi/es/",
+  "scope": "/fantrack/c/lewiscapaldi/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lewiscapaldi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

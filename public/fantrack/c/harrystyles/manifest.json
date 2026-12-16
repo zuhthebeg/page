@@ -1,0 +1,24 @@
+{
+  "name": "해리스타일스 — FanTrack",
+  "short_name": "해리스타일스",
+  "description": "해리스타일스 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/harrystyles/",
+  "start_url": "/fantrack/c/harrystyles/",
+  "scope": "/fantrack/c/harrystyles/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/harrystyles/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

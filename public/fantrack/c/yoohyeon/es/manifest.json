@@ -1,0 +1,24 @@
+{
+  "name": "Yoohyeon — FanTrack",
+  "short_name": "Yoohyeon",
+  "description": "1 trabajos de Yoohyeon — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yoohyeon/es/",
+  "start_url": "/fantrack/c/yoohyeon/es/",
+  "scope": "/fantrack/c/yoohyeon/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yoohyeon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

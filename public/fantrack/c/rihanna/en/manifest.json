@@ -1,0 +1,24 @@
+{
+  "name": "Rihanna — FanTrack",
+  "short_name": "Rihanna",
+  "description": "5 works by Rihanna — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/rihanna/en/",
+  "start_url": "/fantrack/c/rihanna/en/",
+  "scope": "/fantrack/c/rihanna/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rihanna/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

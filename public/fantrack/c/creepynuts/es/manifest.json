@@ -1,0 +1,24 @@
+{
+  "name": "Creepy Nuts — FanTrack",
+  "short_name": "Creepy Nuts",
+  "description": "7 trabajos de Creepy Nuts — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/creepynuts/es/",
+  "start_url": "/fantrack/c/creepynuts/es/",
+  "scope": "/fantrack/c/creepynuts/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/creepynuts/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

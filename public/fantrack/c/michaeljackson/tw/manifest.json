@@ -1,0 +1,24 @@
+{
+  "name": "Michael Jackson — FanTrack",
+  "short_name": "Michael Jackson",
+  "description": "Michael Jackson 的出演與作品 5 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/michaeljackson/tw/",
+  "start_url": "/fantrack/c/michaeljackson/tw/",
+  "scope": "/fantrack/c/michaeljackson/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/michaeljackson/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

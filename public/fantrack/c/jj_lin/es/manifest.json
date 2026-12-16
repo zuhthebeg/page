@@ -1,0 +1,24 @@
+{
+  "name": "JJ Lin — FanTrack",
+  "short_name": "JJ Lin",
+  "description": "7 trabajos de JJ Lin — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/jj_lin/es/",
+  "start_url": "/fantrack/c/jj_lin/es/",
+  "scope": "/fantrack/c/jj_lin/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jj_lin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

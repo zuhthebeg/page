@@ -1,0 +1,24 @@
+{
+  "name": "Kang Daniel — FanTrack",
+  "short_name": "Kang Daniel",
+  "description": "3 works by Kang Daniel — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/kang_daniel/en/",
+  "start_url": "/fantrack/c/kang_daniel/en/",
+  "scope": "/fantrack/c/kang_daniel/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kang_daniel/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

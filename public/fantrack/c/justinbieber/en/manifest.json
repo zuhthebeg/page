@@ -1,0 +1,24 @@
+{
+  "name": "Justin Bieber — FanTrack",
+  "short_name": "Justin Bieber",
+  "description": "5 works by Justin Bieber — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/justinbieber/en/",
+  "start_url": "/fantrack/c/justinbieber/en/",
+  "scope": "/fantrack/c/justinbieber/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/justinbieber/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

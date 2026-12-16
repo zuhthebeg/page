@@ -1,0 +1,24 @@
+{
+  "name": "Oasis — FanTrack",
+  "short_name": "Oasis",
+  "description": "5 works by Oasis — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/oasis/en/",
+  "start_url": "/fantrack/c/oasis/en/",
+  "scope": "/fantrack/c/oasis/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/oasis/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

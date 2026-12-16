@@ -1,0 +1,24 @@
+{
+  "name": "JISOO — FanTrack",
+  "short_name": "JISOO",
+  "description": "3 works by JISOO — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/jisoo/en/",
+  "start_url": "/fantrack/c/jisoo/en/",
+  "scope": "/fantrack/c/jisoo/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jisoo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

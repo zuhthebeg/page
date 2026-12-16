@@ -1,0 +1,24 @@
+{
+  "name": "T.M.Revolution — FanTrack",
+  "short_name": "T.M.Revolution",
+  "description": "4 trabajos de T.M.Revolution — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/tmrevolution/es/",
+  "start_url": "/fantrack/c/tmrevolution/es/",
+  "scope": "/fantrack/c/tmrevolution/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tmrevolution/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "BAE — FanTrack",
+  "short_name": "BAE",
+  "description": "2 trabajos de BAE — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/bae_nmixx/es/",
+  "start_url": "/fantrack/c/bae_nmixx/es/",
+  "scope": "/fantrack/c/bae_nmixx/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/bae_nmixx/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

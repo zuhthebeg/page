@@ -1,0 +1,24 @@
+{
+  "name": "The Lion King — FanTrack",
+  "short_name": "The Lion King",
+  "description": "4 trabajos de The Lion King — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/lionking/es/",
+  "start_url": "/fantrack/c/lionking/es/",
+  "scope": "/fantrack/c/lionking/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lionking/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "탑 — FanTrack",
+  "short_name": "탑",
+  "description": "탑 출연·활동 정보 3건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/top_bigbang/",
+  "start_url": "/fantrack/c/top_bigbang/",
+  "scope": "/fantrack/c/top_bigbang/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/top_bigbang/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

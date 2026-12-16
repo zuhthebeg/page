@@ -1,0 +1,24 @@
+{
+  "name": "Isyana Sarasvati — FanTrack",
+  "short_name": "Isyana Sarasvati",
+  "description": "5 works by Isyana Sarasvati — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/isyanasarasvati/en/",
+  "start_url": "/fantrack/c/isyanasarasvati/en/",
+  "scope": "/fantrack/c/isyanasarasvati/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/isyanasarasvati/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

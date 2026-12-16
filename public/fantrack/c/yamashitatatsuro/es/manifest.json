@@ -1,0 +1,24 @@
+{
+  "name": "山下達郎 — FanTrack",
+  "short_name": "山下達郎",
+  "description": "1 trabajos de 山下達郎 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yamashitatatsuro/es/",
+  "start_url": "/fantrack/c/yamashitatatsuro/es/",
+  "scope": "/fantrack/c/yamashitatatsuro/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yamashitatatsuro/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

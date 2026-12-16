@@ -1,0 +1,24 @@
+{
+  "name": "ZUTOMAYO — FanTrack",
+  "short_name": "ZUTOMAYO",
+  "description": "1 trabajos de ZUTOMAYO — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/zutomayo/es/",
+  "start_url": "/fantrack/c/zutomayo/es/",
+  "scope": "/fantrack/c/zutomayo/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/zutomayo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

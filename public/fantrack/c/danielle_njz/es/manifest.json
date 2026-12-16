@@ -1,0 +1,24 @@
+{
+  "name": "DANIELLE — FanTrack",
+  "short_name": "DANIELLE",
+  "description": "2 trabajos de DANIELLE — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/danielle_njz/es/",
+  "start_url": "/fantrack/c/danielle_njz/es/",
+  "scope": "/fantrack/c/danielle_njz/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/danielle_njz/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

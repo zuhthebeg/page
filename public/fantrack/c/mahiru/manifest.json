@@ -1,0 +1,24 @@
+{
+  "name": "茉ひる — FanTrack",
+  "short_name": "茉ひる",
+  "description": "茉ひる 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/mahiru/",
+  "start_url": "/fantrack/c/mahiru/",
+  "scope": "/fantrack/c/mahiru/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mahiru/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

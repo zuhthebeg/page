@@ -1,0 +1,24 @@
+{
+  "name": "Eric Chou — FanTrack",
+  "short_name": "Eric Chou",
+  "description": "9 works by Eric Chou — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/eric_chou/en/",
+  "start_url": "/fantrack/c/eric_chou/en/",
+  "scope": "/fantrack/c/eric_chou/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eric_chou/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

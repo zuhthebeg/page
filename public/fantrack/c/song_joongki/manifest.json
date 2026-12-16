@@ -1,0 +1,24 @@
+{
+  "name": "송중기 — FanTrack",
+  "short_name": "송중기",
+  "description": "송중기 출연·활동 정보 1건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/song_joongki/",
+  "start_url": "/fantrack/c/song_joongki/",
+  "scope": "/fantrack/c/song_joongki/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/song_joongki/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Mariah Carey — FanTrack",
+  "short_name": "Mariah Carey",
+  "description": "5 works by Mariah Carey — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/mariahcarey/en/",
+  "start_url": "/fantrack/c/mariahcarey/en/",
+  "scope": "/fantrack/c/mariahcarey/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mariahcarey/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

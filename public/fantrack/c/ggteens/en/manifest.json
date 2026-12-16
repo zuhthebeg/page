@@ -1,0 +1,24 @@
+{
+  "name": "GGteens — FanTrack",
+  "short_name": "GGteens",
+  "description": "4 works by GGteens — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/ggteens/en/",
+  "start_url": "/fantrack/c/ggteens/en/",
+  "scope": "/fantrack/c/ggteens/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ggteens/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

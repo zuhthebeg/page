@@ -1,0 +1,24 @@
+{
+  "name": "Michael Bublé — FanTrack",
+  "short_name": "Michael Bublé",
+  "description": "5 works by Michael Bublé — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/michaelbuble/en/",
+  "start_url": "/fantrack/c/michaelbuble/en/",
+  "scope": "/fantrack/c/michaelbuble/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/michaelbuble/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

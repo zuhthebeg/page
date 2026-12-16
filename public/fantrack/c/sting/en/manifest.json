@@ -1,0 +1,24 @@
+{
+  "name": "Sting — FanTrack",
+  "short_name": "Sting",
+  "description": "2 works by Sting — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/sting/en/",
+  "start_url": "/fantrack/c/sting/en/",
+  "scope": "/fantrack/c/sting/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/sting/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

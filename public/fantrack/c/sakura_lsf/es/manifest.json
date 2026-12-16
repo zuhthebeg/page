@@ -1,0 +1,24 @@
+{
+  "name": "SAKURA — FanTrack",
+  "short_name": "SAKURA",
+  "description": "1 trabajos de SAKURA — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/sakura_lsf/es/",
+  "start_url": "/fantrack/c/sakura_lsf/es/",
+  "scope": "/fantrack/c/sakura_lsf/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/sakura_lsf/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

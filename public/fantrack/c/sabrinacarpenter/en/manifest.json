@@ -1,0 +1,24 @@
+{
+  "name": "Sabrina Carpenter — FanTrack",
+  "short_name": "Sabrina Carpenter",
+  "description": "5 works by Sabrina Carpenter — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/sabrinacarpenter/en/",
+  "start_url": "/fantrack/c/sabrinacarpenter/en/",
+  "scope": "/fantrack/c/sabrinacarpenter/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/sabrinacarpenter/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

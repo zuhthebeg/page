@@ -1,0 +1,24 @@
+{
+  "name": "蕭敬騰 — FanTrack",
+  "short_name": "蕭敬騰",
+  "description": "蕭敬騰 출연·활동 정보 8건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/jam_hsiao/",
+  "start_url": "/fantrack/c/jam_hsiao/",
+  "scope": "/fantrack/c/jam_hsiao/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jam_hsiao/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

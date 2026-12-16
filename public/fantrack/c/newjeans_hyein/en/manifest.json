@@ -1,0 +1,24 @@
+{
+  "name": "Hyein — FanTrack",
+  "short_name": "Hyein",
+  "description": "3 works by Hyein — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/newjeans_hyein/en/",
+  "start_url": "/fantrack/c/newjeans_hyein/en/",
+  "scope": "/fantrack/c/newjeans_hyein/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/newjeans_hyein/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "張惠妹 — FanTrack",
+  "short_name": "張惠妹",
+  "description": "張惠妹 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/a_mei/",
+  "start_url": "/fantrack/c/a_mei/",
+  "scope": "/fantrack/c/a_mei/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/a_mei/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

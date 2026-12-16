@@ -1,0 +1,24 @@
+{
+  "name": "Rosalia — FanTrack",
+  "short_name": "Rosalia",
+  "description": "5 works by Rosalia — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/rosalia/en/",
+  "start_url": "/fantrack/c/rosalia/en/",
+  "scope": "/fantrack/c/rosalia/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rosalia/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

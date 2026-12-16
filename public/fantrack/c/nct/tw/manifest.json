@@ -1,0 +1,24 @@
+{
+  "name": "NCT — FanTrack",
+  "short_name": "NCT",
+  "description": "NCT 的出演與作品 5 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/nct/tw/",
+  "start_url": "/fantrack/c/nct/tw/",
+  "scope": "/fantrack/c/nct/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nct/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

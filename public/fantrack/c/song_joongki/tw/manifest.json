@@ -1,0 +1,24 @@
+{
+  "name": "宋仲基 — FanTrack",
+  "short_name": "宋仲基",
+  "description": "宋仲基 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/song_joongki/tw/",
+  "start_url": "/fantrack/c/song_joongki/tw/",
+  "scope": "/fantrack/c/song_joongki/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/song_joongki/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

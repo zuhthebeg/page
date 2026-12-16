@@ -1,0 +1,24 @@
+{
+  "name": "Tate McRae — FanTrack",
+  "short_name": "Tate McRae",
+  "description": "5 works by Tate McRae — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/tatemcrae/en/",
+  "start_url": "/fantrack/c/tatemcrae/en/",
+  "scope": "/fantrack/c/tatemcrae/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tatemcrae/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

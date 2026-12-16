@@ -1,0 +1,24 @@
+{
+  "name": "B'z — FanTrack",
+  "short_name": "B'z",
+  "description": "9 works by B'z — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/b_z/en/",
+  "start_url": "/fantrack/c/b_z/en/",
+  "scope": "/fantrack/c/b_z/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/b_z/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

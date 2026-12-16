@@ -1,0 +1,24 @@
+{
+  "name": "NCT — FanTrack",
+  "short_name": "NCT",
+  "description": "5 works by NCT — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/nct/en/",
+  "start_url": "/fantrack/c/nct/en/",
+  "scope": "/fantrack/c/nct/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nct/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

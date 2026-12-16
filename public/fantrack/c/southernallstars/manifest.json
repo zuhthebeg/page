@@ -1,0 +1,24 @@
+{
+  "name": "サザンオールスターズ — FanTrack",
+  "short_name": "サザンオールスターズ",
+  "description": "サザンオールスターズ 출연·활동 정보 4건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/southernallstars/",
+  "start_url": "/fantrack/c/southernallstars/",
+  "scope": "/fantrack/c/southernallstars/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/southernallstars/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

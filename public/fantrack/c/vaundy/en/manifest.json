@@ -1,0 +1,24 @@
+{
+  "name": "Vaundy — FanTrack",
+  "short_name": "Vaundy",
+  "description": "5 works by Vaundy — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/vaundy/en/",
+  "start_url": "/fantrack/c/vaundy/en/",
+  "scope": "/fantrack/c/vaundy/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/vaundy/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

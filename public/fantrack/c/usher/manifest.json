@@ -1,0 +1,24 @@
+{
+  "name": "어셔 — FanTrack",
+  "short_name": "어셔",
+  "description": "어셔 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/usher/",
+  "start_url": "/fantrack/c/usher/",
+  "scope": "/fantrack/c/usher/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/usher/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

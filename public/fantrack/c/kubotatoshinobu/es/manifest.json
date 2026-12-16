@@ -1,0 +1,24 @@
+{
+  "name": "久保田利伸 — FanTrack",
+  "short_name": "久保田利伸",
+  "description": "2 trabajos de 久保田利伸 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/kubotatoshinobu/es/",
+  "start_url": "/fantrack/c/kubotatoshinobu/es/",
+  "scope": "/fantrack/c/kubotatoshinobu/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kubotatoshinobu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

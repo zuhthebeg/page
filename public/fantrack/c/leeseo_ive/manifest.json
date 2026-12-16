@@ -1,0 +1,24 @@
+{
+  "name": "이서 — FanTrack",
+  "short_name": "이서",
+  "description": "이서 출연·활동 정보 3건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/leeseo_ive/",
+  "start_url": "/fantrack/c/leeseo_ive/",
+  "scope": "/fantrack/c/leeseo_ive/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/leeseo_ive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

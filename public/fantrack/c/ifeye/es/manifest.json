@@ -1,0 +1,24 @@
+{
+  "name": "ifeye — FanTrack",
+  "short_name": "ifeye",
+  "description": "2 trabajos de ifeye — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/ifeye/es/",
+  "start_url": "/fantrack/c/ifeye/es/",
+  "scope": "/fantrack/c/ifeye/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ifeye/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

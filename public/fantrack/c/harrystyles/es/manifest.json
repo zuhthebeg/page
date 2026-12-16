@@ -1,0 +1,24 @@
+{
+  "name": "Harry Styles — FanTrack",
+  "short_name": "Harry Styles",
+  "description": "9 trabajos de Harry Styles — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/harrystyles/es/",
+  "start_url": "/fantrack/c/harrystyles/es/",
+  "scope": "/fantrack/c/harrystyles/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/harrystyles/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

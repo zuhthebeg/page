@@ -1,0 +1,24 @@
+{
+  "name": "AHYEON — FanTrack",
+  "short_name": "AHYEON",
+  "description": "2 works by AHYEON — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/ahyeon/en/",
+  "start_url": "/fantrack/c/ahyeon/en/",
+  "scope": "/fantrack/c/ahyeon/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ahyeon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "아현 — FanTrack",
+  "short_name": "아현",
+  "description": "아현 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/ahyeon/",
+  "start_url": "/fantrack/c/ahyeon/",
+  "scope": "/fantrack/c/ahyeon/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ahyeon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

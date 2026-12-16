@@ -1,0 +1,24 @@
+{
+  "name": "Eiichi Ohtaki — FanTrack",
+  "short_name": "Eiichi Ohtaki",
+  "description": "4 trabajos de Eiichi Ohtaki — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/ohtakieiichi/es/",
+  "start_url": "/fantrack/c/ohtakieiichi/es/",
+  "scope": "/fantrack/c/ohtakieiichi/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ohtakieiichi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

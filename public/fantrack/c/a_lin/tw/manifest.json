@@ -1,0 +1,24 @@
+{
+  "name": "A-Lin — FanTrack",
+  "short_name": "A-Lin",
+  "description": "A-Lin 的出演與作品 6 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/a_lin/tw/",
+  "start_url": "/fantrack/c/a_lin/tw/",
+  "scope": "/fantrack/c/a_lin/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/a_lin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

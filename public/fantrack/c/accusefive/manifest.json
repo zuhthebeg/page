@@ -1,0 +1,24 @@
+{
+  "name": "告五人 — FanTrack",
+  "short_name": "告五人",
+  "description": "告五人 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/accusefive/",
+  "start_url": "/fantrack/c/accusefive/",
+  "scope": "/fantrack/c/accusefive/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/accusefive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

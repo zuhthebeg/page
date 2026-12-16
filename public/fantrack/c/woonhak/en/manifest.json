@@ -1,0 +1,24 @@
+{
+  "name": "WOONHAK — FanTrack",
+  "short_name": "WOONHAK",
+  "description": "5 works by WOONHAK — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/woonhak/en/",
+  "start_url": "/fantrack/c/woonhak/en/",
+  "scope": "/fantrack/c/woonhak/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/woonhak/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

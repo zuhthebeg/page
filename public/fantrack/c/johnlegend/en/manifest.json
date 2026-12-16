@@ -1,0 +1,24 @@
+{
+  "name": "John Legend — FanTrack",
+  "short_name": "John Legend",
+  "description": "5 works by John Legend — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/johnlegend/en/",
+  "start_url": "/fantrack/c/johnlegend/en/",
+  "scope": "/fantrack/c/johnlegend/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/johnlegend/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

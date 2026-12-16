@@ -1,0 +1,24 @@
+{
+  "name": "SOYEON — FanTrack",
+  "short_name": "SOYEON",
+  "description": "5 works by SOYEON — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/soyeon_idle/en/",
+  "start_url": "/fantrack/c/soyeon_idle/en/",
+  "scope": "/fantrack/c/soyeon_idle/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/soyeon_idle/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

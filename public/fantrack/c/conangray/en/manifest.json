@@ -1,0 +1,24 @@
+{
+  "name": "Conan Gray — FanTrack",
+  "short_name": "Conan Gray",
+  "description": "9 works by Conan Gray — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/conangray/en/",
+  "start_url": "/fantrack/c/conangray/en/",
+  "scope": "/fantrack/c/conangray/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/conangray/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

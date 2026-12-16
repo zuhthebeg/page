@@ -1,0 +1,24 @@
+{
+  "name": "Minji — FanTrack",
+  "short_name": "Minji",
+  "description": "3 works by Minji — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/newjeans_minji/en/",
+  "start_url": "/fantrack/c/newjeans_minji/en/",
+  "scope": "/fantrack/c/newjeans_minji/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/newjeans_minji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

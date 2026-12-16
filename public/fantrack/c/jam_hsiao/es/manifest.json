@@ -1,0 +1,24 @@
+{
+  "name": "Jam Hsiao — FanTrack",
+  "short_name": "Jam Hsiao",
+  "description": "8 trabajos de Jam Hsiao — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/jam_hsiao/es/",
+  "start_url": "/fantrack/c/jam_hsiao/es/",
+  "scope": "/fantrack/c/jam_hsiao/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jam_hsiao/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

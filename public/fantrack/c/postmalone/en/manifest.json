@@ -1,0 +1,24 @@
+{
+  "name": "Post Malone — FanTrack",
+  "short_name": "Post Malone",
+  "description": "5 works by Post Malone — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/postmalone/en/",
+  "start_url": "/fantrack/c/postmalone/en/",
+  "scope": "/fantrack/c/postmalone/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/postmalone/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

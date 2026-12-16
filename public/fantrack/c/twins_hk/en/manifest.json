@@ -1,0 +1,24 @@
+{
+  "name": "Twins — FanTrack",
+  "short_name": "Twins",
+  "description": "2 works by Twins — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/twins_hk/en/",
+  "start_url": "/fantrack/c/twins_hk/en/",
+  "scope": "/fantrack/c/twins_hk/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/twins_hk/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

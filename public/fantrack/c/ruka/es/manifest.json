@@ -1,0 +1,24 @@
+{
+  "name": "RUKA — FanTrack",
+  "short_name": "RUKA",
+  "description": "2 trabajos de RUKA — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/ruka/es/",
+  "start_url": "/fantrack/c/ruka/es/",
+  "scope": "/fantrack/c/ruka/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ruka/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

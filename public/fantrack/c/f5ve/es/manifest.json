@@ -1,0 +1,24 @@
+{
+  "name": "F5VE — FanTrack",
+  "short_name": "F5VE",
+  "description": "6 trabajos de F5VE — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/f5ve/es/",
+  "start_url": "/fantrack/c/f5ve/es/",
+  "scope": "/fantrack/c/f5ve/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/f5ve/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

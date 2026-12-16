@@ -1,0 +1,24 @@
+{
+  "name": "Seo Yerin — FanTrack",
+  "short_name": "Seo Yerin",
+  "description": "1 works by Seo Yerin — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/seo_yerin/en/",
+  "start_url": "/fantrack/c/seo_yerin/en/",
+  "scope": "/fantrack/c/seo_yerin/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/seo_yerin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

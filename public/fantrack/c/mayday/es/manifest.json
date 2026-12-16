@@ -1,0 +1,24 @@
+{
+  "name": "Mayday — FanTrack",
+  "short_name": "Mayday",
+  "description": "9 trabajos de Mayday — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/mayday/es/",
+  "start_url": "/fantrack/c/mayday/es/",
+  "scope": "/fantrack/c/mayday/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mayday/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

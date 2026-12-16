@@ -1,0 +1,24 @@
+{
+  "name": "David Tao — FanTrack",
+  "short_name": "David Tao",
+  "description": "9 trabajos de David Tao — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/david_tao/es/",
+  "start_url": "/fantrack/c/david_tao/es/",
+  "scope": "/fantrack/c/david_tao/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/david_tao/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

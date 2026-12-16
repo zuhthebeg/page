@@ -1,0 +1,24 @@
+{
+  "name": "Eason Chan — FanTrack",
+  "short_name": "Eason Chan",
+  "description": "9 trabajos de Eason Chan — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/eason_chan/es/",
+  "start_url": "/fantrack/c/eason_chan/es/",
+  "scope": "/fantrack/c/eason_chan/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eason_chan/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

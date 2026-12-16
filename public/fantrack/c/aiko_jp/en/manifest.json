@@ -1,0 +1,24 @@
+{
+  "name": "aiko — FanTrack",
+  "short_name": "aiko",
+  "description": "5 works by aiko — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/aiko_jp/en/",
+  "start_url": "/fantrack/c/aiko_jp/en/",
+  "scope": "/fantrack/c/aiko_jp/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/aiko_jp/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

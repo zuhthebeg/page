@@ -1,0 +1,24 @@
+{
+  "name": "King Gnu — FanTrack",
+  "short_name": "King Gnu",
+  "description": "5 works by King Gnu — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/kinggnu/en/",
+  "start_url": "/fantrack/c/kinggnu/en/",
+  "scope": "/fantrack/c/kinggnu/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kinggnu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

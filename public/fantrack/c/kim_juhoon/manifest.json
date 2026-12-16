@@ -1,0 +1,24 @@
+{
+  "name": "김주훈 — FanTrack",
+  "short_name": "김주훈",
+  "description": "김주훈 출연·활동 정보 4건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/kim_juhoon/",
+  "start_url": "/fantrack/c/kim_juhoon/",
+  "scope": "/fantrack/c/kim_juhoon/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/kim_juhoon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

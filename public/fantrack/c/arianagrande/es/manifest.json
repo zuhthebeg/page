@@ -1,0 +1,24 @@
+{
+  "name": "Ariana Grande — FanTrack",
+  "short_name": "Ariana Grande",
+  "description": "9 trabajos de Ariana Grande — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/arianagrande/es/",
+  "start_url": "/fantrack/c/arianagrande/es/",
+  "scope": "/fantrack/c/arianagrande/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/arianagrande/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

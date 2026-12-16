@@ -1,0 +1,24 @@
+{
+  "name": "겨울왕국 — FanTrack",
+  "short_name": "겨울왕국",
+  "description": "겨울왕국 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/frozen_elsa/",
+  "start_url": "/fantrack/c/frozen_elsa/",
+  "scope": "/fantrack/c/frozen_elsa/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/frozen_elsa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

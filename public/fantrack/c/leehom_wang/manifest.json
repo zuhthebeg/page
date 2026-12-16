@@ -1,0 +1,24 @@
+{
+  "name": "王力宏 — FanTrack",
+  "short_name": "王力宏",
+  "description": "王力宏 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/leehom_wang/",
+  "start_url": "/fantrack/c/leehom_wang/",
+  "scope": "/fantrack/c/leehom_wang/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/leehom_wang/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

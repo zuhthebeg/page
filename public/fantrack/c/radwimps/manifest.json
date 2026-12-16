@@ -1,0 +1,24 @@
+{
+  "name": "래드윔프스 — FanTrack",
+  "short_name": "래드윔프스",
+  "description": "래드윔프스 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/radwimps/",
+  "start_url": "/fantrack/c/radwimps/",
+  "scope": "/fantrack/c/radwimps/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/radwimps/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

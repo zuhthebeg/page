@@ -1,0 +1,24 @@
+{
+  "name": "Gackt — FanTrack",
+  "short_name": "Gackt",
+  "description": "8 works by Gackt — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/gackt/en/",
+  "start_url": "/fantrack/c/gackt/en/",
+  "scope": "/fantrack/c/gackt/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gackt/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

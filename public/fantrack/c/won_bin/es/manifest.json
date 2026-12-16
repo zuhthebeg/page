@@ -1,0 +1,24 @@
+{
+  "name": "Won Bin — FanTrack",
+  "short_name": "Won Bin",
+  "description": "2 trabajos de Won Bin — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/won_bin/es/",
+  "start_url": "/fantrack/c/won_bin/es/",
+  "scope": "/fantrack/c/won_bin/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/won_bin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

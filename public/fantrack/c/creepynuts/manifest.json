@@ -1,0 +1,24 @@
+{
+  "name": "크리피너츠 — FanTrack",
+  "short_name": "크리피너츠",
+  "description": "크리피너츠 출연·활동 정보 7건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/creepynuts/",
+  "start_url": "/fantrack/c/creepynuts/",
+  "scope": "/fantrack/c/creepynuts/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/creepynuts/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

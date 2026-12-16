@@ -1,0 +1,24 @@
+{
+  "name": "SUGA — FanTrack",
+  "short_name": "SUGA",
+  "description": "SUGA 的出演與作品 5 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/suga/tw/",
+  "start_url": "/fantrack/c/suga/tw/",
+  "scope": "/fantrack/c/suga/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/suga/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

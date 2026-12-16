@@ -1,0 +1,24 @@
+{
+  "name": "Coldplay — FanTrack",
+  "short_name": "Coldplay",
+  "description": "9 trabajos de Coldplay — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/coldplay/es/",
+  "start_url": "/fantrack/c/coldplay/es/",
+  "scope": "/fantrack/c/coldplay/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/coldplay/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

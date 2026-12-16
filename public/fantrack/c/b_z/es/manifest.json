@@ -1,0 +1,24 @@
+{
+  "name": "B'z — FanTrack",
+  "short_name": "B'z",
+  "description": "9 trabajos de B'z — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/b_z/es/",
+  "start_url": "/fantrack/c/b_z/es/",
+  "scope": "/fantrack/c/b_z/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/b_z/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

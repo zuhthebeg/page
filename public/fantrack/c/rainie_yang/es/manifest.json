@@ -1,0 +1,24 @@
+{
+  "name": "Rainie Yang — FanTrack",
+  "short_name": "Rainie Yang",
+  "description": "7 trabajos de Rainie Yang — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/rainie_yang/es/",
+  "start_url": "/fantrack/c/rainie_yang/es/",
+  "scope": "/fantrack/c/rainie_yang/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rainie_yang/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Leehom Wang — FanTrack",
+  "short_name": "Leehom Wang",
+  "description": "9 trabajos de Leehom Wang — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/leehom_wang/es/",
+  "start_url": "/fantrack/c/leehom_wang/es/",
+  "scope": "/fantrack/c/leehom_wang/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/leehom_wang/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

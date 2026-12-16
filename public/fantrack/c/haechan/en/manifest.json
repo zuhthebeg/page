@@ -1,0 +1,24 @@
+{
+  "name": "HAECHAN — FanTrack",
+  "short_name": "HAECHAN",
+  "description": "2 works by HAECHAN — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/haechan/en/",
+  "start_url": "/fantrack/c/haechan/en/",
+  "scope": "/fantrack/c/haechan/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/haechan/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

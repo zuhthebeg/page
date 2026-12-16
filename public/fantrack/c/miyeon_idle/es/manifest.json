@@ -1,0 +1,24 @@
+{
+  "name": "MIYEON — FanTrack",
+  "short_name": "MIYEON",
+  "description": "4 trabajos de MIYEON — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/miyeon_idle/es/",
+  "start_url": "/fantrack/c/miyeon_idle/es/",
+  "scope": "/fantrack/c/miyeon_idle/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/miyeon_idle/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

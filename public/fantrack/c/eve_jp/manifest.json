@@ -1,0 +1,24 @@
+{
+  "name": "Eve — FanTrack",
+  "short_name": "Eve",
+  "description": "Eve 출연·활동 정보 4건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/eve_jp/",
+  "start_url": "/fantrack/c/eve_jp/",
+  "scope": "/fantrack/c/eve_jp/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eve_jp/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

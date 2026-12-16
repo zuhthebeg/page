@@ -1,0 +1,24 @@
+{
+  "name": "BABYMETAL — FanTrack",
+  "short_name": "BABYMETAL",
+  "description": "9 trabajos de BABYMETAL — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/babymetal/es/",
+  "start_url": "/fantrack/c/babymetal/es/",
+  "scope": "/fantrack/c/babymetal/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/babymetal/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

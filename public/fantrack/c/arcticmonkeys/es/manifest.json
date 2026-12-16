@@ -1,0 +1,24 @@
+{
+  "name": "Arctic Monkeys — FanTrack",
+  "short_name": "Arctic Monkeys",
+  "description": "9 trabajos de Arctic Monkeys — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/arcticmonkeys/es/",
+  "start_url": "/fantrack/c/arcticmonkeys/es/",
+  "scope": "/fantrack/c/arcticmonkeys/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/arcticmonkeys/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

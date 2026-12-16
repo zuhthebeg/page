@@ -1,0 +1,24 @@
+{
+  "name": "진 — FanTrack",
+  "short_name": "진",
+  "description": "진 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/jin_bts/",
+  "start_url": "/fantrack/c/jin_bts/",
+  "scope": "/fantrack/c/jin_bts/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jin_bts/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

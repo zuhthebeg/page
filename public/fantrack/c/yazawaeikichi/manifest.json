@@ -1,0 +1,24 @@
+{
+  "name": "矢沢永吉 — FanTrack",
+  "short_name": "矢沢永吉",
+  "description": "矢沢永吉 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/yazawaeikichi/",
+  "start_url": "/fantrack/c/yazawaeikichi/",
+  "scope": "/fantrack/c/yazawaeikichi/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yazawaeikichi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

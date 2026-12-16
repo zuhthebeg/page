@@ -1,0 +1,24 @@
+{
+  "name": "GAEUL — FanTrack",
+  "short_name": "GAEUL",
+  "description": "2 works by GAEUL — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/gaeul_ive/en/",
+  "start_url": "/fantrack/c/gaeul_ive/en/",
+  "scope": "/fantrack/c/gaeul_ive/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gaeul_ive/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

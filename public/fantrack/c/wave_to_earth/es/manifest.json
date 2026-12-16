@@ -1,0 +1,24 @@
+{
+  "name": "wave to earth — FanTrack",
+  "short_name": "wave to earth",
+  "description": "4 trabajos de wave to earth — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/wave_to_earth/es/",
+  "start_url": "/fantrack/c/wave_to_earth/es/",
+  "scope": "/fantrack/c/wave_to_earth/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/wave_to_earth/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

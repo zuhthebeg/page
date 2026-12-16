@@ -1,0 +1,24 @@
+{
+  "name": "Yuqi — FanTrack",
+  "short_name": "Yuqi",
+  "description": "5 works by Yuqi — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/yuqi/en/",
+  "start_url": "/fantrack/c/yuqi/en/",
+  "scope": "/fantrack/c/yuqi/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yuqi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

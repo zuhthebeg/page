@@ -1,0 +1,24 @@
+{
+  "name": "본조비 — FanTrack",
+  "short_name": "본조비",
+  "description": "본조비 출연·활동 정보 9건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/bonjovi/",
+  "start_url": "/fantrack/c/bonjovi/",
+  "scope": "/fantrack/c/bonjovi/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/bonjovi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

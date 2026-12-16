@@ -1,0 +1,24 @@
+{
+  "name": "Jay Chou — FanTrack",
+  "short_name": "Jay Chou",
+  "description": "8 trabajos de Jay Chou — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/jay_chou/es/",
+  "start_url": "/fantrack/c/jay_chou/es/",
+  "scope": "/fantrack/c/jay_chou/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jay_chou/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

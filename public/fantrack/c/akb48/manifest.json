@@ -1,0 +1,24 @@
+{
+  "name": "AKB48 — FanTrack",
+  "short_name": "AKB48",
+  "description": "AKB48 출연·활동 정보 3건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/akb48/",
+  "start_url": "/fantrack/c/akb48/",
+  "scope": "/fantrack/c/akb48/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/akb48/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

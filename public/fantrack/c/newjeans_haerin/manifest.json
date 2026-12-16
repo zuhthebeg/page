@@ -1,0 +1,24 @@
+{
+  "name": "해린 — FanTrack",
+  "short_name": "해린",
+  "description": "해린 출연·활동 정보 3건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/newjeans_haerin/",
+  "start_url": "/fantrack/c/newjeans_haerin/",
+  "scope": "/fantrack/c/newjeans_haerin/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/newjeans_haerin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

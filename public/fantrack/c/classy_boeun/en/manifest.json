@@ -1,0 +1,24 @@
+{
+  "name": "Park Bo-eun — FanTrack",
+  "short_name": "Park Bo-eun",
+  "description": "1 works by Park Bo-eun — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/classy_boeun/en/",
+  "start_url": "/fantrack/c/classy_boeun/en/",
+  "scope": "/fantrack/c/classy_boeun/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/classy_boeun/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

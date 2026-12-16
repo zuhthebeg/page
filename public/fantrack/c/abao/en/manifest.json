@@ -1,0 +1,24 @@
+{
+  "name": "Abao — FanTrack",
+  "short_name": "Abao",
+  "description": "5 works by Abao — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/abao/en/",
+  "start_url": "/fantrack/c/abao/en/",
+  "scope": "/fantrack/c/abao/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/abao/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

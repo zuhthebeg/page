@@ -1,0 +1,24 @@
+{
+  "name": "Aimyon — FanTrack",
+  "short_name": "Aimyon",
+  "description": "5 works by Aimyon — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/aimyon/en/",
+  "start_url": "/fantrack/c/aimyon/en/",
+  "scope": "/fantrack/c/aimyon/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/aimyon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

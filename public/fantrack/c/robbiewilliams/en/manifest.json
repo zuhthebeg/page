@@ -1,0 +1,24 @@
+{
+  "name": "Robbie Williams — FanTrack",
+  "short_name": "Robbie Williams",
+  "description": "5 works by Robbie Williams — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/robbiewilliams/en/",
+  "start_url": "/fantrack/c/robbiewilliams/en/",
+  "scope": "/fantrack/c/robbiewilliams/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/robbiewilliams/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Aimer — FanTrack",
+  "short_name": "Aimer",
+  "description": "9 trabajos de Aimer — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/aimer/es/",
+  "start_url": "/fantrack/c/aimer/es/",
+  "scope": "/fantrack/c/aimer/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/aimer/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

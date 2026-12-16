@@ -1,0 +1,24 @@
+{
+  "name": "Lala Hsu — FanTrack",
+  "short_name": "Lala Hsu",
+  "description": "8 trabajos de Lala Hsu — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/lala_hsu/es/",
+  "start_url": "/fantrack/c/lala_hsu/es/",
+  "scope": "/fantrack/c/lala_hsu/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lala_hsu/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

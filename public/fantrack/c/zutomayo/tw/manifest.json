@@ -1,0 +1,24 @@
+{
+  "name": "ZUTOMAYO — FanTrack",
+  "short_name": "ZUTOMAYO",
+  "description": "ZUTOMAYO 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/zutomayo/tw/",
+  "start_url": "/fantrack/c/zutomayo/tw/",
+  "scope": "/fantrack/c/zutomayo/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/zutomayo/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

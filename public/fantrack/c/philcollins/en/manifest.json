@@ -1,0 +1,24 @@
+{
+  "name": "Phil — FanTrack",
+  "short_name": "Phil",
+  "description": "5 works by Phil — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/philcollins/en/",
+  "start_url": "/fantrack/c/philcollins/en/",
+  "scope": "/fantrack/c/philcollins/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/philcollins/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

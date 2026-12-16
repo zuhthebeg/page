@@ -1,0 +1,24 @@
+{
+  "name": "Dua Lipa — FanTrack",
+  "short_name": "Dua Lipa",
+  "description": "8 trabajos de Dua Lipa — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/dualipa/es/",
+  "start_url": "/fantrack/c/dualipa/es/",
+  "scope": "/fantrack/c/dualipa/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/dualipa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

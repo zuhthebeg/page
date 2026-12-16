@@ -1,0 +1,24 @@
+{
+  "name": "Park Hae-jin — FanTrack",
+  "short_name": "Park Hae-jin",
+  "description": "8 works by Park Hae-jin — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/park_haejin/en/",
+  "start_url": "/fantrack/c/park_haejin/en/",
+  "scope": "/fantrack/c/park_haejin/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/park_haejin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

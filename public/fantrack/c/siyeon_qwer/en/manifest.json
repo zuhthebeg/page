@@ -1,0 +1,24 @@
+{
+  "name": "SIYEON — FanTrack",
+  "short_name": "SIYEON",
+  "description": "1 works by SIYEON — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/siyeon_qwer/en/",
+  "start_url": "/fantrack/c/siyeon_qwer/en/",
+  "scope": "/fantrack/c/siyeon_qwer/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/siyeon_qwer/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

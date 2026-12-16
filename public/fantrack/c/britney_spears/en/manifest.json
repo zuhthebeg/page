@@ -1,0 +1,24 @@
+{
+  "name": "Britney Spears — FanTrack",
+  "short_name": "Britney Spears",
+  "description": "8 works by Britney Spears — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/britney_spears/en/",
+  "start_url": "/fantrack/c/britney_spears/en/",
+  "scope": "/fantrack/c/britney_spears/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/britney_spears/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

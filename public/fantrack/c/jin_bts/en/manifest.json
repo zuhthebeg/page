@@ -1,0 +1,24 @@
+{
+  "name": "Jin — FanTrack",
+  "short_name": "Jin",
+  "description": "2 works by Jin — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/jin_bts/en/",
+  "start_url": "/fantrack/c/jin_bts/en/",
+  "scope": "/fantrack/c/jin_bts/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jin_bts/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

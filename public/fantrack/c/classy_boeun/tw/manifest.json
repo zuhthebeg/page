@@ -1,0 +1,24 @@
+{
+  "name": "Park Bo-eun — FanTrack",
+  "short_name": "Park Bo-eun",
+  "description": "Park Bo-eun 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/classy_boeun/tw/",
+  "start_url": "/fantrack/c/classy_boeun/tw/",
+  "scope": "/fantrack/c/classy_boeun/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/classy_boeun/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

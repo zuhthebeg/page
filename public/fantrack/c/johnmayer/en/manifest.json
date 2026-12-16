@@ -1,0 +1,24 @@
+{
+  "name": "John Mayer — FanTrack",
+  "short_name": "John Mayer",
+  "description": "5 works by John Mayer — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/johnmayer/en/",
+  "start_url": "/fantrack/c/johnmayer/en/",
+  "scope": "/fantrack/c/johnmayer/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/johnmayer/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

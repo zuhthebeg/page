@@ -1,0 +1,24 @@
+{
+  "name": "T.O.P — FanTrack",
+  "short_name": "T.O.P",
+  "description": "6 trabajos de T.O.P — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/bigbang_top/es/",
+  "start_url": "/fantrack/c/bigbang_top/es/",
+  "scope": "/fantrack/c/bigbang_top/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/bigbang_top/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

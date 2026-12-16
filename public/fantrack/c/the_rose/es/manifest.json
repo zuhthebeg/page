@@ -1,0 +1,24 @@
+{
+  "name": "The Rose — FanTrack",
+  "short_name": "The Rose",
+  "description": "4 trabajos de The Rose — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/the_rose/es/",
+  "start_url": "/fantrack/c/the_rose/es/",
+  "scope": "/fantrack/c/the_rose/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/the_rose/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

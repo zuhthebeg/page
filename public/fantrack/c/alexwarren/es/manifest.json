@@ -1,0 +1,24 @@
+{
+  "name": "Alex Warren — FanTrack",
+  "short_name": "Alex Warren",
+  "description": "7 trabajos de Alex Warren — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/alexwarren/es/",
+  "start_url": "/fantrack/c/alexwarren/es/",
+  "scope": "/fantrack/c/alexwarren/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/alexwarren/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

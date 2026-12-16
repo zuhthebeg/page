@@ -1,0 +1,24 @@
+{
+  "name": "브리트니 — FanTrack",
+  "short_name": "브리트니",
+  "description": "브리트니 출연·활동 정보 8건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/britney_spears/",
+  "start_url": "/fantrack/c/britney_spears/",
+  "scope": "/fantrack/c/britney_spears/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/britney_spears/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

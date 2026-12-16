@@ -1,0 +1,24 @@
+{
+  "name": "ONE OK ROCK — FanTrack",
+  "short_name": "ONE OK ROCK",
+  "description": "5 works by ONE OK ROCK — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/oneokrock/en/",
+  "start_url": "/fantrack/c/oneokrock/en/",
+  "scope": "/fantrack/c/oneokrock/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/oneokrock/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

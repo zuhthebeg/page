@@ -1,0 +1,24 @@
+{
+  "name": "SHUHUA — FanTrack",
+  "short_name": "SHUHUA",
+  "description": "2 trabajos de SHUHUA — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/shuhua_idle/es/",
+  "start_url": "/fantrack/c/shuhua_idle/es/",
+  "scope": "/fantrack/c/shuhua_idle/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/shuhua_idle/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

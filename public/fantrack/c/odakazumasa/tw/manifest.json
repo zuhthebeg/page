@@ -1,0 +1,24 @@
+{
+  "name": "小田和正 — FanTrack",
+  "short_name": "小田和正",
+  "description": "小田和正 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/odakazumasa/tw/",
+  "start_url": "/fantrack/c/odakazumasa/tw/",
+  "scope": "/fantrack/c/odakazumasa/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/odakazumasa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

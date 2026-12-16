@@ -1,0 +1,24 @@
+{
+  "name": "Adele — FanTrack",
+  "short_name": "Adele",
+  "description": "9 trabajos de Adele — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/adele/es/",
+  "start_url": "/fantrack/c/adele/es/",
+  "scope": "/fantrack/c/adele/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/adele/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

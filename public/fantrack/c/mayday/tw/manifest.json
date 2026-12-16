@@ -1,0 +1,24 @@
+{
+  "name": "Mayday — FanTrack",
+  "short_name": "Mayday",
+  "description": "Mayday 的出演與作品 9 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/mayday/tw/",
+  "start_url": "/fantrack/c/mayday/tw/",
+  "scope": "/fantrack/c/mayday/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mayday/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

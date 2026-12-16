@@ -1,0 +1,24 @@
+{
+  "name": "GISELLE — FanTrack",
+  "short_name": "GISELLE",
+  "description": "GISELLE 的出演與作品 1 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/giselle/tw/",
+  "start_url": "/fantrack/c/giselle/tw/",
+  "scope": "/fantrack/c/giselle/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/giselle/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

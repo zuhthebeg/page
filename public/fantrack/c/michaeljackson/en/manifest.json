@@ -1,0 +1,24 @@
+{
+  "name": "Michael Jackson — FanTrack",
+  "short_name": "Michael Jackson",
+  "description": "5 works by Michael Jackson — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/michaeljackson/en/",
+  "start_url": "/fantrack/c/michaeljackson/en/",
+  "scope": "/fantrack/c/michaeljackson/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/michaeljackson/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Rami — FanTrack",
+  "short_name": "Rami",
+  "description": "2 trabajos de Rami — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/rami/es/",
+  "start_url": "/fantrack/c/rami/es/",
+  "scope": "/fantrack/c/rami/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rami/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

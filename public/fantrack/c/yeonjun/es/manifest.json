@@ -1,0 +1,24 @@
+{
+  "name": "Yeonjun — FanTrack",
+  "short_name": "Yeonjun",
+  "description": "4 trabajos de Yeonjun — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yeonjun/es/",
+  "start_url": "/fantrack/c/yeonjun/es/",
+  "scope": "/fantrack/c/yeonjun/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yeonjun/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

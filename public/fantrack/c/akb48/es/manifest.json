@@ -1,0 +1,24 @@
+{
+  "name": "AKB48 — FanTrack",
+  "short_name": "AKB48",
+  "description": "3 trabajos de AKB48 — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/akb48/es/",
+  "start_url": "/fantrack/c/akb48/es/",
+  "scope": "/fantrack/c/akb48/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/akb48/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

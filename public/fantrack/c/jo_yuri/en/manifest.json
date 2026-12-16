@@ -1,0 +1,24 @@
+{
+  "name": "JO YURI — FanTrack",
+  "short_name": "JO YURI",
+  "description": "3 works by JO YURI — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/jo_yuri/en/",
+  "start_url": "/fantrack/c/jo_yuri/en/",
+  "scope": "/fantrack/c/jo_yuri/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/jo_yuri/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

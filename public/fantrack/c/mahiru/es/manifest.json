@@ -1,0 +1,24 @@
+{
+  "name": "茉ひる — FanTrack",
+  "short_name": "茉ひる",
+  "description": "2 trabajos de 茉ひる — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/mahiru/es/",
+  "start_url": "/fantrack/c/mahiru/es/",
+  "scope": "/fantrack/c/mahiru/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mahiru/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

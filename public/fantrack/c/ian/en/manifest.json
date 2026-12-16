@@ -1,0 +1,24 @@
+{
+  "name": "IAN — FanTrack",
+  "short_name": "IAN",
+  "description": "5 works by IAN — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/ian/en/",
+  "start_url": "/fantrack/c/ian/en/",
+  "scope": "/fantrack/c/ian/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/ian/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

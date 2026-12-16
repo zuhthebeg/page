@@ -1,0 +1,24 @@
+{
+  "name": "홍은채 — FanTrack",
+  "short_name": "홍은채",
+  "description": "홍은채 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/eunchae_lsf/",
+  "start_url": "/fantrack/c/eunchae_lsf/",
+  "scope": "/fantrack/c/eunchae_lsf/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eunchae_lsf/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

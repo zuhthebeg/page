@@ -1,0 +1,24 @@
+{
+  "name": "Avril Lavigne — FanTrack",
+  "short_name": "Avril Lavigne",
+  "description": "Avril Lavigne 출연·활동 정보 8건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/avril_lavigne/",
+  "start_url": "/fantrack/c/avril_lavigne/",
+  "scope": "/fantrack/c/avril_lavigne/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/avril_lavigne/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

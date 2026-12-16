@@ -1,0 +1,24 @@
+{
+  "name": "Gordon Flanders — FanTrack",
+  "short_name": "Gordon Flanders",
+  "description": "5 works by Gordon Flanders — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/gordon_flanders/en/",
+  "start_url": "/fantrack/c/gordon_flanders/en/",
+  "scope": "/fantrack/c/gordon_flanders/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/gordon_flanders/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

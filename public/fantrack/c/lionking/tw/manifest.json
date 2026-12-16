@@ -1,0 +1,24 @@
+{
+  "name": "獅子王 — FanTrack",
+  "short_name": "獅子王",
+  "description": "獅子王 的出演與作品 4 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/lionking/tw/",
+  "start_url": "/fantrack/c/lionking/tw/",
+  "scope": "/fantrack/c/lionking/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lionking/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

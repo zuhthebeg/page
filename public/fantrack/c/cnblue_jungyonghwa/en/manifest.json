@@ -1,0 +1,24 @@
+{
+  "name": "Jung Yong-hwa — FanTrack",
+  "short_name": "Jung Yong-hwa",
+  "description": "8 works by Jung Yong-hwa — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/cnblue_jungyonghwa/en/",
+  "start_url": "/fantrack/c/cnblue_jungyonghwa/en/",
+  "scope": "/fantrack/c/cnblue_jungyonghwa/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/cnblue_jungyonghwa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

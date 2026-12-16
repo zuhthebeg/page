@@ -1,0 +1,24 @@
+{
+  "name": "Myles — FanTrack",
+  "short_name": "Myles",
+  "description": "3 works by Myles — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/mylessmith/en/",
+  "start_url": "/fantrack/c/mylessmith/en/",
+  "scope": "/fantrack/c/mylessmith/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mylessmith/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

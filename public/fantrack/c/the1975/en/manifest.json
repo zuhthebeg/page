@@ -1,0 +1,24 @@
+{
+  "name": "The 1975 — FanTrack",
+  "short_name": "The 1975",
+  "description": "5 works by The 1975 — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/the1975/en/",
+  "start_url": "/fantrack/c/the1975/en/",
+  "scope": "/fantrack/c/the1975/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/the1975/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Avril Lavigne — FanTrack",
+  "short_name": "Avril Lavigne",
+  "description": "8 trabajos de Avril Lavigne — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/avril_lavigne/es/",
+  "start_url": "/fantrack/c/avril_lavigne/es/",
+  "scope": "/fantrack/c/avril_lavigne/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/avril_lavigne/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

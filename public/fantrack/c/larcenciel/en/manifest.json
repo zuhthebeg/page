@@ -1,0 +1,24 @@
+{
+  "name": "L'Arc~en~Ciel — FanTrack",
+  "short_name": "L'Arc~en~Ciel",
+  "description": "5 works by L'Arc~en~Ciel — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/larcenciel/en/",
+  "start_url": "/fantrack/c/larcenciel/en/",
+  "scope": "/fantrack/c/larcenciel/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/larcenciel/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

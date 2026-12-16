@@ -1,0 +1,24 @@
+{
+  "name": "HANNI — FanTrack",
+  "short_name": "HANNI",
+  "description": "2 works by HANNI — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/hanni_njz/en/",
+  "start_url": "/fantrack/c/hanni_njz/en/",
+  "scope": "/fantrack/c/hanni_njz/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hanni_njz/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

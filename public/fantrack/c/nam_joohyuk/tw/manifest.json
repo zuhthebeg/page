@@ -1,0 +1,24 @@
+{
+  "name": "南柱赫 — FanTrack",
+  "short_name": "南柱赫",
+  "description": "南柱赫 的出演與作品 9 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/nam_joohyuk/tw/",
+  "start_url": "/fantrack/c/nam_joohyuk/tw/",
+  "scope": "/fantrack/c/nam_joohyuk/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/nam_joohyuk/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "HUH YUNJIN — FanTrack",
+  "short_name": "HUH YUNJIN",
+  "description": "2 trabajos de HUH YUNJIN — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/yunjin_lsf/es/",
+  "start_url": "/fantrack/c/yunjin_lsf/es/",
+  "scope": "/fantrack/c/yunjin_lsf/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/yunjin_lsf/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

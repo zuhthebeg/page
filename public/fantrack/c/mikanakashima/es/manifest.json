@@ -1,0 +1,24 @@
+{
+  "name": "Mika Nakashima — FanTrack",
+  "short_name": "Mika Nakashima",
+  "description": "3 trabajos de Mika Nakashima — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/mikanakashima/es/",
+  "start_url": "/fantrack/c/mikanakashima/es/",
+  "scope": "/fantrack/c/mikanakashima/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/mikanakashima/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

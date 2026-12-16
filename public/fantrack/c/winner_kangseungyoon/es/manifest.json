@@ -1,0 +1,24 @@
+{
+  "name": "Kang Seung-yoon — FanTrack",
+  "short_name": "Kang Seung-yoon",
+  "description": "7 trabajos de Kang Seung-yoon — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/winner_kangseungyoon/es/",
+  "start_url": "/fantrack/c/winner_kangseungyoon/es/",
+  "scope": "/fantrack/c/winner_kangseungyoon/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/winner_kangseungyoon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

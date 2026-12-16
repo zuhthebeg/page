@@ -1,0 +1,24 @@
+{
+  "name": "모건월렌 — FanTrack",
+  "short_name": "모건월렌",
+  "description": "모건월렌 출연·활동 정보 5건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/morganwallen/",
+  "start_url": "/fantrack/c/morganwallen/",
+  "scope": "/fantrack/c/morganwallen/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/morganwallen/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

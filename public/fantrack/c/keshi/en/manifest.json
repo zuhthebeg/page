@@ -1,0 +1,24 @@
+{
+  "name": "keshi — FanTrack",
+  "short_name": "keshi",
+  "description": "5 works by keshi — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/keshi/en/",
+  "start_url": "/fantrack/c/keshi/en/",
+  "scope": "/fantrack/c/keshi/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/keshi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

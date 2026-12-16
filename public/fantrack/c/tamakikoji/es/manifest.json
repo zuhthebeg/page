@@ -1,0 +1,24 @@
+{
+  "name": "Koji Tamaki — FanTrack",
+  "short_name": "Koji Tamaki",
+  "description": "2 trabajos de Koji Tamaki — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/tamakikoji/es/",
+  "start_url": "/fantrack/c/tamakikoji/es/",
+  "scope": "/fantrack/c/tamakikoji/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/tamakikoji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Rossa (singer) — FanTrack",
+  "short_name": "Rossa (singer)",
+  "description": "5 works by Rossa (singer) — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/rossa/en/",
+  "start_url": "/fantrack/c/rossa/en/",
+  "scope": "/fantrack/c/rossa/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/rossa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

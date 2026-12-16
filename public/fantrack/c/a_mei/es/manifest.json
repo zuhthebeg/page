@@ -1,0 +1,24 @@
+{
+  "name": "A-Mei — FanTrack",
+  "short_name": "A-Mei",
+  "description": "9 trabajos de A-Mei — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/a_mei/es/",
+  "start_url": "/fantrack/c/a_mei/es/",
+  "scope": "/fantrack/c/a_mei/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/a_mei/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

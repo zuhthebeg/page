@@ -1,0 +1,24 @@
+{
+  "name": "宮本浩次 — FanTrack",
+  "short_name": "宮本浩次",
+  "description": "宮本浩次 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/miyamotohiroji/",
+  "start_url": "/fantrack/c/miyamotohiroji/",
+  "scope": "/fantrack/c/miyamotohiroji/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/miyamotohiroji/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

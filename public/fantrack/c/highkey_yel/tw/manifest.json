@@ -1,0 +1,24 @@
+{
+  "name": "Yel — FanTrack",
+  "short_name": "Yel",
+  "description": "Yel 的出演與作品 3 筆 — 節目、專輯、演唱會一次看完。FanTrack",
+  "id": "/fantrack/c/highkey_yel/tw/",
+  "start_url": "/fantrack/c/highkey_yel/tw/",
+  "scope": "/fantrack/c/highkey_yel/tw/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "zh-Hant",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/highkey_yel/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "박해진 — FanTrack",
+  "short_name": "박해진",
+  "description": "박해진 출연·활동 정보 8건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/park_haejin/",
+  "start_url": "/fantrack/c/park_haejin/",
+  "scope": "/fantrack/c/park_haejin/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/park_haejin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

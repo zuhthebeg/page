@@ -1,0 +1,24 @@
+{
+  "name": "Gen Hoshino — FanTrack",
+  "short_name": "Gen Hoshino",
+  "description": "2 works by Gen Hoshino — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/hoshinogen/en/",
+  "start_url": "/fantrack/c/hoshinogen/en/",
+  "scope": "/fantrack/c/hoshinogen/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hoshinogen/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

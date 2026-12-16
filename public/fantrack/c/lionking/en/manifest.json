@@ -1,0 +1,24 @@
+{
+  "name": "The Lion King — FanTrack",
+  "short_name": "The Lion King",
+  "description": "4 works by The Lion King — TV shows, albums and concerts in one place. FanTrack",
+  "id": "/fantrack/c/lionking/en/",
+  "start_url": "/fantrack/c/lionking/en/",
+  "scope": "/fantrack/c/lionking/en/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "en",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/lionking/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

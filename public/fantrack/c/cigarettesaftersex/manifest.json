@@ -1,0 +1,24 @@
+{
+  "name": "시가렛애프터섹스 — FanTrack",
+  "short_name": "시가렛애프터섹스",
+  "description": "시가렛애프터섹스 출연·활동 정보 8건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/cigarettesaftersex/",
+  "start_url": "/fantrack/c/cigarettesaftersex/",
+  "scope": "/fantrack/c/cigarettesaftersex/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/cigarettesaftersex/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "하니 — FanTrack",
+  "short_name": "하니",
+  "description": "하니 출연·활동 정보 2건 — 방송·앨범·콘서트를 한 곳에서. FanTrack",
+  "id": "/fantrack/c/hanni_njz/",
+  "start_url": "/fantrack/c/hanni_njz/",
+  "scope": "/fantrack/c/hanni_njz/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "ko",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/hanni_njz/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

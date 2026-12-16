@@ -1,0 +1,24 @@
+{
+  "name": "Eve — FanTrack",
+  "short_name": "Eve",
+  "description": "4 trabajos de Eve — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/eve_jp/es/",
+  "start_url": "/fantrack/c/eve_jp/es/",
+  "scope": "/fantrack/c/eve_jp/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/eve_jp/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

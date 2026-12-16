@@ -1,0 +1,24 @@
+{
+  "name": "Whitney Houston — FanTrack",
+  "short_name": "Whitney Houston",
+  "description": "5 trabajos de Whitney Houston — programas, álbumes y conciertos en un solo lugar. FanTrack",
+  "id": "/fantrack/c/whitneyhouston/es/",
+  "start_url": "/fantrack/c/whitneyhouston/es/",
+  "scope": "/fantrack/c/whitneyhouston/es/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141221",
+  "theme_color": "#141221",
+  "lang": "es",
+  "categories": [
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/fantrack/c/whitneyhouston/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
