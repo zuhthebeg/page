@@ -1,5 +1,5 @@
 /* 발자국 Footprints — 구글 타임라인 내보내기를 브라우저 안에서만 파싱·렌더.
-   네트워크 요청은 CARTO 지도 타일뿐. 타임라인 데이터는 어디로도 전송되지 않는다.
+   연감은 기기에서 계산. 지도 타일·랭킹·명시적 Travly 전송은 별도.
    v3: 팔로우 카메라(부동소수 줌) + 비행 아크(150km+ 점프) + i18n 문자열 주입 */
 (function () {
   "use strict";
@@ -31,7 +31,7 @@
     shareCardLeague: "{lg}년 리그",
     shareImgCopied: "✓ 기록 카드가 클립보드에 복사됐어요 — 글에 붙여넣으면 이미지가 첨부됩니다",
     tripsTravly: "이 여행을 Travly에 등록",
-    tripsTravlyNote: "🧭 버튼으로 그 여행 하나만 Travly에 등록해요. 도시·날짜 요약만 전달되고 GPS 좌표 원본은 브라우저 밖으로 나가지 않아요 — 저장은 Travly에서 확인 후 진행됩니다.",
+    tripsTravlyNote: "🧭 선택한 한 여행의 날짜와 요약 경로, 방문지 좌표를 확인 후 Travly로 보냅니다.",
     parsing: "🥾 발자국을 읽는 중… 파일이 크면 몇십 초 걸릴 수 있어요",
     errPng: "이미지 생성에 실패했어요.",
     errPngCors: "지도 타일 보안 정책 때문에 이미지 저장이 막혔어요. 새로고침 후 다시 시도해주세요.",
@@ -107,6 +107,7 @@
       }
       if (seg.visit) {
         var vp = parsePoint(seg.visit.topCandidate && seg.visit.topCandidate.placeLocation);
+        if (vp && st != null && et>st) out.points.push({t:et-1,lat:vp.lat,lng:vp.lng});
         if (vp && st != null) { out.visits.push({ t: st, lat: vp.lat, lng: vp.lng }); out.points.push({ t: st, lat: vp.lat, lng: vp.lng }); }
       }
       if (seg.activity) {
@@ -122,6 +123,8 @@
       if (o.placeVisit) {
         var p = parsePoint(o.placeVisit.location);
         var t = o.placeVisit.duration && ts(o.placeVisit.duration.startTimestamp);
+        var te=o.placeVisit.duration&&ts(o.placeVisit.duration.endTimestamp);
+        if (p && t != null && te>t)out.points.push({t:te-1,lat:p.lat,lng:p.lng});
         if (p && t != null) { out.visits.push({ t: t, lat: p.lat, lng: p.lng }); out.points.push({ t: t, lat: p.lat, lng: p.lng }); }
       }
       if (o.activitySegment) {
@@ -351,6 +354,7 @@
     }
     var homeCc = homeCity ? homeCity[3] : null;
     trips.push({
+      stops: FPGeo.stops(pts,s,endIdx,cur.home,hav,matchCity,localDay),
       t0: pts[s].t, t1: pts[endIdx].t, nights: nDays - 1,
       km: Math.round(km), maxKm: Math.round(cur.maxKm),
       cities: cityOrder, days: dayCity,
@@ -437,6 +441,7 @@
   var DPR = Math.min(2, window.devicePixelRatio || 1);
 
   function resize() {
+    if (!$("#atlas").open) return;
     var w = canvas.parentElement.clientWidth;
     var h = Math.round(Math.min(w * 0.75, window.innerHeight * 0.72));
     canvas.width = w * DPR; canvas.height = h * DPR;
@@ -507,6 +512,7 @@
 
   // ── 렌더 ──
   function render() {
+    if (!$("#atlas").open) return;
     if (!state.data || !state.cam) return;
     var w = canvas.width, h = canvas.height;
     var cam = state.cam;
@@ -899,13 +905,15 @@
     state.duration = state.baseDuration / state.speedMul;
   }
 
-  function loadData(refined) {
+  function loadData(refined,demo) {
+    state.demo=!!demo;
+    $("#atlas").open=false;
+    hideRankUI();
     if (!refined.points.length) { showErr(S.errNoPoints); return; }
     state.fullData = refined;
+    $(".hero").hidden=true;
     state.data = refined;
-    // 리그 배정 — 기록 기간(년) 기준. 보드 기본 탭에 쓰인다
-    var spanY = (refined.stats.to - refined.stats.from) / 31557600000;
-    state.myLeague = spanY <= 1.5 ? 1 : spanY <= 3.5 ? 3 : spanY <= 7 ? 5 : 10;
+
     $("#loader").style.display = "none";
     $("#viewer").style.display = "block";
     var ra = $("#rgA"), rb = $("#rgB");
@@ -917,13 +925,12 @@
     renderTraits(computeTraits(state.data));
     renderTrips(refined.trips || []); // renderDNA보다 먼저 — DNA 카드 CTA가 state.trips를 본다
     renderDNA(computeDNA(state.data));
-    resize();
-    computeOverview();
-    state.progress = 0;
-    snapCamera();
-    play(true);
-    // gifenc 모듈 워밍업 — 콜드 CDN 로드로 첫 GIF 시도가 실패하는 것 방지
-    setTimeout(function () { import("https://cdn.jsdelivr.net/npm/gifenc@1.0.3/+esm").catch(function () {}); }, 2500);
+    state.progress=0;
+    pause();
+    var y=myYears(), title=state.traits.main;
+    state.record={lg:y<=1.5?1:y<=3.5?3:y<=7?5:10, tier:title.tier,name:title.name,
+      km:Math.min(2000000,approxKm(refined.stats.totalKm)),days:Math.min(20000,Math.max(10,Math.round(refined.stats.days/10)*10))};
+    yearbook.start(refined,!!demo,state.record);
     if (window.dataLayer) window.dataLayer.push({ event: "fp_load", fp_points: refined.points.length });
     $("#viewer").scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -954,10 +961,10 @@
     var b = state.regionBBox;
     return !b || (p.lat >= b.minLat && p.lat <= b.maxLat && p.lng >= b.minLng && p.lng <= b.maxLng);
   }
-  function applyRange() {
+  function applyRange(exact) {
     var full = state.fullData;
     if (!full) return;
-    var r = rangeTimes();
+    var r = exact && exact.tA!=null ? exact : rangeTimes();
     var pts = full.points.filter(function (p) { return p.t >= r.tA && p.t <= r.tB && inRegion(p); });
     if (pts.length < 2) { updateRangeLabel(); renderRegionUI(); return; }
     var vis = full.visits.filter(function (v) { return v.t >= r.tA && v.t <= r.tB && inRegion(v); });
@@ -988,7 +995,7 @@
   });
 
   function showErr(msg) { var e = $("#err"); e.classList.remove("busy"); e.textContent = msg; e.style.display = "block"; }
-  function hideErr() { var e = $("#err"); e.classList.remove("busy"); e.style.display = "none"; }
+  function hideErr() { $("#demo").disabled=false;$("#drop").style.pointerEvents="";var e = $("#err"); e.classList.remove("busy"); e.style.display = "none"; }
   function showParsing(mb) {
     var e = $("#err"); e.textContent = S.parsing + " (" + mb + "MB)";
     e.classList.add("busy"); e.style.display = "block";
@@ -998,13 +1005,42 @@
   //    죽는 것 방지). 파서 함수 소스를 그대로 워커에 주입하므로 로직은 한 벌만 유지된다.
   //    결과는 Float64Array(t,lat,lng)로 transfer — 수십만 포인트도 클론 비용 없음.
   var PARSER_FNS = [parsePoint, ts, parseSegments, parseLegacyObjects, parseRecords, parseJson];
+  // Only parse complete object boundaries in the first chunk, never rank a partial file.
+  function previewChunk(text){
+    var match=/^\s*(?:\{\s*"(locations|semanticSegments|timelineObjects)"\s*:\s*)?\[/.exec(text);
+    if(!match)return;
+    var quoted=false,escape=false,level=0,end=-1;
+    for(var i=match[0].length;i<text.length;i++){
+      var c=text[i];
+      if(escape){escape=false;continue}
+      if(quoted&&c==="\\"){escape=true;continue}
+      if(c==='"'){quoted=!quoted;continue}
+      if(quoted)continue;
+      if(c==='{'||c==='[')level++;
+      if(c==='}'||c===']'){
+        level--;
+        if(!level)end=i+1;
+        if(level<0)break;
+      }
+    }
+    if(end<0)return;
+    var preview={points:[],visits:[]};
+    try{
+      if(parseJson(JSON.parse(text.slice(0,end)+(match[1]?"]}":"]")),preview)&&preview.points.length>=20)
+        self.postMessage({preview:preview.points.slice(0,12000)});
+    }catch{}
+  }
   function buildParserWorker() {
     try {
-      var src = PARSER_FNS.map(function (f) { return f.toString(); }).join("\n") +
+      var src = PARSER_FNS.concat([previewChunk]).map(function (f) { return f.toString(); }).join("\n") +
         "\nself.onmessage=function(ev){" +
         "var files=ev.data,out={points:[],visits:[]},okAny=false,sawSettings=false,errName=null;" +
         "for(var i=0;i<files.length;i++){" +
-        "try{var r=parseJson(JSON.parse(new FileReaderSync().readAsText(files[i])),out);" +
+        "try{var f=files[i],reader=new FileReaderSync(),dec=new TextDecoder(),parts=[],step=4194304;"+
+        "for(var off=0;off<f.size;off+=step){parts.push(dec.decode(reader.readAsArrayBuffer(f.slice(off,off+step)),{stream:true}));"+
+        "if(i===0&&off===0&&f.size>step)previewChunk(parts[0]);"+
+        "self.postMessage({progress:Math.floor(100*(i+Math.min(1,(off+step)/f.size))/files.length),n:out.points.length});}"+
+        "parts.push(dec.decode());var r=parseJson(JSON.parse(parts.join('')),out);parts=[];" +
         "if(r==='settings')sawSettings=true;else if(r)okAny=true;}" +
         "catch(e){errName=(e&&e.name)||'Error';}}" +
         "var n=out.points.length,pb=new Float64Array(n*3),j;" +
@@ -1050,7 +1086,7 @@
     });
   }
 
-  function handleFiles(files) {
+  async function handleFiles(files) {
     hideErr();
     if (!files.length) return;
     var list = [], totalMB = 0, tooBig = null;
@@ -1058,11 +1094,28 @@
       if (f.size > 300 * 1024 * 1024) { tooBig = f.name; return; }
       list.push(f); totalMB += f.size / 1048576;
     });
-    if (tooBig) { showErr(tooBig + S.errTooBig); if (!list.length) return; }
+    if (tooBig) { showErr(tooBig + S.errTooBig); return; }
+    $("#demo").disabled=true;$("#drop").style.pointerEvents="none";
     showParsing(Math.max(1, Math.round(totalMB)));
+    await FPGeo.load();
     var w = buildParserWorker();
     if (w) {
-      w.onmessage = function (ev) { w.terminate(); finishParse(ev.data); };
+      var hint="";
+      w.onmessage = function (ev) {
+        if(ev.data.preview){
+          try {
+            var first=refine({points:ev.data.preview,visits:[]}).trips||[];
+            var places=Array.from(new Set(first.flatMap(function(tr){return tr.stops.map(function(s){return s.name||s.cc})})));
+            if(places.length)hint=" · "+({"ko":"미리보기","en":"Preview","zh-Hant":"預覽"}[document.documentElement.lang])+" "+places.slice(0,3).join(" · ");
+          }catch{}
+          return;
+        }
+        if(ev.data.progress!=null){
+          $("#err").textContent=ev.data.progress+"% · "+Math.max(1,Math.round(totalMB))+" MB"+hint;
+          return;
+        }
+        w.terminate();finishParse(ev.data);
+      };
       w.onerror = function () { w.terminate(); parseSync(list); };
       w.postMessage(list);
     } else parseSync(list);
@@ -1070,45 +1123,29 @@
 
   var drop = $("#drop"), fileIn = $("#file");
   drop.addEventListener("click", function () { fileIn.click(); });
-  fileIn.addEventListener("change", function () { handleFiles(fileIn.files); });
+  fileIn.addEventListener("change", function () {
+    if (!fileIn.files.length)return;
+    $("#viewer").style.display="none";$("#loader").style.display="block";pause();
+    handleFiles(fileIn.files);
+  });
   ["dragover", "dragenter"].forEach(function (ev) { drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add("over"); }); });
   ["dragleave", "drop"].forEach(function (ev) { drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove("over"); }); });
   drop.addEventListener("drop", function (e) { handleFiles(e.dataTransfer.files); });
 
   // ── 데모 (해외 점프 포함 — 비행 아크 확인용) ──
-  $("#demo").addEventListener("click", function () {
-    var cities = [
-      [37.5665, 126.9780], [37.4563, 126.7052], [36.3504, 127.3845], [35.1796, 129.0756],
-      [33.4996, 126.5312], [33.2541, 126.5601], [37.5665, 126.9780],
-      [35.6762, 139.6503], [34.6937, 135.5023], [37.5665, 126.9780],
-      [25.0330, 121.5654], [37.5665, 126.9780],
-    ];
-    var out = { points: [], visits: [] };
-    // 총 기간을 계산해 오늘에서 끝나도록 시작일을 역산 (미래 날짜 방지)
-    var gaps = [], total = 0;
-    for (var g = 0; g < cities.length - 1; g++) { var d = 86400000 * (10 + (g % 4) * 5); gaps.push(d); total += d; }
-    var t = Date.now() - total - 86400000;
-    for (var i = 0; i < cities.length - 1; i++) {
-      var a = cities[i], b = cities[i + 1];
-      out.visits.push({ t: t, lat: a[0], lng: a[1] });
-      var far = hav({ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }) > JUMP_KM;
-      if (far) {
-        out.points.push({ t: t, lat: a[0], lng: a[1] });
-        out.points.push({ t: t + 36e5 * 2.5, lat: b[0], lng: b[1] });
-      } else {
-        var steps = 14;
-        for (var sp = 0; sp <= steps; sp++) {
-          var f = sp / steps, curve = Math.sin(f * Math.PI) * 0.15;
-          out.points.push({
-            t: t + f * 36e5 * 4,
-            lat: a[0] + (b[0] - a[0]) * f + curve * (b[1] - a[1]) * 0.12,
-            lng: a[1] + (b[1] - a[1]) * f - curve * (b[0] - a[0]) * 0.12,
-          });
-        }
-      }
-      t += gaps[i];
-    }
-    loadData(refine(out));
+  $("#demo").addEventListener("click", async function () {
+    await FPGeo.load();
+    var out={points:[],visits:[]};
+    var os=[34.69,135.502],tw=[25.04,121.56],home=[37.565,126.978];
+    [[2025,2,os,4],[2025,5,tw,5],[2025,8,[35.18,129.07],3],[2025,11,os,3],
+      [2026,1,[43.06,141.35],6],[2026,3,tw,4],[2026,7,[16.06,108.2],5],[2026,10,os,4]].forEach(function([y,m,loc,n]){
+      function add(d,h,p){out.points.push({t:+new Date(y,m-1,d,h),lat:p[0],lng:p[1]})}
+      for(var i=1;i<=8;i++)add(i,1,home);
+      add(9,5,home);
+      for(i=9;i<9+n;i++){add(i,11,loc); add(i,16,[loc[0]+.018,loc[1]+.011]);add(i,18,loc)}
+      add(9+n,1,home);
+    });
+    loadData(refine(out),true);
   });
 
   // ── PNG 포스터 (전체 뷰 고정) ──
@@ -1268,7 +1305,7 @@
   if (gifShareBtn) gifShareBtn.addEventListener("click", function () { if (lastGifBlob) shareGif(lastGifBlob); });
 
   // ── 재미요소: 온디바이스 칭호/이동유형 계산 + opt-in 랭킹 ──
-  // 칭호는 항상 브라우저에서만 계산된다. 서버로 보내는 건(opt-in 클릭 시) 칭호 텍스트+티어 숫자 둘뿐 — 좌표/경로는 전송 안 함.
+  // 칭호·리그는 브라우저에서 계산. 명시적인 등록만 집계치를 전송한다.
   var BADGES = [
     // 거리 티어(T7/T8)는 다년치 타임라인 기준 — 40,075km(지구 한 바퀴)는 통근만으로도 넘어서 T8이 56%였다(2026-08 리밸런싱)
     { key: "earth", tier: 8, emoji: "🌍", get name() { return S.trBadgeEarth; }, test: function (m) { return m.totalKm >= 300000; } },
@@ -1341,7 +1378,7 @@
   function hideRankUI() {
     if (rankPreview) rankPreview.style.display = "none";
     if (rankResult) rankResult.style.display = "none";
-    if (rankBoard) rankBoard.style.display = "none";
+
   }
 
   function renderTraits(traits) {
@@ -1364,7 +1401,7 @@
     if (rankBtn) rankBtn.textContent = S.rankBtn;
     if (rankConfirm) rankConfirm.textContent = S.rankConfirm;
     if (rankCancel) rankCancel.textContent = S.rankCancel;
-    hideRankUI();
+
   }
 
   // ── 여행 DNA — 방문 좌표를 온디바이스 도시 테이블(cities.js)에 근사 매칭 ──
@@ -1453,6 +1490,7 @@
         ev.stopPropagation();
         var tr = state.trips[Number(el.dataset.i)];
         if (!tr) return;
+        if (!confirm(document.documentElement.lang==="ko"?"이 여행의 날짜, 경로와 방문 지점 좌표를 Travly로 보낼까요?":document.documentElement.lang==="en"?"Send dates, route and stop coordinates for this trip to Travly?":"將這趟旅行的日期、路線及停留點座標傳送至 Travly？")) return;
         window.open("https://travly.cocy.io/import#fptrips=" + encodeFpTrips([tr]), "_blank", "noopener");
         if (window.dataLayer) window.dataLayer.push({ event: "fp_travly_trips", fp_trip_count: 1 });
       });
@@ -1463,7 +1501,7 @@
       box.querySelectorAll(".tp-item.on").forEach(function (e2) { e2.classList.remove("on"); });
     });
   }
-  // Travly 임포트 payload — 도시 이름·국가코드·날짜만. 좌표는 포함하지 않는다(러프 요약 원칙).
+  // Travly 임포트 payload — 날짜와 요약 경로, 방문지 좌표 포함. 사용자 확인 후 전달.
   function isoDate(t) {
     var d = new Date(t), p = function (n) { return (n < 10 ? "0" : "") + n; };
     return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
@@ -1482,11 +1520,11 @@
     var full = state.fullData, tr = state.trips[i];
     if (!full || !tr) return;
     var t0 = full.stats.from, span = (full.stats.to - t0) || 1;
-    var pad = 3 * 36e5; // 여행 전후 3시간 여유 — 출발·귀가 경로 포함
+    var pad = 0; // 여행 전후 3시간 여유 — 출발·귀가 경로 포함
     $("#rgA").value = Math.max(0, Math.floor((tr.t0 - pad - t0) / span * 1000));
     $("#rgB").value = Math.min(1000, Math.ceil((tr.t1 + pad - t0) / span * 1000));
     state.regionBBox = null; state.regionMode = false;
-    updateRangeLabel(); applyRange();
+    updateRangeLabel(); applyRange({tA:tr.t0,tB:tr.t1});
     document.querySelectorAll(".tp-item.on").forEach(function (e2) { e2.classList.remove("on"); });
     if (el) el.classList.add("on");
     $("#map").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1506,7 +1544,7 @@
       box.innerHTML = escHtml(S.dnaFallback).replace("Travly", '<a href="https://travly.cocy.io/" target="_blank" rel="noopener">Travly</a>');
       return;
     }
-    var chips = '<span class="dna-chip dna-home">🏠 ' + escHtml(S.dnaHome) + ' · ' + escHtml(dna.home[0]) + '</span>';
+    var chips = !dna.home ? "" : '<span class="dna-chip dna-home">🏠 ' + escHtml(S.dnaHome) + ' · ' + escHtml(dna.home[0]) + '</span>';
     dna.trips.forEach(function (t) {
       chips += '<span class="dna-chip">' + escHtml(t[0]) + ' <i>' + t[2] + escHtml(S.dnaDays) + '</i></span>';
     });
@@ -1522,14 +1560,15 @@
         : '<a class="dna-btn" href="https://travly.cocy.io/#fp=' + encodeDNA(dna) + '" target="_blank" rel="noopener">' + escHtml(S.dnaBtn) + '</a>') +
       '<div class="dna-note">' + escHtml(S.dnaNote) + '</div>';
     var btn = box.querySelector(".dna-btn");
-    if (btn) btn.addEventListener("click", function () {
+    if (btn) btn.addEventListener("click", function (e) {
+      if(!confirm(document.documentElement.lang==="ko"?"생활권과 여행 도시 요약을 Travly로 보낼까요?":document.documentElement.lang==="en"?"Send home city and trip summaries to Travly?":"將居住城市和旅程摘要傳送至 Travly？")){e.preventDefault();return;}
       if (window.dataLayer) window.dataLayer.push({ event: "fp_travly_dna", fp_trips: dna.trips.length });
     });
   }
 
   function fpUserId() {
     var k = "fp_uid", v = localStorage.getItem(k);
-    if (!v) { v = "fp_" + Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem(k, v); }
+    if (!v) { v = "fp_" + crypto.randomUUID().replace(/-/g,"").slice(0,20); localStorage.setItem(k, v); }
     return v;
   }
 
@@ -1551,87 +1590,26 @@
     return null;
   }
 
-  // 기록 기간별 리그(1·3·5·10년) — 1년치 기록과 13년치 기록이 같은 판에서 겨루지 않게 분리.
-  // years가 없는 옛 등록 행은 기록일수(days)로 근사 분류
-  var LEAGUES = [1, 3, 5, 10];
-  function leagueOf(row) {
-    var y = Number(row.years) || 0;
-    if (!y) {
-      var d = Number(row.days) || 0;
-      return d <= 370 ? 1 : d <= 1100 ? 3 : d <= 1900 ? 5 : 10;
-    }
-    return y <= 1.5 ? 1 : y <= 3.5 ? 3 : y <= 7 ? 5 : 10;
-  }
-  function loadRankBoard(target) {
-    var el = target || rankBoard;
-    if (!el) return;
-    fetch("https://relay.cocy.io/api/rankings/footprints?limit=100").then(function (r) { return r.json(); }).then(function (res) {
-      if (!res.success) return;
-      var uid = fpUserId();
-      var buckets = { 1: [], 3: [], 5: [], 10: [] };
-      (res.rankings || []).forEach(function (row) { buckets[leagueOf(row)].push(row); });
-      // 내 등록 행 → 리그 내 순위. 공유 줄이 기록 멘트+기록 카드로 업그레이드된다
-      LEAGUES.forEach(function (lg) {
-        buckets[lg].forEach(function (row, ri) {
-          if (row.user_id === uid) {
-            state.myRank = {
-              league: lg, pos: ri + 1, total: buckets[lg].length,
-              km: Number(row.km) || 0, days: Number(row.days) || 0,
-              years: Number(row.years) || 0, tier: row.tier, title: row.title,
-            };
-          }
-        });
-      });
-      if (state.myRank) updateShareRow();
-      function rowsHtml(lg) {
-        var rows = buckets[lg].slice(0, 10).map(function (row, i) {
-          var mine = row.user_id === uid;
-          var kmTxt = row.km ? '<i class="rb-km">' + escHtml(fmtApproxKm(row.km)) + '</i>' : '';
-          // 칭호는 저장된 텍스트가 아니라 티어 번호로 현재 로케일에서 렌더 — 리밸런싱/다국어에도 항상 최신 명칭
-          var b = badgeByTier(row.tier);
-          var titleTxt = b ? (b.emoji + " " + b.name) : (row.title || "");
-          return '<div class="rb-row' + (mine ? ' mine' : '') + '"><span>' + (i + 1) + '.</span><span>' +
-            escHtml(row.nickname || S.rankAnon) + '</span><span>' + escHtml(titleTxt) + kmTxt + '</span></div>';
-        }).join("");
-        return rows || '<div class="rb-empty">' + escHtml(S.rankEmpty) + '</div>';
-      }
-      // 기본 탭: 내 데이터의 리그 → 없으면 인원 최다 리그
-      var def = state.myLeague && buckets[state.myLeague].length ? state.myLeague
-        : LEAGUES.reduce(function (a, b) { return buckets[b].length > buckets[a].length ? b : a; }, 1);
-      el.innerHTML = '<div class="rb-head">🏆 ' + escHtml(S.rankBoardTitle) + '</div>' +
-        '<div class="rb-tabs">' + LEAGUES.map(function (lg) {
-          return '<button class="rb-tab' + (lg === def ? ' on' : '') + '" data-lg="' + lg + '">' + lg + escHtml(S.rankLgYear) +
-            '<em>' + buckets[lg].length + '</em></button>';
-        }).join("") + '</div>' +
-        '<div class="rb-body">' + rowsHtml(def) + '</div>';
-      el.querySelectorAll(".rb-tab").forEach(function (tb) {
-        tb.addEventListener("click", function () {
-          el.querySelectorAll(".rb-tab").forEach(function (x) { x.classList.toggle("on", x === tb); });
-          el.querySelector(".rb-body").innerHTML = rowsHtml(Number(tb.dataset.lg));
-        });
-      });
-      el.style.display = "block";
-    }).catch(function () {});
-  }
+  var yearbook = Yearbook({ S:S, esc:escHtml, badge:badgeByTier, replay:function(i){resize();selectTrip(i,null)} });
+  $("#atlas").addEventListener("toggle",function(){
+    if(this.open) resize(); else pause();
+  });
   function myYears() {
     var st = state.fullData && state.fullData.stats;
     if (!st || !st.from || !st.to) return 0;
-    return Math.max(0.1, Math.round(((st.to - st.from) / 31557600000) * 10) / 10);
+    return Math.min(50, Math.max(0.1, Math.round(((st.to - st.from) / 31557600000) * 10) / 10));
   }
 
   var rankBtn = $("#rankbtn"), rankPreview = $("#rankpreview"), rankPayload = $("#rankpayload"),
-    rankConfirm = $("#rankconfirm"), rankCancel = $("#rankcancel"), rankResult = $("#rankresult"), rankBoard = $("#rankboard");
-
-  // 파일 올리기 전에도 랜딩에서 명예의 전당을 볼 수 있게 즉시 로드
-  loadRankBoard($("#rankboard-landing"));
+    rankConfirm = $("#rankconfirm"), rankCancel = $("#rankcancel"), rankResult = $("#rankresult");
 
   if (rankBtn) rankBtn.addEventListener("click", function () {
-    if (!state.traits) return;
-    var t = state.traits.main;
-    var aKm = approxKm(state.data.stats.totalKm);
-    var aDays = Math.max(10, Math.round(state.data.stats.days / 10) * 10);
+    if (!state.record || state.demo || rankConfirm.disabled) return;
+    var t = state.record;
+    var aKm = t.km;
+    var aDays = t.days;
     rankPayload.textContent = S.rankPayload.replace("{title}", t.name).replace("{tier}", t.tier)
-      .replace("{km}", fmtApproxKm(aKm) || "0km").replace("{days}", aDays);
+      .replace("{km}", fmtApproxKm(aKm) || "0km").replace("{days}", aDays)+" · "+myYears()+S.rankLgYear+" · "+({"ko":"임의 ID · 최고 기록 1건만 유지","en":"Random ID · best score only","zh-Hant":"隨機 ID · 只保留最佳紀錄"}[document.documentElement.lang]);
     var nickEl = document.getElementById("ranknick");
     if (nickEl) { nickEl.placeholder = S.rankNickPh; nickEl.value = localStorage.getItem("fp_nick") || ""; }
     rankPreview.style.display = "block";
@@ -1640,148 +1618,53 @@
   });
   if (rankCancel) rankCancel.addEventListener("click", function () { rankPreview.style.display = "none"; });
   if (rankConfirm) rankConfirm.addEventListener("click", function () {
-    if (!state.traits) return;
-    var t = state.traits.main;
+    if (!state.record || state.demo || rankConfirm.disabled || rankPreview.style.display!=="block") return;
+    var t = state.record;
     var nickEl = document.getElementById("ranknick");
     var nick = nickEl ? nickEl.value.trim().slice(0, 16) : "";
     if (nick) localStorage.setItem("fp_nick", nick); else localStorage.removeItem("fp_nick");
     rankConfirm.disabled = true;
     fetch("https://relay.cocy.io/api/rankings/footprints", {
-      method: "POST", headers: { "Content-Type": "application/json" },
+      method: "POST", signal: AbortSignal.timeout(12000), headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         userId: fpUserId(), tier: t.tier, title: t.name,
         nickname: nick || undefined,
-        km: approxKm(state.data.stats.totalKm),
-        days: Math.max(10, Math.round(state.data.stats.days / 10) * 10),
+        km: t.km,
+        days: t.days,
         years: myYears(), // 기록 기간(년) — 리그 분류용
       }),
     }).then(function (r) { return r.json(); }).then(function (res) {
       rankConfirm.disabled = false;
+      if(t!==state.record)return;
       rankPreview.style.display = "none";
       rankResult.style.display = "block";
       if (res.success) {
         var bestB = badgeByTier(res.bestTier);
         rankResult.textContent = (res.updated ? S.rankOk : S.rankKept).replace("{title}", bestB ? bestB.name : res.bestTitle);
-        loadRankBoard();
-        loadRankBoard($("#rankboard-landing"));
+        if(res.updated)rankResult.textContent+=" · "+yearbook.pending();
+
         if (window.dataLayer) window.dataLayer.push({ event: "fp_rank_submit", fp_tier: t.tier });
       } else {
         rankResult.textContent = S.rankErr;
       }
     }).catch(function () {
       rankConfirm.disabled = false;
+      if(t!==state.record)return;
       rankPreview.style.display = "none";
       rankResult.style.display = "block";
       rankResult.textContent = S.rankErr;
     });
   });
 
-  // ─── SNS 공유 줄 — 랭킹 등록자는 리그 순위 멘트+기록 카드 PNG, 미등록은 기본 멘트 ───
-  var rankCardCache = null; // {blob} — myRank 갱신 시 무효화
-
-  function myShareVars() {
-    var m = state.myRank;
-    if (!m) return null;
-    var b = badgeByTier(m.tier);
-    return {
-      km: fmtApproxKm(m.km) || (m.km + "km"),
-      y: m.years || (m.days ? Math.round((m.days / 365) * 10) / 10 : "?"),
-      lg: m.league, r: m.pos,
-      t: b ? (b.emoji + " " + b.name) : (m.title || ""),
-    };
-  }
-  function shareTextFor(net) {
-    var v = myShareVars();
-    if (!v) return S.shareText;
-    var tpl = net === "x" ? S.shareRkX : net === "threads" ? S.shareRkThreads :
-      net === "facebook" ? S.shareRkFb : S.shareRkPlain;
-    return tpl.replace(/\{km\}/g, v.km).replace(/\{y\}/g, v.y).replace(/\{lg\}/g, v.lg)
-      .replace(/\{r\}/g, v.r).replace(/\{t\}/g, v.t);
-  }
-
-  // 기록 카드 PNG — 지도 트레일(있으면) + 리그/순위/칭호/거리. 타일 오염 시 지도 없이 재시도
-  function buildRankCard(cb) {
-    var v = myShareVars();
-    if (!v) return cb(null);
-    if (rankCardCache) return cb(rankCardCache);
-    function attempt(withMap) {
-      try {
-        var W = 1080, H = 1350, mh = 800, topPad = 120;
-        var c = document.createElement("canvas"); c.width = W; c.height = H;
-        var x = c.getContext("2d");
-        x.fillStyle = "#070b14"; x.fillRect(0, 0, W, H);
-        if (withMap && state.data) {
-          var z = zoomToFit(state.data.bbox, W, mh, 13);
-          var cc = bboxCenter(state.data.bbox, z);
-          var cm = merc(cc.lat, cc.lng, z);
-          var pj = function (p) { var m = merc(p.lat, p.lng, z); return { x: m.x - cm.x + W / 2, y: m.y - cm.y + mh / 2 + topPad }; };
-          var n = Math.pow(2, z);
-          var x0 = Math.floor((cm.x - W / 2) / TILE), x1 = Math.floor((cm.x + W / 2) / TILE);
-          var y0 = Math.max(0, Math.floor((cm.y - mh / 2) / TILE)), y1 = Math.min(n - 1, Math.floor((cm.y + mh / 2) / TILE));
-          for (var tx = x0; tx <= x1; tx++) for (var ty = y0; ty <= y1; ty++) {
-            var wx = ((tx % n) + n) % n, key = z + "/" + wx + "/" + ty, img = tileCache[key];
-            if (img && img.complete && img.naturalWidth) x.drawImage(img, Math.round(tx * TILE - cm.x + W / 2), Math.round(ty * TILE - cm.y + mh / 2 + topPad));
-          }
-          x.fillStyle = "rgba(7,11,20,0.45)"; x.fillRect(0, topPad, W, mh);
-          var lastIdx = state.data.points.length - 1;
-          drawPath(x, pj, state.data.points, state.data.jumps, { idx: lastIdx, frac: 1, p: state.data.points[lastIdx] }, W, H, 1.4, true);
-        }
-        x.fillStyle = "#dce6f5"; x.font = "700 44px 'IBM Plex Sans KR', sans-serif";
-        x.fillText(S.posterTitle, 48, 76);
-        // 하단 기록 블록
-        x.fillStyle = "#ffd76a"; x.font = "800 96px 'IBM Plex Mono', monospace";
-        x.fillText("#" + v.r, 48, 1052);
-        var rw = x.measureText("#" + v.r).width;
-        x.fillStyle = "#dce6f5"; x.font = "700 44px 'IBM Plex Sans KR', sans-serif";
-        x.fillText("🏆 " + S.shareCardLeague.replace("{lg}", v.lg), 48 + rw + 28, 1044);
-        x.fillStyle = "#8fa2c0"; x.font = "34px 'IBM Plex Sans KR', sans-serif";
-        x.fillText(v.t, 48, 1124);
-        x.fillStyle = "#3ef08c"; x.font = "700 56px 'IBM Plex Mono', monospace";
-        x.fillText(v.km, 48, 1216);
-        var kmW = x.measureText(v.km).width; // 폰트 축소 전에 측정 — 안 그러면 겹친다
-        x.fillStyle = "#5a6b88"; x.font = "28px 'IBM Plex Mono', monospace";
-        x.fillText(v.y + S.rankLgYear, 48 + kmW + 36, 1216);
-        x.font = "20px 'IBM Plex Mono', monospace";
-        x.fillText(S.brandUrl, 48, 1300);
-        if (withMap && state.data) x.fillText("© CARTO © OpenStreetMap", W - 330, 1300);
-        c.toBlob(function (blob) { rankCardCache = blob; cb(blob); });
-      } catch (e) {
-        if (withMap) attempt(false); else cb(null);
-      }
-    }
-    attempt(true);
-  }
-
-  function shNote(msg) {
-    var el = document.getElementById("shnote");
-    if (!el) return;
-    el.textContent = msg;
-    el.style.display = "block";
-    clearTimeout(shNote._t);
-    shNote._t = setTimeout(function () { el.style.display = "none"; }, 3200);
-  }
-
-  // 인텐트는 동기로 열고(팝업 차단 회피), 기록 카드는 열고 나서 클립보드에 복사해준다
+  // Social links use safe text; only the private yearbook preview exports a card.
+  function shareTextFor(){return yearbook.caption() || S.shareText;}
   function openShare(net) {
-    var text = shareTextFor(net), u = encodeURIComponent(S.pageUrl), t = encodeURIComponent(text);
+    var text = shareTextFor(net), u = encodeURIComponent(yearbook.challenge()), t = encodeURIComponent(text);
     var url = net === "x" ? "https://twitter.com/intent/tweet?text=" + t + "&url=" + u :
       net === "threads" ? "https://www.threads.net/intent/post?text=" + t + "%0A" + u :
       "https://www.facebook.com/sharer/sharer.php?u=" + u + "&quote=" + t;
     window.open(url, "_blank", "noopener");
-    if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: net, fp_rank: state.myRank ? 1 : 0 });
-    if (state.myRank && navigator.clipboard && window.ClipboardItem) {
-      buildRankCard(function (blob) {
-        if (!blob) return;
-        navigator.clipboard.write([new ClipboardItem({ "image/png": blob })])
-          .then(function () { shNote(S.shareImgCopied); }).catch(function () {});
-      });
-    }
-  }
-
-  function updateShareRow() {
-    var cardBtn = document.getElementById("shcard");
-    rankCardCache = null;
-    if (cardBtn) cardBtn.style.display = state.myRank ? "" : "none";
+    if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: net, fp_rank: yearbook.caption() ? 1 : 0 });
   }
 
   (function buildShareRow() {
@@ -1792,42 +1675,24 @@
       '<button class="sh" data-net="x">𝕏</button>' +
       '<button class="sh" data-net="threads">Threads</button>' +
       '<button class="sh" data-net="facebook">Facebook</button>' +
-      '<button class="sh" id="shcard" style="display:none">🖼 ' + escHtml(S.shareCardBtn) + '</button>' +
       '<button class="sh" id="shcopy">🔗 ' + escHtml(S.shareLink) + '</button>' +
       (navigator.share ? '<button class="sh" id="shsys">📤 ' + escHtml(S.shareSys) + '</button>' : '') +
       '<div class="sh-note" id="shnote" style="display:none"></div>';
     el.querySelectorAll("button.sh[data-net]").forEach(function (b) {
       b.addEventListener("click", function () { openShare(b.dataset.net); });
     });
-    document.getElementById("shcard").addEventListener("click", function () {
-      buildRankCard(function (blob) {
-        if (!blob) return;
-        var a = document.createElement("a");
-        a.href = URL.createObjectURL(blob);
-        a.download = "footprints-rank.png";
-        a.click();
-        if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: "card" });
-      });
-    });
     document.getElementById("shcopy").addEventListener("click", function (ev) {
-      navigator.clipboard.writeText(shareTextFor("plain") + "\n" + S.pageUrl).then(function () {
+      navigator.clipboard.writeText(shareTextFor("plain") + "\n" + yearbook.challenge()).then(function () {
         ev.target.textContent = "✓ " + S.copied;
         setTimeout(function () { ev.target.textContent = "🔗 " + S.shareLink; }, 1800);
       }).catch(function () {});
-      if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: "copy", fp_rank: state.myRank ? 1 : 0 });
+      if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: "copy", fp_rank: yearbook.caption() ? 1 : 0 });
     });
     var sys = document.getElementById("shsys");
     if (sys) sys.addEventListener("click", function () {
       var text = shareTextFor("plain");
-      buildRankCard(function (blob) {
-        var payload = { title: S.shareTitle, text: text, url: S.pageUrl };
-        if (blob) {
-          var file = new File([blob], "footprints-rank.png", { type: "image/png" });
-          if (navigator.canShare && navigator.canShare({ files: [file] })) payload = { title: S.shareTitle, text: text + "\n" + S.pageUrl, files: [file] };
-        }
-        navigator.share(payload).catch(function () {});
-      });
-      if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: "system", fp_rank: state.myRank ? 1 : 0 });
+      navigator.share({title:S.shareTitle,text:text,url:yearbook.challenge()}).catch(function(){});
+      if (window.dataLayer) window.dataLayer.push({ event: "fp_share_ext", fp_net: "system", fp_rank: yearbook.caption() ? 1 : 0 });
     });
   })();
 })();

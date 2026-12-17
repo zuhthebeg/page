@@ -11,8 +11,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- AdSense: managed via GTM auto-ads (ca-pub-6634731722045607) -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>足跡 — 把 Google 時間軸變成你的旅行地圖（不上傳）</title>
-<meta name="description" content="把 Google 地圖時間軸匯出檔拖進來，一年的移動軌跡就會在暗色地圖上動起來 — 飛行弧線、跟隨鏡頭、距離統計、可分享的海報與影片。全部在瀏覽器內完成，不上傳任何資料。">
+<title>足跡旅行年鑑 — 我的旅行排第幾？</title>
+<meta name="description" content="用 Google 時間軸找出重遊城市與各國旅遊天數，比較聯賽排名。檔案留在裝置上，分享卡片不顯示地點。">
 <meta name="keywords" content="Google 時間軸, 位置紀錄地圖, 旅行地圖製作, Timeline.json, 一年旅行回顧">
 <link rel="canonical" href="https://page.cocy.io/footprints/tw/">
 <link rel="alternate" hreflang="ko" href="https://page.cocy.io/footprints/">
@@ -20,18 +20,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="alternate" hreflang="zh-Hant" href="https://page.cocy.io/footprints/tw/">
 <link rel="alternate" hreflang="x-default" href="https://page.cocy.io/footprints/en/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="足跡 — 一年的旅程，一張地圖">
-<meta property="og:description" content="拖入 Google 時間軸檔案：路線動畫、飛行弧線、統計、可分享海報與影片。不上傳任何資料。">
+<meta property="og:title" content="足跡旅行年鑑 — 我的旅行排第幾？">
+<meta property="og:description" content="用 Google 時間軸找出重遊城市與各國旅遊天數，比較聯賽排名。檔案留在裝置上，分享卡片不顯示地點。">
 <meta property="og:url" content="https://page.cocy.io/footprints/tw/">
 <meta property="og:image" content="https://page.cocy.io/footprints/og-tw.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="足跡 — 一年的旅程，一張地圖">
-<meta name="twitter:description" content="Google 時間軸旅行地圖動畫。不上傳任何資料。">
+<meta name="twitter:title" content="足跡旅行年鑑 — 我的旅行排第幾？">
+<meta name="twitter:description" content="用 Google 時間軸找出重遊城市與各國旅遊天數，比較聯賽排名。檔案留在裝置上，分享卡片不顯示地點。">
 <link rel="icon" type="image/svg+xml" href="/footprints/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/footprints/footprints.css?v=15">
+<link rel="stylesheet" href="/footprints/yearbook.css?v=1">
 <style>body{font-family:"Noto Sans TC",-apple-system,sans-serif}</style>
 <script type="application/ld+json">
 {
@@ -66,8 +67,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="hero">
     <div class="tape"><span class="dot"></span>On-device Travel Map</div>
-    <h1>這一年去過的每個地方，<br><span class="hl">畫成一張地圖。</span></h1>
-    <p class="sub">把 Google 地圖時間軸匯出檔（Timeline.json）拖進來，你的移動軌跡就會在暗色地圖上動起來 — 長途以飛行弧線呈現、鏡頭跟著旅程移動，還有距離統計與可分享的海報、影片。</p>
+    <h1>足跡旅行年鑑 — 我的旅行排第幾？</h1>
+    <p class="sub">用 Google 時間軸找出重遊城市與各國旅遊天數，比較聯賽排名。檔案留在裝置上，分享卡片不顯示地點。</p>
     <div class="privacy-pill">🔒 檔案不會離開瀏覽器 — 不上傳、不需帳號、全部在你的裝置內處理</div>
   </section>
 
@@ -79,11 +80,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <input type="file" id="file" accept=".json,application/json" multiple hidden>
     <div class="demo-row"><button id="demo">先用範例試試 — 不需要檔案</button></div>
-    <div class="err" id="err"></div>
+    <div class="err" id="err" role="status"></div>
     <div class="rank-board" id="rankboard-landing"></div>
   </section>
 
   <section class="panel" id="viewer">
+    <div id="book"></div>
+    <div class="yactions"><button id="cardBtn"></button><div id="entry"></div></div>
+    <section id="league"></section>
+    <div id="travelTabs" class="ytabs"></div><div id="routes"></div><p id="ynote"></p>
+    <dialog id="ycard"><form method="dialog"><button aria-label="Close">×</button></form><canvas width="900" height="1000"></canvas><p></p><button id="ysave"></button><button id="ycopy"></button><button id="ysend"></button></dialog>
+    <details id="atlas"><summary>Map</summary>
     <canvas id="map"></canvas>
     <div class="controls">
       <button id="play">▶ 播放</button>
@@ -129,7 +136,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p id="rankpayload"></p>
         <div class="rp-actions"><button id="rankconfirm">送出</button><button id="rankcancel">取消</button></div>
       </div>
-      <div class="rank-result" id="rankresult"></div>
+      <div class="rank-result" id="rankresult" role="status"></div>
       <div class="rank-board" id="rankboard"></div>
     </div>
     <div class="export-row">
@@ -143,6 +150,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img id="gifpreview" alt="GIF preview">
       <div class="gr-actions"><button id="gifdl">⬇ 下載</button><button id="gifshare">📤 分享</button></div>
     </div>
+    </details>
     <div class="travly">✈️ 正在計畫下一趟旅行？試試我們的 AI 旅行規劃 <a href="https://travly.cocy.io/" target="_blank" rel="noopener">Travly</a>。</div>
     <div class="promo-row">
       <a href="https://game.cocy.io/voicematch/" target="_blank" rel="noopener"><span class="pi">🎤</span><span><b>聲音雙胞胎</b><span>唱 10 秒，找出和你聲音最像的歌手</span></span></a>
@@ -164,9 +172,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2><span class="num">02</span>隱私 — 由架構保證</h2>
     <div class="cardgrid">
       <div class="icard"><b>📵 不上傳</b><span>這個頁面根本沒有能接收位置資料的伺服器。解析、繪製、影片生成全部在瀏覽器內完成。</span></div>
-      <div class="icard"><b>🗺️ 唯一的網路請求：地圖圖磚</b><span>底圖來自 CARTO，只會請求畫面可見區域的圖磚編號 — 僅此而已。</span></div>
+      <div class="icard"><b>🗺️ 地圖圖磚</b><span>開啟地圖會向 CARTO 請求可見區域的圖磚編號。</span></div>
       <div class="icard"><b>🗑️ 不留痕跡</b><span>關掉分頁就結束。不用 Cookie，也不儲存你的位置資料。</span></div>
-      <div class="icard"><b>🔍 可驗證</b><span>一個未壓縮的純 JS 檔案，打開開發者工具就能自己確認。</span></div>
+      <div class="icard"><b>🔍 旅行者聯賽</b><span>在裝置上比較。主動登錄才會傳送暱稱、稱號、概略里程、期間及隨機瀏覽器 ID。</span></div>
     </div>
   </section>
 
@@ -207,7 +215,7 @@ window.FP_STR = {
   shareCardLeague: "{lg} 年聯賽",
   shareImgCopied: "✓ 已複製紀錄卡 — 貼上貼文即可附圖",
   tripsTravly: "把這趟旅程存到 Travly",
-  tripsTravlyNote: "🧭 按鈕只會把那一趟旅程存到 Travly。只傳送城市與日期摘要 — 原始 GPS 座標不會離開瀏覽器，要在 Travly 確認後才會儲存。",
+  tripsTravlyNote: "🧭 確認後將這趟旅行的日期、路線與停留點座標傳至 Travly。",
   parsing: "🥾 正在讀取你的足跡…檔案較大時可能需要一分鐘",
   errPng: "圖片生成失敗。",
   errPngCors: "地圖圖磚的安全政策擋住了匯出。請重新整理後再試。",
@@ -243,6 +251,8 @@ window.FP_STR = {
 };
 </script>
 <script src="/footprints/cities.js?v=1"></script>
-<script src="/footprints/footprints.js?v=29"></script>
+<script src="/footprints/geography.js?v=1"></script>
+<script src="/footprints/yearbook.js?v=1"></script>
+<script src="/footprints/footprints.js?v=30"></script>
 </body>
 </html>

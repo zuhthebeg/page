@@ -11,8 +11,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- AdSense: managed via GTM auto-ads (ca-pub-6634731722045607) -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Footprints — Turn Your Google Timeline into a Travel Map (No Upload)</title>
-<meta name="description" content="Drop your Google Maps Timeline export and watch a year of travel animate on a dark map — flight arcs, follow camera, distance stats, and a shareable poster or video. 100% in your browser, nothing uploaded.">
+<title>Footprints Yearbook — Where do you rank?</title>
+<meta name="description" content="Discover repeat visits and travel days from Google Timeline. Compare your league rank and share a location-free card. Your file stays on your device.">
 <meta name="keywords" content="google timeline visualizer, location history map, travel map maker, Timeline.json viewer, year in travel">
 <link rel="canonical" href="https://page.cocy.io/footprints/en/">
 <link rel="alternate" hreflang="ko" href="https://page.cocy.io/footprints/">
@@ -20,18 +20,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="alternate" hreflang="zh-Hant" href="https://page.cocy.io/footprints/tw/">
 <link rel="alternate" hreflang="x-default" href="https://page.cocy.io/footprints/en/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Footprints — A Year of Your Travels on One Map">
-<meta property="og:description" content="Drop your Google Timeline file: animated route, flight arcs, stats, shareable poster & video. Nothing uploaded.">
+<meta property="og:title" content="Footprints Yearbook — Where do you rank?">
+<meta property="og:description" content="Discover repeat visits and travel days from Google Timeline. Compare your league rank and share a location-free card. Your file stays on your device.">
 <meta property="og:url" content="https://page.cocy.io/footprints/en/">
 <meta property="og:image" content="https://page.cocy.io/footprints/og-en.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Footprints — A Year of Your Travels on One Map">
-<meta name="twitter:description" content="Animated travel map from your Google Timeline. Nothing uploaded.">
+<meta name="twitter:title" content="Footprints Yearbook — Where do you rank?">
+<meta name="twitter:description" content="Discover repeat visits and travel days from Google Timeline. Compare your league rank and share a location-free card. Your file stays on your device.">
 <link rel="icon" type="image/svg+xml" href="/footprints/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/footprints/footprints.css?v=15">
+<link rel="stylesheet" href="/footprints/yearbook.css?v=1">
 <style>body{font-family:"IBM Plex Sans",-apple-system,sans-serif}</style>
 <script type="application/ld+json">
 {
@@ -66,8 +67,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="hero">
     <div class="tape"><span class="dot"></span>On-device Travel Map</div>
-    <h1>A year of everywhere you went,<br><span class="hl">on one map.</span></h1>
-    <p class="sub">Drop your Google Maps Timeline export (Timeline.json) and watch your routes animate across a dark map — flight arcs for long hops, a camera that follows your journey, distance stats, and a shareable poster or video.</p>
+    <h1>Footprints Yearbook — Where do you rank?</h1>
+    <p class="sub">Discover repeat visits and travel days from Google Timeline. Compare your league rank and share a location-free card. Your file stays on your device.</p>
     <div class="privacy-pill">🔒 Your file never leaves the browser — no upload, no account, everything on-device</div>
   </section>
 
@@ -79,11 +80,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <input type="file" id="file" accept=".json,application/json" multiple hidden>
     <div class="demo-row"><button id="demo">Try the sample first — no file needed</button></div>
-    <div class="err" id="err"></div>
+    <div class="err" id="err" role="status"></div>
     <div class="rank-board" id="rankboard-landing"></div>
   </section>
 
   <section class="panel" id="viewer">
+    <div id="book"></div>
+    <div class="yactions"><button id="cardBtn"></button><div id="entry"></div></div>
+    <section id="league"></section>
+    <div id="travelTabs" class="ytabs"></div><div id="routes"></div><p id="ynote"></p>
+    <dialog id="ycard"><form method="dialog"><button aria-label="Close">×</button></form><canvas width="900" height="1000"></canvas><p></p><button id="ysave"></button><button id="ycopy"></button><button id="ysend"></button></dialog>
+    <details id="atlas"><summary>Map</summary>
     <canvas id="map"></canvas>
     <div class="controls">
       <button id="play">▶ Play</button>
@@ -129,7 +136,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p id="rankpayload"></p>
         <div class="rp-actions"><button id="rankconfirm">Submit</button><button id="rankcancel">Cancel</button></div>
       </div>
-      <div class="rank-result" id="rankresult"></div>
+      <div class="rank-result" id="rankresult" role="status"></div>
       <div class="rank-board" id="rankboard"></div>
     </div>
     <div class="export-row">
@@ -143,6 +150,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img id="gifpreview" alt="GIF preview">
       <div class="gr-actions"><button id="gifdl">⬇ Download</button><button id="gifshare">📤 Share</button></div>
     </div>
+    </details>
     <div class="travly">✈️ Planning your next trip? Try <a href="https://travly.cocy.io/" target="_blank" rel="noopener">Travly</a>, our AI travel planner.</div>
     <div class="promo-row">
       <a href="https://game.cocy.io/voicematch/" target="_blank" rel="noopener"><span class="pi">🎤</span><span><b>Voice Twin</b><span>Sing 10 seconds, find the singer who shares your voice</span></span></a>
@@ -164,9 +172,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2><span class="num">02</span>Privacy — guaranteed by architecture</h2>
     <div class="cardgrid">
       <div class="icard"><b>📵 No upload</b><span>This page has no server that could receive location data. Parsing, rendering, and video encoding all happen in your browser.</span></div>
-      <div class="icard"><b>🗺️ Only network: map tiles</b><span>The base map comes from CARTO. Tile numbers for the visible area are requested — nothing more.</span></div>
+      <div class="icard"><b>🗺️ Map tiles</b><span>Opening the map requests tile numbers for the visible region from CARTO.</span></div>
       <div class="icard"><b>🗑️ No traces</b><span>Close the tab and it's gone. No cookies, no storage of your location data.</span></div>
-      <div class="icard"><b>🔍 Verifiable</b><span>One plain, unminified JS file. Check it yourself in DevTools.</span></div>
+      <div class="icard"><b>🔍 Traveller leagues</b><span>Compare locally. Only registration sends a nickname, title, rounded distance, duration and random browser ID.</span></div>
     </div>
   </section>
 
@@ -207,7 +215,7 @@ window.FP_STR = {
   shareCardLeague: "{lg}-yr league",
   shareImgCopied: "✓ Record card copied — paste it into your post to attach",
   tripsTravly: "Save this trip to Travly",
-  tripsTravlyNote: "The 🧭 button saves that single trip to Travly. Only city & date summaries are handed over — raw GPS coordinates never leave your browser. Nothing is saved until you confirm in Travly.",
+  tripsTravlyNote: "🧭 Confirm before sending trip dates, route and stop coordinates to Travly.",
   parsing: "🥾 Reading your footprints… large files can take a minute",
   errPng: "Failed to generate the image.",
   errPngCors: "Map tile security policy blocked the export. Refresh and try again.",
@@ -243,6 +251,8 @@ window.FP_STR = {
 };
 </script>
 <script src="/footprints/cities.js?v=1"></script>
-<script src="/footprints/footprints.js?v=29"></script>
+<script src="/footprints/geography.js?v=1"></script>
+<script src="/footprints/yearbook.js?v=1"></script>
+<script src="/footprints/footprints.js?v=30"></script>
 </body>
 </html>

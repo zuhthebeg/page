@@ -11,8 +11,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- AdSense: managed via GTM auto-ads (ca-pub-6634731722045607) -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>발자국 — 구글 타임라인으로 만드는 나의 여행 지도 (업로드 없음)</title>
-<meta name="description" content="구글지도 타임라인 내보내기 파일을 브라우저에 놓으면 1년의 이동 경로가 지도 위에 애니메이션으로 그려집니다. 총 이동거리·방문 장소 통계와 공유용 포스터·영상까지, 파일 업로드 없이 전부 기기 안에서 처리.">
+<title>발자국 여행 연감 — 내 여행, 몇 등일까?</title>
+<meta name="description" content="구글 타임라인에서 자주 찾은 도시와 나라별 여행일을 찾고, 내 리그 순위를 비교해 보세요. 원본은 기기에서만 읽고 장소를 가린 카드로 공유해요.">
 <meta name="keywords" content="구글 타임라인, 타임라인 시각화, 위치기록 지도, 여행 지도 만들기, 이동경로 시각화, Timeline.json">
 <link rel="canonical" href="https://page.cocy.io/footprints/">
 <link rel="alternate" hreflang="ko" href="https://page.cocy.io/footprints/">
@@ -20,18 +20,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="alternate" hreflang="zh-Hant" href="https://page.cocy.io/footprints/tw/">
 <link rel="alternate" hreflang="x-default" href="https://page.cocy.io/footprints/en/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="발자국 — 내 1년의 이동 경로를 한 장의 지도로">
-<meta property="og:description" content="구글 타임라인 파일을 놓으면 여행 경로 애니메이션 + 통계 포스터가 나옵니다. 업로드 없음, 전부 브라우저 안에서.">
+<meta property="og:title" content="발자국 여행 연감 — 내 여행, 몇 등일까?">
+<meta property="og:description" content="구글 타임라인에서 자주 찾은 도시와 나라별 여행일을 찾고, 내 리그 순위를 비교해 보세요. 원본은 기기에서만 읽고 장소를 가린 카드로 공유해요.">
 <meta property="og:url" content="https://page.cocy.io/footprints/">
 <meta property="og:image" content="https://page.cocy.io/footprints/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="발자국 — 내 1년의 이동 경로를 한 장의 지도로">
-<meta name="twitter:description" content="구글 타임라인 파일을 놓으면 여행 경로 애니메이션 + 통계 포스터. 업로드 없음.">
+<meta name="twitter:title" content="발자국 여행 연감 — 내 여행, 몇 등일까?">
+<meta name="twitter:description" content="구글 타임라인에서 자주 찾은 도시와 나라별 여행일을 찾고, 내 리그 순위를 비교해 보세요. 원본은 기기에서만 읽고 장소를 가린 카드로 공유해요.">
 <link rel="icon" type="image/svg+xml" href="/footprints/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/footprints/footprints.css?v=15">
+<link rel="stylesheet" href="/footprints/yearbook.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,8 +66,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="hero">
     <div class="tape"><span class="dot"></span>On-device Travel Map</div>
-    <h1>구글이 기록한 내 1년의 이동,<br><span class="hl">한 장의 지도로.</span></h1>
-    <p class="sub">구글지도 타임라인 내보내기 파일(Timeline.json)을 여기에 놓으면, 이동 경로가 다크 맵 위에 애니메이션으로 그려지고 총 이동거리·방문 장소 통계와 함께 공유용 포스터·영상으로 저장됩니다.</p>
+    <h1>발자국 여행 연감 — 내 여행, 몇 등일까?</h1>
+    <p class="sub">구글 타임라인에서 자주 찾은 도시와 나라별 여행일을 찾고, 내 리그 순위를 비교해 보세요. 원본은 기기에서만 읽고 장소를 가린 카드로 공유해요.</p>
     <div class="privacy-pill">🔒 파일은 브라우저 밖으로 나가지 않습니다 — 서버 업로드 없음, 계정 불필요, 전부 기기 안에서 처리</div>
   </section>
 
@@ -78,11 +79,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <input type="file" id="file" accept=".json,application/json" multiple hidden>
     <div class="demo-row"><button id="demo">파일 없이 샘플로 먼저 보기</button></div>
-    <div class="err" id="err"></div>
+    <div class="err" id="err" role="status"></div>
     <div class="rank-board" id="rankboard-landing"></div>
   </section>
 
   <section class="panel" id="viewer">
+    <div id="book"></div>
+    <div class="yactions"><button id="cardBtn"></button><div id="entry"></div></div>
+    <section id="league"></section>
+    <div id="travelTabs" class="ytabs"></div><div id="routes"></div><p id="ynote"></p>
+    <dialog id="ycard"><form method="dialog"><button aria-label="Close">×</button></form><canvas width="900" height="1000"></canvas><p></p><button id="ysave"></button><button id="ycopy"></button><button id="ysend"></button></dialog>
+    <details id="atlas"><summary>Map</summary>
     <canvas id="map"></canvas>
     <div class="controls">
       <button id="play">▶ 재생</button>
@@ -128,7 +135,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p id="rankpayload"></p>
         <div class="rp-actions"><button id="rankconfirm">등록하기</button><button id="rankcancel">취소</button></div>
       </div>
-      <div class="rank-result" id="rankresult"></div>
+      <div class="rank-result" id="rankresult" role="status"></div>
       <div class="rank-board" id="rankboard"></div>
     </div>
     <div class="export-row">
@@ -142,6 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img id="gifpreview" alt="GIF preview">
       <div class="gr-actions"><button id="gifdl">⬇ 저장</button><button id="gifshare">📤 공유</button></div>
     </div>
+    </details>
     <div class="travly">✈️ 다음 여행을 계획 중이라면 — AI 여행 플래너 <a href="https://travly.cocy.io/" target="_blank" rel="noopener">Travly</a>에서 일정을 짜보세요.</div>
     <div class="promo-row">
       <a href="https://game.cocy.io/voicematch/" target="_blank" rel="noopener"><span class="pi">🎤</span><span><b>보이스매치</b><span>10초 부르면 목소리 닮은 가수가 나온다</span></span></a>
@@ -163,9 +171,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2><span class="num">02</span>프라이버시 — 설계로 보장</h2>
     <div class="cardgrid">
       <div class="icard"><b>📵 업로드 없음</b><span>이 페이지에는 위치 데이터를 받는 서버 자체가 없습니다. 파싱·렌더링·영상 생성 전부 브라우저에서 일어납니다.</span></div>
-      <div class="icard"><b>🗺️ 유일한 네트워크: 지도 타일</b><span>배경 지도를 CARTO에서 받아옵니다. 이때 화면에 보이는 지역의 타일 번호가 전송됩니다 — 그 이상은 없습니다.</span></div>
+      <div class="icard"><b>🗺️ 지도 타일</b><span>지도를 열면 화면에 보이는 지역의 타일 번호가 CARTO로 전송됩니다.</span></div>
       <div class="icard"><b>🗑️ 흔적 없음</b><span>탭을 닫으면 끝. 쿠키에도 저장소에도 위치 데이터를 남기지 않습니다.</span></div>
-      <div class="icard"><b>🔍 검증 가능</b><span>난독화 없는 순수 JS 한 파일입니다. 개발자 도구로 직접 확인할 수 있어요.</span></div>
+      <div class="icard"><b>🔍 여행자 리그</b><span>순위 비교는 기기 안에서 합니다. 직접 등록할 때만 닉네임·칭호·대략적인 거리와 기간·기기별 임의 ID가 전송돼요.</span></div>
     </div>
   </section>
 
@@ -175,6 +183,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <script src="/footprints/cities.js?v=1"></script>
-<script src="/footprints/footprints.js?v=29"></script>
+<script src="/footprints/geography.js?v=1"></script>
+<script src="/footprints/yearbook.js?v=1"></script>
+<script src="/footprints/footprints.js?v=30"></script>
 </body>
 </html>

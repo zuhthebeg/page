@@ -1,0 +1,61 @@
+/* Paper, sea and brass */
+body{--bg:#f7f5eb;--ink:#123e37;--ink-dim:#385f58;--ink-faint:#506b64;--line:#d5dfd6;--panel:#fffef7;--bg2:#f8faf2;--panel2:#dcebe1;--green:#146652;--cyan:#146652;--violet:#406456;--amber:#925623;background:var(--bg)}
+.wrap{max-width:790px}
+.hero{padding:18px 0 0}
+.hero .tape{font:700 12px var(--mono);letter-spacing:.14em;color:#156653}
+.hero h1{letter-spacing:-.045em}
+.hero .sub{font-size:14px;line-height:1.55;text-wrap:pretty}
+.privacy-pill{color:#265e4f;border-color:#c6dccf;font-size:12px}
+.panel{background:#fffef9;box-shadow:0 8px 28px #375e4610;padding:16px}
+#loader .drop{background:#123e37;color:#fbf6da;min-height:130px;border:0;gap:6px;padding:16px}
+.drop .big,.drop .small{color:inherit}.drop svg{stroke:#ffce82}
+.demo-row button,#cardBtn,#entry #rankbtn,#ycard button,#viewer #rankconfirm{font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:44px;border:0;border-radius:12px;background:#ffce82;color:#183b32;padding:10px 15px}
+#entry #rankbtn,#ycard #ysend,#viewer #rankconfirm{background:#104538;color:#fff8e6}
+#ranknick{color:#133f37;background:#fff;border:1px solid #aac3af;padding:10px;font-size:16px}
+#viewer #rankcancel{border-color:var(--line)}
+#viewer .rank-result{color:#176451;font-weight:700}
+#viewer .rank-preview{background:#ebf1e8;border:0;padding:14px}
+#viewer .rank-preview p{color:#264942}
+#viewer{background:none;border:0;padding:0;box-shadow:none}
+.yhead,#ydisplay,.yactions{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.yhead{padding:6px 0 12px;letter-spacing:-.02em}
+.yhead select,.yhead button{color:#184f41;background:#e9efe4;min-height:36px;border:0;border-radius:20px;font:600 13px system-ui;padding:5px 11px;cursor:pointer}
+.passport{position:relative;overflow:hidden;background:#123f38;color:#fff9dc;padding:clamp(18px,4vw,34px);border-radius:22px}
+.passport:before{content:"";position:absolute;inset:0 0 0 auto;width:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 220'%3E%3Ccircle cx='249' cy='89' r='57' fill='%23ffce82'/%3E%3Cpath fill='%23287767' d='M0 187L180 74L210 104L275 57L310 83V220H0'/%3E%3Cpath fill='%231a554b' d='M0 191L193 168L310 97V220H0'/%3E%3Cpath fill='none' stroke='%23f5e5c1' stroke-width='2' stroke-dasharray='6 6' d='M0 135Q70 27 192 38'/%3E%3Cpath fill='%23fff6dd' d='M174 36l17-2-8-17 5 1 14 17 14 4-1 4-15-1-17 13-4-1 10-14z'/%3E%3C/svg%3E") top right / contain no-repeat;opacity:.75;mask-image:linear-gradient(to right,transparent,#000 85%)}
+.passport>*{position:relative;text-shadow:0 1px 4px #103f38}
+.passport h2{max-width:78%;font-size:clamp(21px,4vw,34px);letter-spacing:-.045em;line-height:1.3;text-wrap:balance}
+#story{font-size:14px;margin-top:8px;max-width:75%;text-wrap:pretty}
+#totals{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px dashed #ffffff52;padding-top:14px;margin-top:28px;background:linear-gradient(transparent,#123f38 60%)}
+#totals span{font-size:12px;text-align:center}#totals b{display:block;color:#ffd187;font-size:25px;line-height:1.25}
+#ydisplay{margin:12px 0;padding:12px 16px;background:#e3ecde;border-radius:14px}#ydisplay strong{display:block;font-size:20px}#ydisplay small{font-size:13px}
+.yactions{align-items:flex-start;display:grid;grid-template-columns:1fr 1fr}
+.yactions #rankbtn{width:100%}.yactions:has(#entry[hidden]){grid-template-columns:1fr}
+.yactions:has(#rankpreview[style*="block"]){grid-template-columns:1fr}
+.rank-board{background:#fffef9;border-radius:16px;padding:16px;margin-top:18px;border:1px solid var(--line);font-size:14px}
+#rankboard-landing{padding:4px 0;border:0}
+.rank-board .yhead{font-size:17px}
+.rank-board p,#ynote,#ycard p{font-size:12px;color:#49655e;margin:9px 0}
+.rank-board .pinned,.yrow.mine{background:#ffefc9;color:#183e31;padding:9px;border-radius:8px;font-weight:bold}
+.ytabs{display:flex;background:#e9eee6;border-radius:12px;padding:4px;gap:2px}
+.ytabs button{flex:1;min-width:0;min-height:42px;background:none;color:#255449;font:600 13px system-ui;border:0;border-radius:9px;padding:5px 1px;cursor:pointer;overflow-wrap:anywhere}
+.ytabs button[aria-pressed=true]{background:#123f38;color:#fff9df}.ytabs i{display:block;font:12px var(--mono);opacity:.85}
+.yrow{display:grid;grid-template-columns:22px 1fr 1fr auto;gap:5px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.35}
+.yrow b{color:#996428}.yrow span,.yrow small{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.yrow small{color:#4b655c}
+.rank-board summary,#atlas>summary{cursor:pointer;list-style:none;text-align:center;padding:10px;color:#17604d;font-weight:bold}
+#travelTabs{margin:24px 0 10px}
+#routes details{border-bottom:1px solid var(--line)}
+#routes summary,.ytrip{display:flex;align-items:center;gap:12px;cursor:pointer;padding:14px 4px;list-style:none}
+#routes summary:after{content:'＋'}#routes details[open] summary:after{content:'−'}
+#routes i{border:1px solid #abc2af;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--mono);transform:rotate(-9deg)}
+#routes span{flex:1;font-weight:bold}#routes summary small{display:block;font-weight:400;color:#506b64}
+#routes b{font-size:13px}
+.ytrip{background:#fffef9;color:#163f37;width:100%;border:none;border-bottom:1px solid var(--line);font-family:inherit;text-align:left;padding:13px;border-radius:7px}
+.ytrip:hover{background:#ffefc7}
+#atlas{background:#0e1626;padding:12px;border-radius:16px;--ink:#dce6f5;--ink-dim:#a9bad0;--ink-faint:#97acc3;--line:#283a50;--bg:#070b14;--bg2:#0a1120;--green:#3ef08c;--cyan:#39c0ff;--violet:#b48cff;--panel2:#121c30;color:var(--ink)}
+#atlas>summary{color:#ffdf9e}
+#ycard{margin:auto;max-width:min(430px,94vw);border:0;border-radius:16px;background:#f8f6ed;text-align:center;padding:10px 14px 18px}
+#ycard::backdrop{background:#09251faa}#ycard form{text-align:right}#ycard form button{background:none;font-size:22px}
+#ycard canvas{width:min(100%,50vh);display:block;margin:auto;border-radius:10px}
+@media(max-width:480px){.wrap{padding:0 11px 48px}.panel,.rank-board{padding:12px}.yrow{font-size:12px;gap:4px}.ytabs button{font-size:12px}#routes summary,.ytrip{gap:7px}.passport:before{opacity:.52}#totals span{font-size:11px}.hero .sub{font-size:13px}#ydisplay strong{font-size:16px}.yactions #rankbtn,#cardBtn{padding:10px 5px;font-size:13px}#ydisplay b{font-size:13px}}
+#ydisplay .gap{width:100%;border-top:1px solid #123e371c;padding-top:6px;font-size:12px}#ycard #ycopy{margin:5px;color:#153e35;background:#e2ebe1}
+#newlog{background:#ffce82;font-weight:bold}.top a{color:#195d4c!important}.yhead #newlog{padding-inline:9px}.hero .privacy-pill{color:#1b614b}.rank-board p{line-height:1.55}
